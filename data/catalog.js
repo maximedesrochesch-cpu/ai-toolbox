@@ -58,7 +58,7 @@ window.TOOLBOX = {
     "name": "i-have-adhd"
    },
    "pin": 2,
-   "stars": 67453
+   "stars": 67655
   },
   {
    "id": "matt-skills",
@@ -87,7 +87,7 @@ window.TOOLBOX = {
     "name": "Matt Pocock's Skills"
    },
    "inc": "grill-me · tdd · handoff · research · teach · prototype · code-review",
-   "stars": 355404,
+   "stars": 356757,
    "trend": 4,
    "top": true
   },
@@ -115,7 +115,7 @@ window.TOOLBOX = {
     "name": "Anthropic Skills"
    },
    "inc": "docx · pdf · pptx · xlsx · frontend-design",
-   "stars": 210896,
+   "stars": 211661,
    "trend": 34,
    "top": true
   },
@@ -142,7 +142,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Taste"
    },
-   "stars": 606
+   "stars": 613
   },
   {
    "id": "karpathy",
@@ -167,7 +167,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Karpathy Skills"
    },
-   "stars": 242668,
+   "stars": 242990,
    "top": true
   },
   {
@@ -195,7 +195,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "UI UX Pro Max"
    },
-   "stars": 167224,
+   "stars": 169518,
    "trend": 32,
    "top": true
   },
@@ -224,7 +224,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Graphify"
    },
-   "stars": 163981,
+   "stars": 164602,
    "trend": 16,
    "top": true
   },
@@ -253,7 +253,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Find Skills"
    },
-   "stars": 44699
+   "stars": 44938
   },
   {
    "id": "devtools",
@@ -280,7 +280,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Chrome DevTools"
    },
-   "stars": 64082
+   "stars": 64534
   },
   {
    "id": "figma",
@@ -306,7 +306,7 @@ window.TOOLBOX = {
     "lic": "See website",
     "name": "Figma"
    },
-   "stars": 2651
+   "stars": 2657
   },
   {
    "id": "firebase",
@@ -332,7 +332,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Firebase"
    },
-   "stars": 555
+   "stars": 559
   },
   {
    "id": "commit-commands",
@@ -357,7 +357,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Commit Commands"
    },
-   "stars": 50434
+   "stars": 50544
   },
   {
    "id": "ponytail",
@@ -384,7 +384,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Ponytail"
    },
-   "stars": 218300,
+   "stars": 219196,
    "trend": 22,
    "top": true
   },
@@ -413,7 +413,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Agency Agents"
    },
-   "stars": 177365,
+   "stars": 177809,
    "top": true
   },
   {
@@ -440,7 +440,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "wshobson Agents"
    },
-   "stars": 44041
+   "stars": 44085
   },
   {
    "id": "bmad",
@@ -468,7 +468,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "BMAD-METHOD"
    },
-   "stars": 57207
+   "stars": 57296
   },
   {
    "id": "superpowers",
@@ -495,7 +495,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Superpowers"
    },
-   "stars": 342332,
+   "stars": 343212,
    "trend": 20,
    "top": true
   },
@@ -525,7 +525,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Spec Kit"
    },
-   "stars": 156585,
+   "stars": 156770,
    "top": true
   },
   {
@@ -551,7 +551,7 @@ window.TOOLBOX = {
     "lic": "See repo",
     "name": "Hooks Mastery"
    },
-   "stars": 4017
+   "stars": 4021
   },
   {
    "id": "n8n",
@@ -580,7 +580,7 @@ window.TOOLBOX = {
     "lic": "Fair-code, free self-hosted",
     "name": "n8n"
    },
-   "stars": 214990,
+   "stars": 215371,
    "top": true
   },
   {
@@ -608,7 +608,7 @@ window.TOOLBOX = {
     "lic": "MIT, community edition",
     "name": "Activepieces"
    },
-   "stars": 26251
+   "stars": 26278
   },
   {
    "id": "firecrawl",
@@ -635,7 +635,7 @@ window.TOOLBOX = {
     "lic": "AGPL-3.0",
     "name": "Firecrawl"
    },
-   "stars": 223096,
+   "stars": 223676,
    "trend": 40,
    "top": true
   },
@@ -666,7 +666,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Context7"
    },
-   "stars": 66826
+   "stars": 66906
   },
   {
    "id": "playwright",
@@ -694,7 +694,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Playwright"
    },
-   "stars": 41341
+   "stars": 41417
   },
   {
    "id": "mcp-servers",
@@ -721,7 +721,7 @@ window.TOOLBOX = {
     "lic": "MIT / Apache-2.0",
     "name": "Official MCP Servers"
    },
-   "stars": 93092
+   "stars": 93145
   },
   {
    "id": "basic-memory",
@@ -747,7 +747,7 @@ window.TOOLBOX = {
     "lic": "AGPL-3.0",
     "name": "Basic Memory"
    },
-   "stars": 5054
+   "stars": 5078
   },
   {
    "id": "rea",
@@ -773,7 +773,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "REA"
    },
-   "stars": 507827,
+   "stars": 509681,
    "trend": 8,
    "top": true
   },
@@ -908,7 +908,7 @@ window.TOOLBOX = {
     "lic": "Paid Claude account or API",
     "name": "Claude Code"
    },
-   "stars": 160134,
+   "stars": 160316,
    "top": true
   },
   {
@@ -938,7 +938,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "OpenCode"
    },
-   "stars": 235348,
+   "stars": 235921,
    "trend": 45,
    "top": true
   },
@@ -965,7 +965,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Ollama"
    },
-   "stars": 191083,
+   "stars": 191282,
    "top": true
   },
   {
@@ -995,7 +995,7 @@ window.TOOLBOX = {
     "lic": "Own license, free",
     "name": "Open WebUI"
    },
-   "stars": 161759,
+   "stars": 161946,
    "top": true
   },
   {
@@ -1025,7 +1025,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "AnythingLLM"
    },
-   "stars": 69513
+   "stars": 69572
   },
   {
    "id": "orca",
@@ -1051,7 +1051,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Orca"
    },
-   "stars": 204765,
+   "stars": 210246,
    "trend": 2,
    "top": true
   },
@@ -1080,7 +1080,7 @@ window.TOOLBOX = {
     "lic": "AGPL-3.0",
     "name": "Claude Squad"
    },
-   "stars": 9012
+   "stars": 9015
   },
   {
    "id": "cc-switch",
@@ -1107,7 +1107,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "CC Switch"
    },
-   "stars": 163232,
+   "stars": 163766,
    "top": true
   },
   {
@@ -1137,7 +1137,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "prompts.chat"
    },
-   "stars": 180576,
+   "stars": 180890,
    "top": true
   },
   {
@@ -1167,7 +1167,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "MarkItDown"
    },
-   "stars": 203718,
+   "stars": 204200,
    "top": true
   },
   {
@@ -1193,7 +1193,7 @@ window.TOOLBOX = {
     "lic": "GPL-3.0",
     "name": "ComfyUI"
    },
-   "stars": 152549,
+   "stars": 152853,
    "top": true
   },
   {
@@ -1219,7 +1219,7 @@ window.TOOLBOX = {
     "lic": "AGPL-3.0",
     "name": "Stable Diffusion WebUI"
    },
-   "stars": 165482,
+   "stars": 165497,
    "top": true
   },
   {
@@ -1249,7 +1249,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "MoneyPrinterTurbo"
    },
-   "stars": 150337,
+   "stars": 150670,
    "top": true
   },
   {
@@ -1278,7 +1278,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "OpenClaw"
    },
-   "stars": 396623,
+   "stars": 396730,
    "top": true
   },
   {
@@ -1308,7 +1308,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Hermes Agent"
    },
-   "stars": 275486,
+   "stars": 275908,
    "top": true
   },
   {
@@ -1335,7 +1335,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "ECC"
    },
-   "stars": 326809,
+   "stars": 327762,
    "trend": 18,
    "top": true
   },
@@ -1360,7 +1360,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "DeepSeek Harness"
    },
-   "stars": 298816,
+   "stars": 299758,
    "trend": 19,
    "top": true
   },
@@ -1391,7 +1391,7 @@ window.TOOLBOX = {
     "lic": "Mixed license, free self-hosted",
     "name": "AutoGPT"
    },
-   "stars": 188681,
+   "stars": 188712,
    "top": true
   },
   {
@@ -1421,7 +1421,7 @@ window.TOOLBOX = {
     "lic": "Own license, free self-hosted",
     "name": "Dify"
    },
-   "stars": 163553,
+   "stars": 163658,
    "top": true
   },
   {
@@ -1451,7 +1451,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Langflow"
    },
-   "stars": 157438,
+   "stars": 157468,
    "top": true
   },
   {
@@ -1482,7 +1482,7 @@ window.TOOLBOX = {
     "name": "Freefall"
    },
    "pin": 1,
-   "stars": 40087,
+   "stars": 42463,
    "trend": 1
   },
   {
@@ -1509,7 +1509,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "gstack"
    },
-   "stars": 145429,
+   "stars": 145636,
    "top": true
   },
   {
@@ -1537,7 +1537,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Addy Osmani's Skills"
    },
-   "stars": 126279,
+   "stars": 126593,
    "top": true
   },
   {
@@ -1564,7 +1564,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Taste Frontend"
    },
-   "stars": 132431,
+   "stars": 133183,
    "trend": 24,
    "top": true
   },
@@ -1593,7 +1593,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Impeccable"
    },
-   "stars": 129720,
+   "stars": 130488,
    "trend": 23,
    "top": true
   },
@@ -1622,7 +1622,7 @@ window.TOOLBOX = {
     "name": "Agent Reach"
    },
    "ask": true,
-   "stars": 122972,
+   "stars": 123383,
    "trend": 46,
    "top": true
   },
@@ -1651,7 +1651,7 @@ window.TOOLBOX = {
     "name": "Archify"
    },
    "ask": true,
-   "stars": 113387,
+   "stars": 113861,
    "trend": 41,
    "top": true
   },
@@ -1679,7 +1679,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Claude-Mem"
    },
-   "stars": 123859,
+   "stars": 124020,
    "top": true
   },
   {
@@ -1707,7 +1707,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Caveman"
    },
-   "stars": 128256,
+   "stars": 128574,
    "top": true
   },
   {
@@ -1737,7 +1737,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "TradingAgents"
    },
-   "stars": 127074,
+   "stars": 127243,
    "top": true
   },
   {
@@ -1764,7 +1764,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Codex"
    },
-   "stars": 139663,
+   "stars": 139897,
    "top": true
   },
   {
@@ -1790,8 +1790,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Gemini CLI"
    },
-   "stars": 110195,
-   "top": true
+   "stars": 110227
   },
   {
    "id": "pi",
@@ -1819,7 +1818,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Pi"
    },
-   "stars": 128490,
+   "stars": 129265,
    "top": true
   },
   {
@@ -1845,7 +1844,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "llama.cpp"
    },
-   "stars": 140264,
+   "stars": 140512,
    "top": true
   },
   {
@@ -1871,7 +1870,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Whisper"
    },
-   "stars": 115349,
+   "stars": 115457,
    "top": true
   },
   {
@@ -1897,7 +1896,7 @@ window.TOOLBOX = {
     "lic": "AGPL-3.0",
     "name": "VoiceStudio"
    },
-   "stars": 134139,
+   "stars": 135085,
    "trend": 11,
    "top": true
   },
@@ -1925,7 +1924,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "OpenDesign"
    },
-   "stars": 113125,
+   "stars": 113401,
    "top": true
   },
   {
@@ -1954,7 +1953,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Browser Use"
    },
-   "stars": 124132,
+   "stars": 124265,
    "top": true
   },
   {
@@ -1982,7 +1981,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "HyperFrames"
    },
-   "stars": 112138,
+   "stars": 113297,
    "trend": 10,
    "top": true
   },
@@ -2009,7 +2008,7 @@ window.TOOLBOX = {
     "lic": "BSD-3-Clause",
     "name": "Scrapling"
    },
-   "stars": 110269,
+   "stars": 110470,
    "top": true
   },
   {
@@ -2037,7 +2036,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Paperclip"
    },
-   "stars": 123745,
+   "stars": 124116,
    "top": true
   },
   {
@@ -2065,7 +2064,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Obsidian Skills"
    },
-   "stars": 59644
+   "stars": 59823
   },
   {
    "id": "t-dsh-go",
@@ -2091,7 +2090,7 @@ window.TOOLBOX = {
     "lic": "AGPL-3.0",
     "name": "dsh-Go"
    },
-   "stars": 70329,
+   "stars": 74927,
    "trendOnly": true,
    "trend": 3
   },
@@ -2116,7 +2115,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Cinetic"
    },
-   "stars": 10360,
+   "stars": 12173,
    "trendOnly": true,
    "trend": 5
   },
@@ -2141,7 +2140,7 @@ window.TOOLBOX = {
     "lic": "GPL-3.0",
     "name": "Sculta"
    },
-   "stars": 36044,
+   "stars": 37381,
    "trendOnly": true,
    "trend": 6
   },
@@ -2166,7 +2165,7 @@ window.TOOLBOX = {
     "lic": "See repo",
     "name": "Popost"
    },
-   "stars": 8821,
+   "stars": 10440,
    "trendOnly": true,
    "trend": 7
   },
@@ -2191,7 +2190,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "NVIDIA NOCA"
    },
-   "stars": 8515,
+   "stars": 11956,
    "trendOnly": true,
    "trend": 9
   },
@@ -2218,7 +2217,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "DeskDive"
    },
-   "stars": 5397,
+   "stars": 6064,
    "trendOnly": true,
    "trend": 12
   },
@@ -2246,9 +2245,10 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "T3 Code"
    },
-   "stars": 108746,
+   "stars": 110595,
    "trendOnly": true,
-   "trend": 13
+   "trend": 13,
+   "top": true
   },
   {
    "id": "t-opensky",
@@ -2273,7 +2273,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "OpenSky"
    },
-   "stars": 7420,
+   "stars": 8071,
    "trendOnly": true,
    "trend": 14
   },
@@ -2300,7 +2300,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "ACE Music Flash"
    },
-   "stars": 7642,
+   "stars": 8001,
    "trendOnly": true,
    "trend": 15
   },
@@ -2327,7 +2327,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Magnitude"
    },
-   "stars": 24350,
+   "stars": 24918,
    "trendOnly": true,
    "trend": 17
   },
@@ -2354,7 +2354,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Strata"
    },
-   "stars": 67868,
+   "stars": 68728,
    "trendOnly": true,
    "trend": 21
   },
@@ -2379,7 +2379,7 @@ window.TOOLBOX = {
     "lic": "See repo",
     "name": "Context Mode"
    },
-   "stars": 43917,
+   "stars": 44287,
    "trendOnly": true,
    "trend": 27
   },
@@ -2404,7 +2404,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Humanizer"
    },
-   "stars": 83563,
+   "stars": 84126,
    "trendOnly": true,
    "trend": 25
   },
@@ -2429,7 +2429,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Explainer Video"
    },
-   "stars": 5382,
+   "stars": 6101,
    "trendOnly": true,
    "trend": 28
   },
@@ -2458,7 +2458,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Agentic Awesome Skills"
    },
-   "stars": 54189,
+   "stars": 54860,
    "trendOnly": true,
    "trend": 26
   },
@@ -2483,7 +2483,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Bob"
    },
-   "stars": 3035,
+   "stars": 3768,
    "trendOnly": true,
    "trend": 29
   },
@@ -2511,7 +2511,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Magpie"
    },
-   "stars": 51325,
+   "stars": 51921,
    "trendOnly": true,
    "trend": 30
   },
@@ -2538,7 +2538,7 @@ window.TOOLBOX = {
     "lic": "See repo",
     "name": "OpenAI Plugins"
    },
-   "stars": 12782,
+   "stars": 13037,
    "trendOnly": true,
    "trend": 31
   },
@@ -2563,7 +2563,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "ICM Architect"
    },
-   "stars": 14736,
+   "stars": 15252,
    "trendOnly": true,
    "trend": 33
   },
@@ -2588,7 +2588,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Siri LLM"
    },
-   "stars": 2621,
+   "stars": 2753,
    "trendOnly": true,
    "trend": 37
   },
@@ -2615,7 +2615,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Anarlog"
    },
-   "stars": 13205,
+   "stars": 14003,
    "trendOnly": true,
    "trend": 35
   },
@@ -2640,7 +2640,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "OpenUltron"
    },
-   "stars": 3076,
+   "stars": 3733,
    "trendOnly": true,
    "trend": 36
   },
@@ -2668,7 +2668,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Meng To's Skills"
    },
-   "stars": 13112,
+   "stars": 13861,
    "trendOnly": true,
    "trend": 39
   },
@@ -2693,7 +2693,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Jane Street's Skills"
    },
-   "stars": 21284,
+   "stars": 21579,
    "trendOnly": true,
    "trend": 38
   },
@@ -2718,7 +2718,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Blender Anything"
    },
-   "stars": 1968,
+   "stars": 2152,
    "trendOnly": true,
    "trend": 43
   },
@@ -2743,7 +2743,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "FreeHand"
    },
-   "stars": 14201,
+   "stars": 14511,
    "trendOnly": true,
    "trend": 42
   },
@@ -2770,7 +2770,7 @@ window.TOOLBOX = {
     "lic": "CC-BY-4.0",
     "name": "Unslop"
    },
-   "stars": 32974,
+   "stars": 33491,
    "trendOnly": true,
    "trend": 44
   },
@@ -2795,7 +2795,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Craft Anything"
    },
-   "stars": 54980,
+   "stars": 55583,
    "trendOnly": true,
    "trend": 47
   },
@@ -2820,7 +2820,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Vibe-Trading"
    },
-   "stars": 42363,
+   "stars": 43334,
    "trendOnly": true,
    "trend": 48
   },
@@ -2847,7 +2847,7 @@ window.TOOLBOX = {
     "lic": "See repo",
     "name": "Lemo Opuscar"
    },
-   "stars": 32079,
+   "stars": 32886,
    "trendOnly": true,
    "trend": 49
   },
@@ -2874,7 +2874,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "OpenJarvis"
    },
-   "stars": 23397,
+   "stars": 23714,
    "trendOnly": true,
    "trend": 50
   }
@@ -3204,7 +3204,7 @@ window.TOOLBOX = {
   "en": "December 15 to 22, 2026"
  },
  "starsDate": {
-  "fr": "22 décembre 2026",
-  "en": "December 22, 2026"
+  "fr": "24 décembre 2026",
+  "en": "December 24, 2026"
  }
 };
