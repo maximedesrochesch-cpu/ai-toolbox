@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Skills &amp; Artifacts — Maquette MVP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --surface: #ffffff;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --accent: #4f46e5;
+    --accent-soft: #eef2ff;
+    --created: #0d9488;
+    --created-bg: #f0fdfa;
+    --rec: #b45309;
+    --rec-bg: #fffbeb;
+    --mono: 'IBM Plex Mono', ui-monospace, monospace;
+    --sans: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { max-width: 100%; overflow-x: hidden; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: var(--sans); line-height: 1.55; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px 64px; }
+
+  /* Top Nav */
+  .nav {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 16px; padding-bottom: 18px; border-bottom: 1px solid var(--line); margin-bottom: 24px;
+  }
+  .brand h1 { margin: 0; font-size: 1.45rem; font-weight: 700; letter-spacing: -0.02em; }
+  .brand p { margin: 2px 0 0; color: var(--muted); font-size: 0.9rem; }
+  .nav-tabs {
+    display: inline-flex; background: var(--surface); border: 1px solid var(--line);
+    border-radius: 10px; padding: 4px; gap: 4px;
+  }
+  .nav-tab {
+    border: 0; background: transparent; padding: 8px 16px; border-radius: 7px;
+    font: inherit; font-size: 0.9rem; font-weight: 600; color: var(--muted); cursor: pointer;
+  }
+  .nav-tab.active { background: var(--ink); color: #fff; }
+
+  .page { display: none; }
+  .page.active { display: block; }
+
+  /* Controls */
+  .controls { display: flex; flex-direction: column; gap: 12px; margin-bottom: 22px; }
+  .top-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .search {
+    flex: 1; min-width: 220px; padding: 10px 14px; border: 1px solid var(--line);
+    border-radius: 8px; background: var(--surface); font: inherit; font-size: 0.92rem;
+  }
+  .search:focus { outline: 2px solid var(--accent); border-color: transparent; }
+  .seg {
+    display: inline-flex; background: var(--surface); border: 1px solid var(--line);
+    border-radius: 8px; padding: 3px; gap: 2px;
+  }
+  .seg button {
+    border: 0; background: transparent; padding: 6px 12px; border-radius: 6px;
+    font: inherit; font-size: 0.84rem; font-weight: 500; color: var(--muted); cursor: pointer;
+  }
+  .seg button.active { background: var(--ink); color: #fff; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .pill-btn {
+    border: 1px solid var(--line); background: var(--surface); color: var(--muted);
+    padding: 5px 11px; border-radius: 999px; font-size: 0.8rem; cursor: pointer;
+  }
+  .pill-btn.active { background: var(--accent-soft); color: var(--accent); border-color: #c7d2fe; font-weight: 600; }
+  .count { margin-left: auto; font-size: 0.82rem; color: var(--muted); font-family: var(--mono); }
+
+  /* Template Picker (Claude Design style) */
+  .tpl-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
+    gap: 10px; margin-bottom: 22px;
+  }
+  .tpl-tile {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 12px 10px; text-align: center; cursor: pointer; transition: border-color .15s, background .15s;
+  }
+  .tpl-tile:hover { border-color: var(--accent); }
+  .tpl-tile.active { background: var(--accent-soft); border-color: var(--accent); }
+  .tpl-ico { font-size: 1.45rem; display: block; margin-bottom: 4px; }
+  .tpl-name { font-size: 0.8rem; font-weight: 600; color: var(--ink); }
+
+  /* Cards Grid / List */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px; }
+  .grid.list-mode { grid-template-columns: 1fr; gap: 8px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+    padding: 16px; display: flex; flex-direction: column; gap: 10px; cursor: pointer;
+    transition: border-color .15s;
+  }
+  .card:hover { border-color: var(--accent); }
+  .grid.list-mode .card { flex-direction: row; align-items: center; justify-content: space-between; padding: 12px 16px; }
+  .card-hd { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .card-title { font-weight: 600; font-size: 1rem; margin: 0; }
+  .badge {
+    font-family: var(--mono); font-size: 0.72rem; font-weight: 600;
+    padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+  }
+  .badge.created { color: var(--created); background: var(--created-bg); border: 1px solid #99f6e4; }
+  .badge.recommended { color: var(--rec); background: var(--rec-bg); border: 1px solid #fde68a; }
+  .badge.tpl { color: var(--accent); background: var(--accent-soft); border: 1px solid #c7d2fe; align-self: flex-start; white-space: normal; max-width: 100%; }
+  .card-desc { margin: 0; color: var(--muted); font-size: 0.88rem; }
+  .grid.list-mode .card-desc { display: none; }
+  .llm-row { display: flex; flex-wrap: wrap; gap: 5px; }
+  .llm-tag {
+    font-family: var(--mono); font-size: 0.7rem; font-weight: 500;
+    background: #f1f5f9; color: #334155; padding: 2px 7px; border-radius: 4px;
+  }
+  .card-ft { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; padding-top: 6px; }
+  .grid.list-mode .card-ft { margin-top: 0; padding-top: 0; }
+  .copy-mini {
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    padding: 5px 10px; border-radius: 6px; font-size: 0.78rem; font-weight: 500; cursor: pointer;
+  }
+  .copy-mini:hover { border-color: var(--accent); color: var(--accent); }
+  .art-links { font-size: 0.8rem; color: var(--muted); }
+  .art-links strong { color: var(--ink); }
+  .art-open { font-size: 0.8rem; font-weight: 600; color: var(--accent); text-decoration: none; white-space: nowrap; }
+  .art-open:hover { text-decoration: underline; }
+
+  /* Documentation Page (Texte + Sommaire latéral style Design Studio) */
+  .doc-switcher { display: inline-flex; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 3px; gap: 4px; margin-bottom: 20px; }
+  .doc-sw-btn { border: 0; background: transparent; padding: 8px 16px; border-radius: 6px; font: inherit; font-size: 0.88rem; font-weight: 600; color: var(--muted); cursor: pointer; }
+  .doc-sw-btn.active { background: var(--accent); color: #fff; }
+  .doc-layout { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 28px; align-items: start; }
+  .doc-article { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 28px 32px; min-width: 0; overflow-wrap: anywhere; }
+  .doc-article h2 { margin: 0 0 8px; font-size: 1.5rem; letter-spacing: -0.02em; }
+  .doc-article .doc-lead { color: var(--muted); font-size: 0.96rem; margin: 0 0 22px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .doc-article h3 { margin: 28px 0 10px; font-size: 1.12rem; padding: 8px 12px; background: var(--bg); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; }
+  .doc-article h4 { margin: 18px 0 8px; font-size: 0.96rem; color: var(--ink); }
+  .doc-article p, .doc-article li { font-size: 0.93rem; color: #334155; }
+  .doc-article ul { padding-left: 20px; margin: 8px 0 14px; }
+  .doc-article pre {
+    background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: 8px;
+    font-family: var(--mono); font-size: 0.8rem; overflow-x: auto; line-height: 1.5;
+  }
+  .doc-toc {
+    position: sticky; top: 20px; background: var(--surface); border: 1px solid var(--line);
+    border-radius: 10px; padding: 16px;
+  }
+  .doc-toc-title { font-family: var(--mono); font-size: 0.74rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 10px; }
+  .doc-toc a { display: block; padding: 5px 8px; font-size: 0.83rem; color: var(--muted); text-decoration: none; border-radius: 5px; }
+  .doc-toc a:hover { background: var(--bg); color: var(--accent); }
+  .doc-toc a.sub { padding-left: 18px; font-size: 0.79rem; }
+  @media (max-width: 820px) { .doc-layout { grid-template-columns: 1fr; } .doc-toc { position: static; order: -1; } }
+  @media (max-width: 640px) {
+    .wrap { padding: 16px 14px 48px; }
+    .nav { gap: 12px; padding-bottom: 14px; margin-bottom: 18px; }
+    .nav-tabs { width: 100%; justify-content: space-between; }
+    .nav-tab { flex: 1; padding: 9px 10px; font-size: 0.85rem; text-align: center; }
+    .search { flex: 1 1 100%; min-width: 0; }
+    .seg { max-width: 100%; overflow-x: auto; }
+    .seg button { min-height: 38px; padding: 6px 10px; font-size: 0.8rem; }
+    .pill-btn { min-height: 34px; }
+    .grid { grid-template-columns: minmax(0, 1fr); }
+    .grid.list-mode .card { flex-direction: column; align-items: stretch; gap: 8px; padding: 14px; }
+    .grid.list-mode .card-ft { padding-top: 6px; border-top: 1px solid var(--line); }
+    .tpl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .tpl-tile { padding: 10px 6px; }
+    .doc-switcher { width: 100%; }
+    .doc-sw-btn { flex: 1; padding: 8px 10px; font-size: 0.84rem; text-align: center; }
+    .doc-article { padding: 18px 16px; }
+    .doc-article pre { font-size: 0.75rem; padding: 12px; }
+    .modal { padding: 18px 16px; }
+  }
+
+  /* Modal */
+  .overlay {
+    position: fixed; inset: 0; background: rgba(15, 23, 42, .45);
+    display: none; align-items: center; justify-content: center; padding: 20px; z-index: 50;
+  }
+  .overlay.open { display: flex; }
+  .modal {
+    background: var(--surface); border-radius: 10px; max-width: 660px; width: 100%;
+    max-height: 86vh; overflow-y: auto; padding: 24px; box-shadow: 0 20px 50px rgba(0,0,0,.2);
+  }
+  .modal-hd { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+  .modal-hd h2 { margin: 0; font-size: 1.25rem; }
+  .close-btn { border: 0; background: var(--bg); width: 30px; height: 30px; border-radius: 6px; cursor: pointer; font-size: 1rem; }
+  .cmd-box {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--ink); color: #f8fafc; padding: 10px 12px; border-radius: 8px;
+    font-family: var(--mono); font-size: 0.8rem; margin: 12px 0; overflow-x: auto;
+  }
+  .cmd-box button {
+    background: var(--accent); color: #fff; border: 0; border-radius: 6px;
+    padding: 5px 10px; font-family: var(--sans); font-size: 0.78rem; cursor: pointer; flex-shrink: 0;
+  }
+  .note { background: var(--bg); border-left: 3px solid var(--accent); padding: 10px 12px; font-size: 0.88rem; border-radius: 0 6px 6px 0; margin-top: 10px; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav">
+    <div class="brand">
+      <h1>AI Skills &amp; Artifacts</h1>
+      <p>Skills compatibles multi-LLM et artefacts générés (liés à leurs skills et prompts).</p>
+    </div>
+    <div class="nav-tabs" role="tablist">
+      <button type="button" class="nav-tab active" data-page="skills">Skills</button>
+      <button type="button" class="nav-tab" data-page="artifacts">Artifacts</button>
+      <button type="button" class="nav-tab" data-page="docs">Documentation</button>
+    </div>
+  </nav>
+
+  <!-- PAGE 1 : SKILLS -->
+  <section class="page active" id="page-skills">
+    <div class="controls">
+      <div class="top-bar">
+        <input class="search" id="sq" type="search" placeholder="Rechercher un skill, un LLM (Claude, ChatGPT, Gemini…), un tag…">
+        <div class="seg" role="group" aria-label="Origine">
+          <button type="button" class="active" data-origin="all">Tous</button>
+          <button type="button" data-origin="created">Créés par moi</button>
+          <button type="button" data-origin="recommended">Recommandés</button>
+        </div>
+        <div class="seg" role="group" aria-label="Vue">
+          <button type="button" class="active" data-view="cards">Cartes</button>
+          <button type="button" data-view="list">Liste</button>
+        </div>
+      </div>
+      <div class="pills" id="skill-llms"></div>
+      <div class="pills" id="skill-cats"></div>
+    </div>
+    <div class="grid" id="skill-grid"></div>
+  </section>
+
+  <!-- PAGE 2 : ARTIFACTS -->
+  <section class="page" id="page-artifacts">
+    <div class="controls">
+      <div class="top-bar">
+        <input class="search" id="aq" type="search" placeholder="Rechercher un artifact, un skill source ou un prompt…">
+        <span class="count" id="art-count"></span>
+      </div>
+      <div class="pills" id="art-llms"></div>
+    </div>
+    <div class="tpl-grid" id="tpl-grid"></div>
+    <div class="grid" id="art-grid"></div>
+  </section>
+
+  <!-- PAGE 3 : DOCUMENTATION -->
+  <section class="page" id="page-docs">
+    <div class="doc-switcher" role="tablist" aria-label="Guides documentation">
+      <button type="button" class="doc-sw-btn active" data-doc="skills">📘 Guide Skills</button>
+      <button type="button" class="doc-sw-btn" data-doc="artifacts">🧩 Guide Artifacts</button>
+    </div>
+    <div class="doc-layout">
+      <article class="doc-article" id="doc-content"></article>
+      <aside class="doc-toc" id="doc-toc"></aside>
+    </div>
+  </section>
+</div>
+
+<div class="overlay" id="overlay" onclick="if(event.target===this)closeModal()">
+  <div class="modal">
+    <div class="modal-hd">
+      <div>
+        <span id="m-badge" class="badge"></span>
+        <h2 id="m-title" style="margin-top:6px"></h2>
+        <div id="m-sub" style="font-size:0.82rem;color:var(--muted)"></div>
+      </div>
+      <button type="button" class="close-btn" onclick="closeModal()">✕</button>
+    </div>
+    <div class="llm-row" id="m-llms" style="margin-bottom:10px"></div>
+    <p id="m-desc" style="font-size:0.92rem"></p>
+    <div class="cmd-box">
+      <code id="m-cmd"></code>
+      <button type="button" id="m-copy">Copier</button>
+    </div>
+    <div class="note" id="m-note"></div>
+    <p style="margin-top:14px;font-size:0.84rem"><a id="m-link" href="#" target="_blank" rel="noopener">Voir sur GitHub ↗</a></p>
+  </div>
+</div>
+
+<script>
+const LLMS = ["Tous LLMs", "Claude", "ChatGPT", "Gemini", "Codex", "Local"];
+const SKILLS = [
+  {
+    id: "project-brain", name: "Project Brain", origin: "created", author: "Maxime Desroches",
+    category: "Planification", llms: ["Claude", "Gemini", "ChatGPT", "Codex"],
+    description: "Transforme une idée en Project Brain HTML interactif + Markdown adapté à 4 types de projets.",
+    install_cmd: "Bientôt disponible",
+    repo_url: "",
+    note: "Inclut la règle TDAH (1 question à la fois) et la boucle APIV."
+  },
+  {
+    id: "frontend-design", name: "Frontend Design", origin: "recommended", author: "Anthropic",
+    category: "Design & UI", llms: ["Claude", "Gemini", "ChatGPT"],
+    description: "Direction artistique intentionnelle pour éviter les interfaces génériques générées par IA.",
+    install_cmd: "npx skills add anthropics/skills@frontend-design",
+    repo_url: "https://github.com/anthropics/skills",
+    note: "Fonctionne aussi bien en prompt système sur Gemini et ChatGPT que dans Claude Code."
+  },
+  {
+    id: "taste", name: "Taste", origin: "recommended", author: "Senlin",
+    category: "Design & UI", llms: ["Claude", "Gemini", "Codex"],
+    description: "Extrait les tokens visuels et le Taste DNA d'un site web de référence.",
+    install_cmd: "npx skills add senlin/taste",
+    repo_url: "https://github.com/curiositech/some_claude_skills",
+    note: "Nécessite un outil navigateur (Playwright ou Chrome DevTools)."
+  },
+  {
+    id: "find-skills", name: "Find Skills", origin: "recommended", author: "Vercel Labs",
+    category: "Productivité", llms: ["Claude", "Gemini", "Codex", "Local"],
+    description: "Découvre et installe rapidement des skills vérifiés depuis skills.sh.",
+    install_cmd: "npx skills add vercel-labs/skills@find-skills",
+    repo_url: "https://github.com/vercel-labs/skills",
+    note: "Le réflexe n°1 avant de réinventer un skill existant."
+  }
+];
+
+const TEMPLATES = [
+  { id: "all", name: "Tous", ico: "✨" },
+  { id: "Mobile app design", name: "Mobile app", ico: "📱" },
+  { id: "Slides", name: "Slides", ico: "🖼️" },
+  { id: "Document", name: "Document", ico: "📄" },
+  { id: "Wireframe", name: "Wireframe", ico: "📐" },
+  { id: "UI mockups", name: "UI mockups", ico: "🖥️" },
+  { id: "Research", name: "Research", ico: "🔎" },
+  { id: "HTML email", name: "HTML email", ico: "✉️" },
+  { id: "Color + type pairing", name: "Color + type", ico: "🎨" },
+  { id: "Animation", name: "Animation", ico: "🎬" },
+  { id: "3D object", name: "3D object", ico: "🧊" }
+];
+
+const ARTIFACTS = [
+  {
+    id: "art-vitrine-brain", title: "Project Brain — Vitrine AI Skills", template: "Document",
+    skill_id: "project-brain", skill_name: "Project Brain",
+    llms: ["Claude", "Gemini"],
+    description: "Plan visuel interactif HTML généré pour cadrer et suivre ce projet.",
+    prompt: "Crée un plan détaillé du projet avec Project Brain (type build, 3 livrables).",
+    preview_url: "vitrine-claude-skills_build_brain.html"
+  },
+  {
+    id: "art-mvp-ui", title: "Maquette UI — AI Skills & Artifacts", template: "UI mockups",
+    skill_id: "frontend-design", skill_name: "Frontend Design",
+    llms: ["Claude", "Gemini", "ChatGPT"],
+    description: "Interface 3 pages (Skills, Artifacts, Documentation) avec filtres multi-LLM et templates.",
+    prompt: "Conçois une maquette statique claire inspirée de someclaudeskills.com sans le thème Win3.1.",
+    preview_url: "mockup-mvp.html"
+  },
+  {
+    id: "art-taste-tokens", title: "Audit Design DNA — someclaudeskills.com", template: "Color + type pairing",
+    skill_id: "taste", skill_name: "Taste",
+    llms: ["Claude", "Gemini"],
+    description: "Extraction des couleurs, typographies et compromis UX du site de référence.",
+    prompt: "Extrais les tokens de design et le Taste DNA de someclaudeskills.com.",
+    preview_url: ""
+  }
+];
+
+let st = { page: "skills", sq: "", origin: "all", sLlm: "Tous LLMs", sCat: "Toutes", view: "cards", aq: "", aLlm: "Tous LLMs", aTpl: "all" };
+const cats = ["Toutes", ...new Set(SKILLS.map(s => s.category))];
+
+function renderSkills() {
+  const q = st.sq.trim().toLowerCase();
+  const list = SKILLS.filter(s => {
+    if (st.origin !== "all" && s.origin !== st.origin) return false;
+    if (st.sLlm !== "Tous LLMs" && !s.llms.includes(st.sLlm)) return false;
+    if (st.sCat !== "Toutes" && s.category !== st.sCat) return false;
+    if (q && !`${s.name} ${s.description} ${s.llms.join(" ")} ${s.author}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById("skill-llms").innerHTML = LLMS.map(l => `<button type="button" class="pill-btn ${st.sLlm===l?'active':''}" onclick="st.sLlm='${l}';renderSkills()">${l}</button>`).join("");
+  document.getElementById("skill-cats").innerHTML = cats.map(c => `<button type="button" class="pill-btn ${st.sCat===c?'active':''}" onclick="st.sCat='${c}';renderSkills()">${c}</button>`).join("")
+    + `<span class="count">${list.length} skill${list.length>1?'s':''}</span>`;
+  const grid = document.getElementById("skill-grid");
+  grid.className = "grid" + (st.view === "list" ? " list-mode" : "");
+  grid.innerHTML = list.map(s => `
+    <article class="card" onclick="openSkill('${s.id}')">
+      <div class="card-hd">
+        <h3 class="card-title">${s.name}</h3>
+        <span class="badge ${s.origin}">${s.origin==='created'?'Créé par moi':'Recommandé'}</span>
+      </div>
+      <p class="card-desc">${s.description}</p>
+      <div class="llm-row">${s.llms.map(l => `<span class="llm-tag">${l}</span>`).join("")}</div>
+      <div class="card-ft">
+        <span style="font-size:0.78rem;color:var(--muted)">${s.category}</span>
+        <button type="button" class="copy-mini" onclick="event.stopPropagation();copyText('${s.install_cmd}',this)">Copier</button>
+      </div>
+    </article>`).join("") || `<p style="color:var(--muted)">Aucun skill trouvé.</p>`;
+}
+
+function renderArtifacts() {
+  const q = st.aq.trim().toLowerCase();
+  const list = ARTIFACTS.filter(a => {
+    if (st.aTpl !== "all" && a.template !== st.aTpl) return false;
+    if (st.aLlm !== "Tous LLMs" && !a.llms.includes(st.aLlm)) return false;
+    if (q && !`${a.title} ${a.description} ${a.skill_name} ${a.prompt} ${a.template}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById("art-count").textContent = `${list.length} artifact${list.length>1?'s':''}`;
+  document.getElementById("art-llms").innerHTML = LLMS.map(l => `<button type="button" class="pill-btn ${st.aLlm===l?'active':''}" onclick="st.aLlm='${l}';renderArtifacts()">${l}</button>`).join("");
+  document.getElementById("tpl-grid").innerHTML = TEMPLATES.map(t => `
+    <div class="tpl-tile ${st.aTpl===t.id?'active':''}" onclick="st.aTpl='${t.id}';renderArtifacts()">
+      <span class="tpl-ico">${t.ico}</span>
+      <span class="tpl-name">${t.name}</span>
+    </div>`).join("");
+  document.getElementById("art-grid").innerHTML = list.map(a => `
+    <article class="card" onclick="openArtifact('${a.id}')">
+      <div class="card-hd">
+        <h3 class="card-title">${a.title}</h3>
+      </div>
+      <p class="card-desc">${a.description}</p>
+      <span class="badge tpl">${a.template}</span>
+      <div class="llm-row">${a.llms.map(l => `<span class="llm-tag">${l}</span>`).join("")}</div>
+      <div class="card-ft">
+        <span class="art-links">Skill : <strong>${a.skill_name}</strong></span>
+        <a class="art-open" href="${a.preview_url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Ouvrir l'artifact ↗</a>
+      </div>
+    </article>`).join("") || `<p style="color:var(--muted)">Aucun artifact pour ce template.</p>`;
+}
+
+function openSkill(id) {
+  const s = SKILLS.find(x => x.id === id); if (!s) return;
+  const b = document.getElementById("m-badge");
+  b.className = "badge " + s.origin; b.textContent = s.origin === "created" ? "Créé par moi" : "Recommandé";
+  document.getElementById("m-title").textContent = s.name;
+  document.getElementById("m-sub").textContent = `Par ${s.author} · ${s.category}`;
+  document.getElementById("m-llms").innerHTML = s.llms.map(l => `<span class="llm-tag">${l}</span>`).join("");
+  document.getElementById("m-desc").textContent = s.description;
+  document.getElementById("m-cmd").textContent = s.install_cmd;
+  document.getElementById("m-copy").onclick = function() { copyText(s.install_cmd, this); };
+  document.getElementById("m-note").textContent = s.note;
+  document.getElementById("m-link").href = s.repo_url; document.getElementById("m-link").hidden = !s.repo_url;
+  document.getElementById("m-link").textContent = "Voir sur GitHub ↗";
+  document.getElementById("overlay").classList.add("open");
+}
+
+function openArtifact(id) {
+  const a = ARTIFACTS.find(x => x.id === id); if (!a) return;
+  const b = document.getElementById("m-badge");
+  b.className = "badge tpl"; b.textContent = a.template;
+  document.getElementById("m-title").textContent = a.title;
+  document.getElementById("m-sub").textContent = `Généré avec le skill : ${a.skill_name}`;
+  document.getElementById("m-llms").innerHTML = a.llms.map(l => `<span class="llm-tag">${l}</span>`).join("");
+  document.getElementById("m-desc").textContent = a.description;
+  document.getElementById("m-cmd").textContent = a.prompt;
+  document.getElementById("m-copy").onclick = function() { copyText(a.prompt, this); };
+  document.getElementById("m-note").innerHTML = `<strong>Prompt utilisé</strong> ci-dessus — clique sur le bouton pour le copier et le réutiliser sur n'importe quel LLM compatible.`;
+  document.getElementById("m-link").href = a.preview_url; document.getElementById("m-link").hidden = !a.preview_url;
+  document.getElementById("m-link").textContent = "Ouvrir l'artifact ↗";
+  document.getElementById("overlay").classList.add("open");
+}
+
+function closeModal() { document.getElementById("overlay").classList.remove("open"); }
+function copyText(txt, btn) {
+  navigator.clipboard.writeText(txt).then(() => {
+    const prev = btn.textContent; btn.textContent = "Copié ✓";
+    setTimeout(() => btn.textContent = prev, 1400);
+  });
+}
+
+document.querySelectorAll("[data-page]").forEach(b => b.onclick = () => {
+  document.querySelectorAll("[data-page]").forEach(x => x.classList.remove("active"));
+  document.querySelectorAll(".page").forEach(x => x.classList.remove("active"));
+  b.classList.add("active");
+  document.getElementById("page-" + b.dataset.page).classList.add("active");
+});
+document.getElementById("sq").addEventListener("input", e => { st.sq = e.target.value; renderSkills(); });
+document.getElementById("aq").addEventListener("input", e => { st.aq = e.target.value; renderArtifacts(); });
+document.querySelectorAll("[data-origin]").forEach(b => b.onclick = () => {
+  document.querySelectorAll("[data-origin]").forEach(x => x.classList.remove("active"));
+  b.classList.add("active"); st.origin = b.dataset.origin; renderSkills();
+});
+document.querySelectorAll("[data-view]").forEach(b => b.onclick = () => {
+  document.querySelectorAll("[data-view]").forEach(x => x.classList.remove("active"));
+  b.classList.add("active"); st.view = b.dataset.view; renderSkills();
+});
+const DOCS = {
+  skills: {
+    toc: [
+      { id: "sk-what", label: "Qu'est-ce qu'un Skill ?" },
+      { id: "sk-llms", label: "Compatibilité multi-LLM" },
+      { id: "sk-install", label: "Installer un Skill", sub: true },
+      { id: "sk-struct", label: "Structure d'un Skill (.claude/skills)" },
+      { id: "sk-add", label: "Ajouter au catalogue", sub: true }
+    ],
+    html: `
+      <h2>Guide d'utilisation &amp; création de Skills</h2>
+      <p class="doc-lead">Tout ce qu'il faut pour installer, réutiliser et publier des skills compatibles avec Claude, ChatGPT, Gemini, Codex et modèles locaux.</p>
+      <h3 id="sk-what">Qu'est-ce qu'un Skill ?</h3>
+      <p>Un <strong>Skill</strong> est un dossier autonome centré autour d'un fichier <code>SKILL.md</code> qui donne à n'importe quel LLM une méthode précise, des garde-fous et des scripts ou templates prêts à l'emploi.</p>
+      <ul>
+        <li><strong>Créés par moi :</strong> développés et testés par moi (ex. <code>project-brain</code>).</li>
+        <li><strong>Recommandés :</strong> sélection vérifiée de la communauté avec la raison de la recommandation.</li>
+      </ul>
+      <h3 id="sk-llms">Compatibilité multi-LLM</h3>
+      <p>Chaque fiche affiche les LLMs testés dans ses tags (<code>Claude</code>, <code>ChatGPT</code>, <code>Gemini</code>, <code>Codex</code>, <code>Local</code>).</p>
+      <h4 id="sk-install">Installer un Skill</h4>
+      <pre># Via CLI (Claude Code, Antigravity, Codex)\nnpx skills add anthropics/skills@frontend-design\n\n# Via ChatGPT / Gemini Web\nCopier le contenu de SKILL.md → coller dans Custom Instructions / Gem</pre>
+      <h3 id="sk-struct">Structure d'un Skill dans le dépôt</h3>
+      <pre>.claude/skills/{skill-name}/\n├── SKILL.md          # Frontmatter YAML (name, description, llms, tags) + instructions\n├── scripts/          # Scripts optionnels (Python / Node)\n└── templates/        # Gabarits HTML / Markdown optionnels</pre>
+      <h4 id="sk-add">Ajouter au catalogue</h4>
+      <p>Pousse le dossier dans <code>.claude/skills/</code> (ou ajoute une entrée dans <code>recommended.json</code>) : GitHub Actions régénère automatiquement <code>skills.json</code>.</p>
+    `
+  },
+  artifacts: {
+    toc: [
+      { id: "art-what", label: "Qu'est-ce qu'un Artifact ?" },
+      { id: "art-types", label: "Types d'Artifacts" },
+      { id: "art-single", label: "1. Single-Skill Artifacts", sub: true },
+      { id: "art-multi", label: "2. Multi-Skill Artifacts", sub: true },
+      { id: "art-tpl", label: "3. Templates visuels (Claude Design)", sub: true },
+      { id: "art-steps", label: "Créer un Artifact étape par étape" }
+    ],
+    html: `
+      <h2>Artifact Contribution Guide</h2>
+      <p class="doc-lead">Un Artifact est la preuve concrète de ce qu'un Skill + un Prompt produisent sur une tâche réelle (avant/après, aperçu interactif, prompt réutilisable).</p>
+      <h3 id="art-what">Qu'est-ce qu'un Artifact ?</h3>
+      <p>Chaque artifact capture 4 éléments essentiels :</p>
+      <ul>
+        <li><strong>Le Skill utilisé</strong> (et la compatibilité LLM).</li>
+        <li><strong>Le Prompt exact</strong> copiable en 1 clic.</li>
+        <li><strong>Le Template</strong> (Document, UI mockups, Slides, Wireframe, etc.).</li>
+        <li><strong>Le résultat final</strong> (aperçu HTML interactif, capture ou JSON).</li>
+      </ul>
+      <h3 id="art-types">Types d'Artifacts</h3>
+      <h4 id="art-single">1. Single-Skill Artifacts</h4>
+      <p>Un seul skill exécute la tâche de bout en bout (ex. <code>project-brain</code> → <em>Project Brain HTML</em>).</p>
+      <pre>/artifacts/{skill-name}/{artifact-name}/\n├── artifact.json     # Métadonnées (template, skill_id, prompt, llms)\n├── preview.html      # Rendu UTF-8 autonome\n└── assets/           # Captures ou schémas</pre>
+      <h4 id="art-multi">2. Multi-Skill Artifacts (Orchestration)</h4>
+      <p>Plusieurs skills enchaînés (ex. <code>taste</code> → <code>frontend-design</code> → <code>chrome-devtools</code> pour créer une vitrine complète).</p>
+      <h4 id="art-tpl">3. Templates visuels (style Claude Design)</h4>
+      <p>Permet aux visiteurs de filtrer par format de sortie : <em>Mobile app</em>, <em>Slides</em>, <em>Document</em>, <em>Wireframe</em>, <em>UI mockups</em>, <em>Research</em>, <em>HTML email</em>, <em>Color + type</em>, <em>Animation</em>, <em>3D object</em>.</p>
+      <h3 id="art-steps">Créer un Artifact étape par étape</h3>
+      <p>1) Choisir le template · 2) Enregistrer le rendu en HTML UTF-8 · 3) Ajouter son entrée dans <code>artifacts.json</code> avec le <code>skill_id</code> et le <code>prompt</code> · 4) Pousser sur GitHub.</p>
+    `
+  }
+};
+
+function renderDoc(key) {
+  const d = DOCS[key] || DOCS.skills;
+  document.getElementById("doc-content").innerHTML = d.html;
+  document.getElementById("doc-toc").innerHTML = `<p class="doc-toc-title">Navigation</p>`
+    + d.toc.map(x => `<a href="#${x.id}" class="${x.sub ? 'sub' : ''}" onclick="event.preventDefault();document.getElementById('${x.id}').scrollIntoView({behavior:'smooth'})">${x.label}</a>`).join("");
+}
+document.querySelectorAll("[data-doc]").forEach(b => b.onclick = () => {
+  document.querySelectorAll("[data-doc]").forEach(x => x.classList.remove("active"));
+  b.classList.add("active"); renderDoc(b.dataset.doc);
+});
+renderDoc("skills");
+renderSkills(); renderArtifacts();
+</script>
+</body>
+</html>

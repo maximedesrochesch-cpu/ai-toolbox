@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Toolbox — Comprendre &amp; Installer l'IA — Build Brain</title>
+<style>
+:root {
+  --ink: #0A0C0F; --accent: #1327E8; --accent-wash: #E7EAFD;
+  --paper: #F9F9F9; --surface: #FFFFFF;
+  --line: #E2E4E7; --body: #43484E; --muted: #8B9096;
+  --success: #00875A; --success-wash: #E3FCEF;
+  --warn: #B45309; --warn-wash: #FEF3C7;
+  --danger: #DE350B; --danger-wash: #FFEBE6;
+  --auto: #0065FF; --auto-wash: #DEEBFF;
+  --purple: #403294; --purple-wash: #EAE6FF;
+  --teal: #008DA6; --teal-wash: #E6FCFF;
+  --gray: #6B7280; --gray-wash: #E5E7EB;
+  --shadow: 0 12px 40px rgba(0,0,0,.18);
+  --r: 6px; --r-lg: 10px;
+  --sans: "Archivo", "Helvetica Neue", -apple-system, "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: #F4F5F6; --paper: #0E1013; --surface: #171B21;
+    --line: #2A2F37; --body: #D7DADD; --muted: #9AA0A6;
+    --accent: #6B79FF; --accent-wash: #1B2050;
+    --success: #36B37E; --success-wash: #0E3824;
+    --warn: #FBBF24; --warn-wash: #382800;
+    --danger: #FF5630; --danger-wash: #42140A;
+    --auto: #4C9AFF; --auto-wash: #0747A6;
+    --purple: #998DD9; --purple-wash: #251E4A;
+    --teal: #00C7E6; --teal-wash: #0A2E36;
+    --gray: #9CA3AF; --gray-wash: #374151;
+    --shadow: 0 12px 40px rgba(0,0,0,.55);
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--body); font-family: var(--sans); line-height: 1.5; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 32px 16px 80px; }
+header.brain-head h1 { color: var(--ink); font-size: 26px; margin: 0 0 6px; }
+.meta { color: var(--muted); font-size: 14px; }
+nav.brain-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; position: sticky; top: 0; background: var(--paper); padding: 10px 0; z-index: 10; border-bottom: 1px solid var(--line); align-items: center; }
+nav.brain-nav a { color: var(--accent); text-decoration: none; font-size: 13px; font-weight: 500; padding: 6px 10px; border-radius: var(--r); border: 1px solid var(--line); background: var(--surface); }
+nav.brain-nav a:hover { background: var(--accent-wash); }
+section.brain-sec { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 24px; margin-bottom: 20px; scroll-margin-top: 64px; }
+section.brain-sec h2 { color: var(--ink); font-size: 18px; margin: 0 0 8px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+section.brain-sec .hint { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: var(--r); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.3px; white-space: nowrap; }
+.badge-blue { background: var(--accent-wash); color: var(--accent); }
+.badge-green { background: var(--success-wash); color: var(--success); }
+.badge-purple { background: var(--purple-wash); color: var(--purple); }
+.badge-orange { background: var(--warn-wash); color: var(--warn); }
+.badge-teal { background: var(--teal-wash); color: var(--teal); }
+.badge-ro { background: var(--gray-wash); color: var(--gray); }
+.badge-rw { background: var(--success-wash); color: var(--success); }
+.outcome-hero { background: linear-gradient(135deg, var(--surface) 0%, var(--accent-wash) 100%); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: var(--r-lg); padding: 20px 22px; margin-bottom: 20px; }
+.outcome-hero-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.outcome-hero-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.7px; color: var(--accent); }
+.outcome-hero-text { font-size: 16px; font-weight: 600; color: var(--ink); margin: 0 0 14px; }
+.kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.kpi-chip { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 12px; }
+.kpi-chip .k-lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; font-weight: 600; }
+.kpi-chip .k-val { font-size: 14px; font-weight: 700; color: var(--ink); margin-top: 2px; }
+.diagram-box { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; margin: 14px 0 18px; overflow-x: auto; }
+.diagram-cap { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); margin-bottom: 8px; }
+.diagram-box svg { width: 100%; height: auto; display: block; min-width: 580px; }
+.flow-row { display: grid; grid-template-columns: 1fr 24px 1fr 24px 1fr; gap: 6px; align-items: stretch; }
+.flow-card { background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--r); padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+.flow-card.is-build { background: var(--accent-wash); border-color: var(--accent); }
+.flow-card.is-outcome { background: var(--success-wash); border-color: var(--success); }
+.flow-lbl { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); }
+.flow-card.is-build .flow-lbl { color: var(--accent); }
+.flow-card.is-outcome .flow-lbl { color: var(--success); }
+.flow-val { font-size: 13.5px; font-weight: 600; color: var(--ink); line-height: 1.4; }
+.flow-sub { font-size: 11.5px; color: var(--muted); margin-top: auto; padding-top: 4px; }
+.flow-arrow { display: flex; align-items: center; justify-content: center; color: var(--accent); font-size: 18px; font-weight: 700; }
+.ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 12px 0; }
+.ba-card { background: var(--paper); border: 1.5px solid var(--line); border-radius: var(--r); padding: 13px 15px; }
+.ba-card.ba-before { border-left: 4px solid var(--danger); }
+.ba-card.ba-after { border-left: 4px solid var(--success); background: var(--success-wash); }
+.ba-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+.ba-before .ba-tag { color: var(--danger); }
+.ba-after .ba-tag { color: var(--success); }
+.ba-text { font-size: 13.5px; color: var(--ink); line-height: 1.45; }
+.vf-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 12px 0 4px; }
+.vf-step { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); padding: 11px 12px; }
+.vf-num { font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 3px; }
+.vf-title { font-size: 13.5px; font-weight: 700; color: var(--ink); margin-bottom: 3px; }
+.vf-out { font-size: 12px; color: var(--muted); line-height: 1.35; }
+@media (max-width: 720px) {
+  .flow-row { grid-template-columns: 1fr; }
+  .flow-arrow { transform: rotate(90deg); padding: 2px 0; }
+  .ba-grid, .vf-grid { grid-template-columns: 1fr; }
+}
+table.data-table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13.5px; }
+table.data-table th, table.data-table td { border: 1px solid var(--line); padding: 9px 11px; text-align: left; vertical-align: top; }
+table.data-table th { background: var(--paper); color: var(--ink); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.3px; }
+.sec-blocks { margin-top: 10px; }
+.block { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); padding: 11px 14px; margin: 8px 0; font-size: 14px; line-height: 1.5; }
+.block:hover { border-color: var(--accent); }
+.block:focus { outline: none; background: var(--surface); box-shadow: 0 0 0 2px var(--accent); }
+.add-btn { display: block; width: 100%; background: none; border: 1.5px dashed var(--line); border-radius: var(--r); padding: 9px 12px; color: var(--muted); font-size: 13px; font-weight: 600; cursor: pointer; margin: 8px 0 0; font-family: inherit; transition: border-color .15s, color .15s; }
+.add-btn:hover { border-color: var(--accent); color: var(--accent); }
+.wb-phase { margin: 20px 0 8px; display: flex; align-items: baseline; gap: 10px; }
+.wb-phase h3 { font-size: 13px; margin: 0; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+.wb-count { font-size: 12px; color: var(--muted); font-weight: 600; }
+.wb-item, .res-item { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; margin: 6px 0; display: flex; align-items: center; gap: 10px; cursor: pointer; transition: border-color .15s, background .15s; flex-wrap: wrap; }
+.wb-item:hover, .res-item:hover { border-color: var(--accent); background: var(--surface); }
+.wb-t, .res-t { font-weight: 600; font-size: 14.5px; color: var(--ink); }
+.res-t { flex: 1; min-width: 180px; }
+.wb-chev { margin-left: auto; color: var(--muted); font-size: 18px; line-height: 1; }
+.wb-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.48); display: none; align-items: center; justify-content: center; padding: 18px; z-index: 60; }
+.wb-overlay.open { display: flex; }
+.wb-modalwrap { position: relative; max-width: 560px; width: 100%; }
+.wb-modal { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); max-height: 86vh; overflow: auto; padding: 22px 24px; color: var(--body); }
+.wb-modal h3 { margin: 0 0 2px; font-size: 19px; padding-right: 32px; color: var(--ink); border-radius: 6px; }
+.wb-modal .wb-meta { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+.wb-row { display: flex; gap: 10px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 14px; align-items: flex-start; }
+.wb-row b { min-width: 135px; color: var(--muted); font-weight: 600; padding-top: 2px; font-size: 13px; }
+.wb-row span[contenteditable] { flex: 1; border-radius: 6px; padding: 2px 6px; color: var(--ink); word-break: break-word; }
+.wb-row span[contenteditable]:focus { outline: 2px solid var(--accent); background: var(--paper); }
+.wb-close { position: absolute; top: 14px; right: 16px; background: none; border: none; font-size: 22px; color: var(--muted); cursor: pointer; line-height: 1; z-index: 2; }
+.wb-statusbtns { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.wb-statusbtns button { border: 1.5px solid var(--line); background: var(--surface); color: var(--muted); border-radius: 99px; padding: 5px 13px; font-size: 12.5px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.wb-statusbtns button.on-todo { background: var(--gray-wash); color: var(--gray); border-color: var(--gray); }
+.wb-statusbtns button.on-doing { background: var(--warn-wash); color: var(--warn); border-color: var(--warn); }
+.wb-statusbtns button.on-done { background: var(--success-wash); color: var(--success); border-color: var(--success); }
+.res-open-link { font-size: 12px; font-weight: 600; color: var(--accent); text-decoration: none; padding: 3px 8px; border: 1px solid var(--line); border-radius: var(--r); white-space: nowrap; }
+.field[contenteditable="true"], td[contenteditable="true"] { border-radius: var(--r); transition: box-shadow 0.15s, background 0.15s; }
+.field[contenteditable="true"]:focus, td[contenteditable="true"]:focus { outline: none; background: var(--surface); box-shadow: 0 0 0 2px var(--accent); }
+.brain-toolbar { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+.brain-status { font-size: 12px; color: var(--muted); font-weight: 500; }
+.brain-save-btn { cursor: pointer; background: var(--accent); color: #fff; border: none; border-radius: var(--r); padding: 6px 12px; font-size: 12px; font-weight: 600; font-family: inherit; }
+footer.brain-foot { color: var(--muted); font-size: 12px; margin-top: 40px; border-top: 1px solid var(--line); padding-top: 16px; }
+.st-badge { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+.st-exists { background: var(--success-wash); color: var(--success); }
+.st-improve { background: var(--warn-wash); color: var(--warn); }
+.st-build { background: var(--accent-wash); color: var(--accent); }
+.prompt-card { background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: var(--r); padding: 12px 14px; margin: 8px 0; }
+.prompt-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+.prompt-title { font-weight: 700; font-size: 14px; color: var(--ink); }
+.prompt-text { font-size: 13px; color: var(--body); line-height: 1.5; white-space: pre-wrap; }
+.copy-btn { border: 1.5px solid var(--accent); background: var(--accent-wash); color: var(--accent); border-radius: 99px; padding: 5px 13px; font-size: 12.5px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.copy-btn:hover { background: var(--accent); color: var(--surface); }
+.audit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 12px 0; }
+.audit-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; font-size: 13.5px; }
+.audit-card h4 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .4px; color: var(--accent); }
+.trd-h { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 18px 0 6px; }
+.audit-verdict { margin: 10px 0; padding: 10px 14px; border-radius: var(--r); background: var(--success-wash); color: var(--success); font-weight: 700; font-size: 13.5px; }
+@media (max-width: 760px) { .data-table { display: block; overflow-x: auto; } .wrap code { overflow-wrap: anywhere; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="brain-head">
+<h1>AI Toolbox — Comprendre &amp; Installer l'IA</h1>
+<div class="meta"><span class="badge badge-blue">Build Project · V2</span> · Cible 2026-12-28 · Client : personnel · Domaine : ia-agentique · web-dev</div>
+</header>
+<nav class="brain-nav"><a href="#purpose">1. Résultat</a><a href="#prd">2. PRD</a><a href="#scenarios">3. Scénarios</a><a href="#architecture">4. Architecture (TRD)</a><a href="#work-breakdown">5. Work Breakdown</a><a href="#scope">6. Périmètre</a><a href="#done">7. Done means</a><a href="#resources">8. Ressources</a><a href="#open">9. Questions</a><a href="#apiv">10. APIV</a></nav>
+
+<div class="outcome-hero">
+  <div class="outcome-hero-top"><span class="outcome-hero-label">🎯 Outcome à vue d'œil</span><span class="badge badge-blue">Choix 1 retenu · Boîte à outils guidée</span></div>
+  <p class="outcome-hero-text">Une boîte à outils statique sur GitHub Pages qui explique clairement quand et comment utiliser chaque brique IA (Skills, Plugins, Subagents, Agent Teams, Workflows, Hooks, Automations, MCP) et réunit par catégories les meilleurs outils et systèmes gratuits sur GitHub.</p>
+  <div class="kpi-strip">
+    <div class="kpi-chip"><div class="k-lbl">Échéance</div><div class="k-val">2026-12-28</div></div>
+    <div class="kpi-chip"><div class="k-lbl">4 espaces clairs</div><div class="k-val">Comprendre · Briques · Apps GitHub · Réalisations</div></div>
+    <div class="kpi-chip"><div class="k-lbl">Garde-fou (Refus)</div><div class="k-val">Zéro backend, zéro compte, zéro cours long qui périme.</div></div>
+  </div>
+</div>
+
+<div class="diagram-box">
+  <div class="diagram-cap">Aperçu visuel · Vrai problème → Ce qu'on bâtit → Vrai résultat</div>
+  <div class="flow-row">
+    <div class="flow-card">
+      <div class="flow-lbl">1. Problème réel</div>
+      <div class="flow-val field">Les mots de la niche IA (Skill, Subagent, Workflow, Hook, MCP) sont flous et les bons dépôts gratuits sur GitHub sont dispersés sans mode d'emploi.</div>
+    </div>
+    <div class="flow-arrow" aria-hidden="true">→</div>
+    <div class="flow-card is-build">
+      <div class="flow-lbl">2. Ce qu'on bâtit (langage simple)</div>
+      <div class="flow-val field">Une boîte à outils guidée qui compare visuellement les 8 briques IA (« quand choisir quoi ») et filtre en 1 clic les briques, plugins et systèmes gratuits GitHub.</div>
+    </div>
+    <div class="flow-arrow" aria-hidden="true">→</div>
+    <div class="flow-card is-outcome">
+      <div class="flow-lbl">3. Résultat mesurable</div>
+      <div class="flow-val field">En moins de 30 secondes, un visiteur comprend quelle brique règle son problème et copie la commande ou ouvre le projet gratuit sur GitHub.</div>
+      <div class="flow-sub">Cible : 2026-12-28</div>
+    </div>
+  </div>
+</div>
+
+<section class="brain-sec" id="purpose">
+<h2>1. Résultat visé et flux de valeur</h2>
+<div class="hint">Ce qui change concrètement entre la V1 (simple galerie Skills/Artifacts) et la V2 (Boîte à outils d'apprentissage IA).</div>
+<div class="ba-grid">
+  <div class="ba-card ba-before">
+    <div class="ba-tag">PROBLÈME (AVANT — V1)</div>
+    <div class="ba-text field">La vitrine listait seulement des skills/plugins mélangés et 4 guides textes séparés : un visiteur ne voyait ni la différence entre Skill, Hook, Subagent et Workflow, ni les meilleures apps et automatisations gratuites sur GitHub.</div>
+  </div>
+  <div class="ba-card ba-after">
+    <div class="ba-tag">APRÈS (V2 — AI TOOLBOX)</div>
+    <div class="ba-text field">Le visiteur parcourt un cycle naturel « Comprendre → Choisir → Installer » : matrice comparative claire inspirée d'Anthropic, catalogue filtrable par type de brique, et espace dédié aux Apps &amp; Systèmes gratuits populaires sur GitHub.</div>
+  </div>
+</div>
+<div class="vf-grid">
+  <div class="vf-step">
+    <div class="vf-num">1. Comprendre</div>
+    <div class="vf-title field">Boussole des 8 briques</div>
+    <div class="vf-out field">Tableau + cartes : C'est quoi, Qui décide, Mémoire, Quand l'utiliser</div>
+  </div>
+  <div class="vf-step">
+    <div class="vf-num">2. Filtrer</div>
+    <div class="vf-title field">Briques &amp; Plugins</div>
+    <div class="vf-out field">Par type (Skill, Plugin, Workflow, Hook, MCP…) et par catégorie</div>
+  </div>
+  <div class="vf-step">
+    <div class="vf-num">3. Explorer</div>
+    <div class="vf-title field">Apps &amp; Systèmes GitHub</div>
+    <div class="vf-out field">Projets complets gratuits/open-source expliqués simplement</div>
+  </div>
+  <div class="vf-step">
+    <div class="vf-num">4. Appliquer</div>
+    <div class="vf-title field">Copie 1-clic &amp; Preuves</div>
+    <div class="vf-out field">Commande prête à coller + exemples réels dans Réalisations</div>
+  </div>
+</div>
+<button type="button" class="add-btn" onclick="addBlock(this)">+ Ajouter un bloc</button>
+</section>
+
+<section class="brain-sec" id="prd">
+<h2>2. PRD — Quoi et pourquoi <span class="badge badge-orange">Obligatoire</span></h2>
+<div class="hint">Le PRD dit quoi et pourquoi, avec les mots simples de l'utilisateur.</div>
+<div class="sec-blocks">
+  <div class="block"><strong>Problème (en ses mots) :</strong> « Tout le monde parle de skills, hooks, MCP, subagents et workflows, mais personne n'explique clairement quand utiliser l'un plutôt que l'autre, ni où trouver les meilleurs systèmes gratuits sur GitHub. »</div>
+  <div class="block"><strong>Pour qui :</strong> Créateurs, professionnels curieux et développeurs qui utilisent Claude, ChatGPT, Gemini, Codex ou des modèles locaux et veulent faire évoluer leurs compétences IA concrètement.</div>
+  <div class="block"><strong>Besoin :</strong> Démystifier le vocabulaire IA en quelques secondes et accéder à une sélection fiable d'outils gratuits classés par rôle réel.</div>
+  <div class="block"><strong>Proposition de valeur :</strong> Une vitrine francophone qui marie la clarté pédagogique du tableau comparatif d'Anthropic avec une boîte à outils actionnable (tes créations, les meilleurs plugins/hooks/workflows et les systèmes gratuits populaires sur GitHub).</div>
+  <div class="block"><strong>Différenciation — « Pourquoi pas X seul ? » :</strong> 1) Une liste GitHub <em>Awesome</em> seule noie le lecteur sous 300 liens sans dire quand s'en servir ; 2) La doc officielle d'Anthropic seule explique Claude Code en anglais technique sans rassembler les dépôts gratuits multi-LLM ; 3) Un cours en ligne seul prend des heures et vieillit vite.</div>
+  <div class="block"><strong>Mesures de succès :</strong> 1) 8 briques IA comparées sur 6 critères clairs ; 2) Catalogue enrichi couvrant au moins 6 types de briques + 10 apps/systèmes gratuits GitHub dès la V2 ; 3) Chaque fiche comporte sa phrase « Quand l'utiliser » et une action en 1 clic.</div>
+  <div class="block"><strong>Hypothèses :</strong> Un visiteur retient mieux les concepts s'il peut cliquer directement sur « Voir les outils de cette brique » depuis le tableau comparatif (vérifié sur la maquette avant le code).</div>
+</div>
+<button type="button" class="add-btn" onclick="addBlock(this)">+ Ajouter un bloc</button>
+</section>
+
+<section class="brain-sec" id="scenarios">
+<h2>3. Scénarios &amp; Personas</h2>
+<div class="hint">Les 3 parcours clés servis par la nouvelle vitrine.</div>
+<div class="sec-blocks">
+  <div class="block"><strong>Parcours 1 — Démêler deux concepts flous :</strong> Julie hésite entre créer une recette (<em>Skill</em>), un ouvrier (<em>Subagent</em>) ou un enchaînement (<em>Workflow</em>) → ouvre <strong>Comprendre les briques</strong> → lit le tableau côte à côte (« Qui décide de la suite ? » / « Quand choisir quoi ? ») → clique sur « Explorer les Workflows » et tombe directement sur les bons outils.</div>
+  <div class="block"><strong>Parcours 2 — Trouver un système gratuit sur GitHub :</strong> Marc cherche un système d'automatisation ou d'orchestration gratuit à cloner → ouvre <strong>Apps &amp; Systèmes GitHub</strong> → filtre par <em>Workflows &amp; Orchestration</em> ou <em>Hooks &amp; Garde-fous</em> → lit l'explication simple + la licence gratuite et copie le <code>git clone</code>.</div>
+  <div class="block"><strong>Parcours 3 — Ajouter une pépite au catalogue (Maxime) :</strong> Maxime découvre un super repo GitHub gratuit → ajoute un bloc JSON dans <code>github_apps.json</code> ou <code>recommended.json</code> → lance <code>python3 scripts/build_catalog.py</code> → le site est prêt sans toucher au HTML.</div>
+</div>
+<button type="button" class="add-btn" onclick="addBlock(this)">+ Ajouter un bloc</button>
+</section>
+
+<section class="brain-sec" id="architecture">
+<h2>4. Architecture technique &amp; TRD</h2>
+<div class="hint">Même base statique légère et gratuite, enrichie en vert avec les 2 nouveaux fichiers de données pédagogiques et GitHub.</div>
+<div class="diagram-box">
+  <div class="diagram-cap">Flux de données statique · Ce qu'on garde (bleu) et ce qu'on ajoute en V2 (vert)</div>
+  <svg viewBox="0 0 780 175" xmlns="http://www.w3.org/2000/svg">
+    <defs><marker id="arr-a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="var(--accent)"/></marker></defs>
+    <rect x="14" y="16" width="225" height="66" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+    <text x="126" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--accent)">EXISTANT (ENRICHI)</text>
+    <text x="126" y="56" text-anchor="middle" font-size="11.5" fill="var(--ink)">.claude/skills + recommended.json</text>
+    <text x="126" y="72" text-anchor="middle" font-size="10.5" fill="var(--muted)">+ kind (hook, workflow, mcp) + when_to_use</text>
+
+    <rect x="14" y="94" width="225" height="66" rx="8" fill="var(--success-wash)" stroke="var(--success)" stroke-width="1.5"/>
+    <text x="126" y="116" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--success)">NOUVEAU EN V2</text>
+    <text x="126" y="134" text-anchor="middle" font-size="11.5" fill="var(--ink)">concepts.json + github_apps.json</text>
+    <text x="126" y="150" text-anchor="middle" font-size="10.5" fill="var(--muted)">8 briques comparées + repos gratuits</text>
+
+    <line x1="239" y1="50" x2="294" y2="82" stroke="var(--accent)" stroke-width="2" marker-end="url(#arr-a)"/>
+    <line x1="239" y1="126" x2="294" y2="96" stroke="var(--success)" stroke-width="2" marker-end="url(#arr-a)"/>
+
+    <rect x="300" y="38" width="190" height="100" rx="8" fill="var(--accent-wash)" stroke="var(--accent)" stroke-width="1.5"/>
+    <text x="395" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="var(--accent)">BUILD PYTHON</text>
+    <text x="395" y="86" text-anchor="middle" font-size="12" fill="var(--ink)">scripts/build_catalog.py</text>
+    <text x="395" y="106" text-anchor="middle" font-size="10.5" fill="var(--muted)">Valide &amp; exporte site/data/*.json</text>
+    <text x="395" y="122" text-anchor="middle" font-size="10.5" fill="var(--muted)">+ marketplace.json</text>
+
+    <line x1="490" y1="88" x2="544" y2="88" stroke="var(--accent)" stroke-width="2" marker-end="url(#arr-a)"/>
+
+    <rect x="550" y="24" width="216" height="128" rx="8" fill="var(--surface)" stroke="var(--success)" stroke-width="1.8"/>
+    <text x="658" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="var(--success)">VITRINE TOOLBOX V2</text>
+    <text x="658" y="69" text-anchor="middle" font-size="11.5" fill="var(--ink)">1. Comprendre les briques</text>
+    <text x="658" y="87" text-anchor="middle" font-size="11.5" fill="var(--ink)">2. Briques &amp; Plugins</text>
+    <text x="658" y="105" text-anchor="middle" font-size="11.5" fill="var(--ink)">3. Apps &amp; Systèmes GitHub</text>
+    <text x="658" y="123" text-anchor="middle" font-size="11.5" fill="var(--ink)">4. Réalisations (+ ★ Favoris)</text>
+  </svg>
+</div>
+<div class="sec-blocks">
+  <div class="block"><strong>Stack retenue :</strong> Python 3 standard library (<code>scripts/build_catalog.py</code> + <code>unittest</code>) et site statique autonome (<code>site/index.html</code> + <code>site/data/*.json</code>) servable localement et sur GitHub Pages.</div>
+  <div class="block"><strong>Arborescence ajoutée/modifiée :</strong> <code>assets/mockup-toolbox-v2.html</code> (maquette à approuver), <code>assets/repo/concepts.json</code>, <code>assets/repo/github_apps.json</code>, <code>assets/repo/recommended.json</code> (enrichi), <code>assets/repo/scripts/build_catalog.py</code>, <code>assets/repo/tests/test_build_catalog.py</code>, <code>assets/repo/site/index.html</code>.</div>
+  <div class="block"><strong>Accès et déploiement :</strong> Aperçu local avec un serveur HTTP ; publication sur GitHub Pages uniquement après validation manuelle de Maxime.</div>
+</div>
+
+<h3 class="trd-h">Inventaire des composantes</h3>
+<table class="data-table">
+  <thead><tr><th>Composante</th><th>Rôle</th><th>Statut</th><th>Livrable lié</th></tr></thead>
+  <tbody>
+    <tr><td>Maquette interactive V2 (<code>mockup-toolbox-v2.html</code>)</td><td>Valider visuellement les 4 espaces et le comparatif façon Anthropic avant de coder</td><td><span class="st-badge st-build">À construire</span></td><td>1.4 Concevoir et valider la maquette Toolbox V2</td></tr>
+    <tr><td>Matrice des 8 briques (<code>concepts.json</code>)</td><td>Comparer Subagents, Skills, Agent Teams, Workflows, Hooks, Automations, MCP, Plugins</td><td><span class="st-badge st-build">À construire</span></td><td>2.4 Créer concepts.json et github_apps.json</td></tr>
+    <tr><td>Catalogue Apps GitHub (<code>github_apps.json</code>)</td><td>Répertorier les meilleures apps et systèmes gratuits sur GitHub par catégorie</td><td><span class="st-badge st-build">À construire</span></td><td>2.4 Créer concepts.json et github_apps.json</td></tr>
+    <tr><td>Générateur Python (<code>build_catalog.py</code>)</td><td>Compiler skills, concepts, apps GitHub et artifacts vers <code>site/data/</code></td><td><span class="st-badge st-improve">À améliorer</span></td><td>2.5 Étendre tests et build_catalog.py</td></tr>
+    <tr><td>Interface statique (<code>site/index.html</code>)</td><td>Afficher les 4 espaces, les filtres croisés, les modales pédagogiques et les favoris</td><td><span class="st-badge st-improve">À améliorer</span></td><td>2.6 Mettre à jour site/index.html en V2</td></tr>
+  </tbody>
+</table>
+<button type="button" class="add-btn" onclick="addTableRow(this)">+ Ajouter une ligne</button>
+
+</section>
+
+<section class="brain-sec" id="work-breakdown">
+<h2>5. Work Breakdown par phase <span class="badge badge-green">Clique un item pour les détails</span></h2>
+<div class="hint">Suivi complet V1 → V2. Clique sur une ligne pour voir les livrables et les 5 niveaux de preuve APIV.</div>
+
+<div class="wb-phase"><h3>Conception</h3><span class="wb-count" data-phase-count="0"></span></div>
+<div class="wb-items" data-phase="0">
+<div class="wb-item" data-status="Fait" data-livrable="Analyse design de someclaudeskills.com et maquette V1 initialisée." data-where="assets/someclaudeskills.com.md + assets/mockup-mvp.html" data-dep="—" data-who="taste + frontend-design" data-proof="Tokens documentés et V1 livrée." onclick="openWbModal(this)"><span class="wb-t">1.1–1.2 Fondations visuelles et schéma V1</span><span class="wb-chev">›</span></div>
+<div class="wb-item" data-status="Fait" data-livrable="Comparatif Avant/Après, choix de l'orientation #1 (Guided AI Toolbox), PROJECT.md, repo-schema.md et Project Brain V2 à jour." data-where="PROJECT.md + assets/repo-schema.md + assets/vitrine-claude-skills_build_brain.html" data-dep="1.1–1.2" data-who="Maxime + Antigravity" data-proof="Décision notée dans la session et check.py vert." onclick="openWbModal(this)"><span class="wb-t">1.3 Redéfinir l'objectif V2 en Boîte à outils IA</span><span class="wb-chev">›</span></div>
+<div class="wb-item" data-status="En cours" data-livrable="Maquette HTML cliquable avec les 4 espaces (Comprendre les briques, Briques &amp; Plugins, Apps &amp; Systèmes GitHub, Réalisations) vérifiée sur mobile et desktop." data-where="assets/mockup-toolbox-v2.html" data-dep="1.3" data-who="frontend-design + Antigravity" data-proof="Linting: HTML/CSS propre | Unit: N/A | Intégration: 4 onglets et filtres interactifs | Manuel: validé par ok de Maxime | Extra: navigateur 1280px + 375px" onclick="openWbModal(this)"><span class="wb-t">1.4 Concevoir et valider la maquette Toolbox V2</span><span class="wb-chev">›</span></div>
+</div>
+<button type="button" class="add-btn" onclick="addWbItem(0)">+ Ajouter un livrable</button>
+
+<div class="wb-phase"><h3>Construction</h3><span class="wb-count" data-phase-count="1"></span></div>
+<div class="wb-items" data-phase="1">
+<div class="wb-item" data-status="Fait" data-livrable="Dépôt local initialisé avec project-brain, premiers skills/plugins et 2 artifacts." data-where="assets/repo/" data-dep="1.1–1.2" data-who="Antigravity" data-proof="Dépôt initial fonctionnel et 2/2 tests V1 verts." onclick="openWbModal(this)"><span class="wb-t">2.1–2.3 Fondation dépôt et site MVP V1</span><span class="wb-chev">›</span></div>
+<div class="wb-item" data-status="À faire" data-livrable="Fichiers concepts.json (8 briques IA comparées), github_apps.json (sélection d'apps/systèmes gratuits populaires) et recommended.json enrichi (workflows, hooks, automations, MCP + when_to_use)." data-where="assets/repo/concepts.json + github_apps.json + recommended.json" data-dep="1.4" data-who="Antigravity" data-proof="Linting: JSON valide | Unit: schéma vérifié par test_build_catalog.py | Intégration: liens GitHub réels | Manuel: lecture simple | Extra: —" onclick="openWbModal(this)"><span class="wb-t">2.4 Créer concepts.json, github_apps.json et enrichir les catégories</span><span class="wb-chev">›</span></div>
+<div class="wb-item" data-status="À faire" data-livrable="Tests unitaires TDD puis mise à jour de build_catalog.py pour exporter concepts.json, skills.json, github_apps.json et artifacts.json." data-where="assets/repo/tests/test_build_catalog.py + scripts/build_catalog.py" data-dep="1.4, 2.4" data-who="tdd + Antigravity" data-proof="Linting: Python propre | Unit: 100% tests unittest verts | Intégration: site/data/*.json générés | Manuel: — | Extra: —" onclick="openWbModal(this)"><span class="wb-t">2.5 Étendre les tests et scripts/build_catalog.py</span><span class="wb-chev">›</span></div>
+<div class="wb-item" data-status="À faire" data-livrable="Interface site/index.html mise à jour avec la boussole comparative, les filtres par type/catégorie, la section Apps &amp; Systèmes GitHub et la modale pédagogique." data-where="assets/repo/site/index.html" data-dep="1.4, 2.5" data-who="frontend-design + Antigravity" data-proof="Linting: JS/HTML sans erreur | Unit: filtres testés | Intégration: charge les 4 JSON | Manuel: parcours 1280px et 375px | Extra: navigateur" onclick="openWbModal(this)"><span class="wb-t">2.6 Mettre à jour site/index.html en V2</span><span class="wb-chev">›</span></div>
+</div>
+<button type="button" class="add-btn" onclick="addWbItem(1)">+ Ajouter un livrable</button>
+
+<div class="wb-phase"><h3>Tests</h3><span class="wb-count" data-phase-count="2"></span></div>
+<div class="wb-items" data-phase="2">
+<div class="wb-item" data-status="À faire" data-livrable="Suite complète test_build_catalog.py + check.py + test_all.py." data-where="assets/repo/tests/" data-dep="2.5, 2.6" data-who="verify + Antigravity" data-proof="Tous les tests automatiques passent au vert." onclick="openWbModal(this)"><span class="wb-t">3.1 Passer les vérifications automatiques (repo)</span><span class="wb-chev">›</span></div>
+<div class="wb-item" data-status="À faire" data-livrable="Parcours navigateur complet (desktop 1280px + mobile 375px, 0 erreur console, rebond depuis le comparatif vers les outils)." data-where="site/index.html" data-dep="2.6" data-who="Antigravity" data-proof="Captures et journal de vérification geste · attendu · vu." onclick="openWbModal(this)"><span class="wb-t">3.2 Vérifier l'interface V2 au navigateur</span><span class="wb-chev">›</span></div>
+</div>
+<button type="button" class="add-btn" onclick="addWbItem(2)">+ Ajouter un livrable</button>
+
+<div class="wb-phase"><h3>Lancement</h3><span class="wb-count" data-phase-count="3"></span></div>
+<div class="wb-items" data-phase="3">
+<div class="wb-item" data-status="À faire" data-livrable="Validation finale par Maxime du contenu et autorisation de publier sur GitHub Pages." data-where="GitHub Pages" data-dep="3.1, 3.2" data-who="👤 Maxime" data-proof="Case 👤 cochée par Maxime avant tout git push public." onclick="openWbModal(this)"><span class="wb-t">4.1 Validation par Maxime et mise en ligne GitHub Pages</span><span class="wb-chev">›</span></div>
+</div>
+<button type="button" class="add-btn" onclick="addWbItem(3)">+ Ajouter un livrable</button>
+</section>
+
+<section class="brain-sec" id="scope">
+<h2>6. Périmètre &amp; Hors-périmètre</h2>
+<div class="sec-blocks">
+  <div class="block"><strong>Inclus :</strong> Comparatif interactif des 8 briques IA (inspiré des captures Anthropic), catalogue de briques &amp; plugins filtrable par type/catégorie/LLM, section Apps &amp; Systèmes gratuits sur GitHub, réalisations (<em>artifacts</em>), favoris locaux et copie en 1 clic.</div>
+  <div class="block"><strong>Refus explicite :</strong> Pas de backend, pas d'authentification ni de base de données, pas de cours théoriques longs, aucune publication publique sans accord explicite de Maxime.</div>
+</div>
+<button type="button" class="add-btn" onclick="addBlock(this)">+ Ajouter un bloc</button>
+</section>
+
+<section class="brain-sec" id="done">
+<h2>7. Critères de réussite (Falsifiables)</h2>
+<div class="sec-blocks">
+  <div class="block"><strong>Critère 1 — Pédagogie actionnable :</strong> Les 8 briques IA sont comparées sur les axes clés (<em>C'est quoi, Qui décide, Mémoire, Quand l'utiliser</em>) et chaque brique possède un bouton qui ouvre directement les outils correspondants.</div>
+  <div class="block"><strong>Critère 2 — Boîte à outils GitHub gratuite :</strong> La section « Apps &amp; Systèmes GitHub » affiche des dépôts gratuits/open-source réels filtrables par catégorie (<em>Workflows, Automations, Hooks, Apps, Mémoire</em>) avec commande d'essai et lien vérifié.</div>
+  <div class="block"><strong>Critère 3 — Zéro régression technique :</strong> <code>test_build_catalog.py</code> et <code>check.py</code> sont 100 % verts, et la page ne déborde pas à 375 px sur mobile (0 erreur console).</div>
+</div>
+<button type="button" class="add-btn" onclick="addBlock(this)">+ Ajouter un bloc</button>
+</section>
+
+<section class="brain-sec" id="resources">
+<h2>8. Ressources du domaine <span class="badge badge-blue">Clique une ligne pour les détails</span></h2>
+<div class="res-list">
+<div class="res-item" data-type="Documentation officielle" data-link="https://docs.anthropic.com/en/docs/claude-code/workflows" data-why="Source du tableau comparatif Subagents / Skills / Agent teams / Workflows partagé en capture par Maxime." data-access="🔒 Lecture seule" onclick="openResModal(this)"><span class="res-t">Claude Code Docs — Dynamic Workflows &amp; Subagents</span><span class="badge badge-blue res-type-badge">Documentation officielle</span><span class="badge badge-ro res-access-badge">🔒 Lecture seule</span><span class="wb-chev">›</span></div>
+<div class="res-item" data-type="Documentation officielle" data-link="https://docs.anthropic.com/en/docs/claude-code/hooks" data-why="Référence officielle sur les Hooks, MCP et l'automatisation autour des agents." data-access="🔒 Lecture seule" onclick="openResModal(this)"><span class="res-t">Claude Code Docs — Hooks, Skills &amp; MCP</span><span class="badge badge-blue res-type-badge">Documentation officielle</span><span class="badge badge-ro res-access-badge">🔒 Lecture seule</span><span class="wb-chev">›</span></div>
+<div class="res-item" data-type="Bibliothèque / Repo GitHub" data-link="https://github.com/curiositech/some_claude_skills" data-why="Structure de référence du dépôt catalogue et du manifeste marketplace.json." data-access="🔒 Lecture seule" onclick="openResModal(this)"><span class="res-t">curiositech/some_claude_skills</span><span class="badge badge-purple res-type-badge">Bibliothèque / Repo GitHub</span><span class="badge badge-ro res-access-badge">🔒 Lecture seule</span><span class="wb-chev">›</span></div>
+</div>
+<button type="button" class="add-btn" onclick="addResItem(this)">+ Ajouter une ressource</button>
+</section>
+
+<section class="brain-sec" id="open">
+<h2>9. Questions ouvertes &amp; Risques</h2>
+<div class="sec-blocks">
+  <div class="block"><strong>Question 1 (Nom final) :</strong> Garder le titre <em>AI Toolbox</em> (affiché sur la maquette V2) ou lui donner un sous-titre personnel signé Maxime avant la mise en ligne publique ?</div>
+  <div class="block"><strong>Risque — Effet « mur de texte » :</strong> Comparer 8 briques dans un seul tableau peut fatiguer sur téléphone → paré sur la maquette V2 par une double vue : <strong>Tableau comparatif côte à côte</strong> + <strong>Cartes « Quand choisir quoi ? »</strong> très aérées sur mobile.</div>
+</div>
+<button type="button" class="add-btn" onclick="addBlock(this)">+ Ajouter un bloc</button>
+</section>
+
+
+
+<section class="brain-sec" id="apiv">
+<h2>10. Méthode APIV — Construire avec l'IA</h2>
+<div class="sec-blocks">
+  <div class="block"><strong>A — Alignement :</strong> Choix 1 validé le 2026-12-21 avec bloc d'alignement complet et ligne <code>Visuel : maquette</code>.</div>
+  <div class="block"><strong>P — Plan :</strong> PROJECT.md, schéma JSON, Project Brain V2 et maquette HTML interactive avant tout code.</div>
+  <div class="block"><strong>I — Implémentation :</strong> Tests unitaires Python d'abord (<code>test_build_catalog.py</code>), puis données JSON, <code>build_catalog.py</code> et <code>site/index.html</code>.</div>
+  <div class="block"><strong>V — Vérification :</strong> Suite Python + <code>check.py</code> + test réel au navigateur à 1280 px et 375 px.</div>
+</div>
+<button type="button" class="add-btn" onclick="addBlock(this)">+ Ajouter un bloc</button>
+</section>
+
+
+
+
+
+<footer class="brain-foot">Project brain for <strong>AI Toolbox — Comprendre &amp; Installer l'IA</strong>.</footer>
+</div>
+
+<div class="wb-overlay" id="wb-overlay" onclick="if(event.target===this)closeWbModal()">
+  <div class="wb-modalwrap"><div class="wb-modal">
+    <button type="button" class="wb-close" onclick="closeWbModal()" aria-label="Fermer">×</button>
+    <h3 id="wb-m-title" contenteditable="true"></h3>
+    <div class="wb-meta" id="wb-m-meta"></div>
+    <div class="wb-row"><b>Livrable</b><span id="wb-m-livrable" contenteditable="true"></span></div>
+    <div class="wb-row"><b>Où il vit</b><span id="wb-m-where" contenteditable="true"></span></div>
+    <div class="wb-row"><b>Dépend de</b><span id="wb-m-dep" contenteditable="true"></span></div>
+    <div class="wb-row"><b>Qui / skill</b><span id="wb-m-who" contenteditable="true"></span></div>
+    <div class="wb-row"><b>Preuve que c'est fait</b><span id="wb-m-proof" contenteditable="true"></span></div>
+    <div class="hint">Niveaux de validation : Linting · Tests unitaires · Intégration · Parcours manuel · Outils supplémentaires.</div>
+    <div class="wb-row"><b>Statut</b>
+      <span class="wb-statusbtns">
+        <button type="button" id="wb-st-todo" onclick="setWbStatus('À faire')">À faire</button>
+        <button type="button" id="wb-st-doing" onclick="setWbStatus('En cours')">En cours</button>
+        <button type="button" id="wb-st-done" onclick="setWbStatus('Fait')">Fait</button>
+      </span>
+    </div>
+  </div></div>
+</div>
+
+<div class="wb-overlay" id="res-overlay" onclick="if(event.target===this)closeResModal()">
+  <div class="wb-modalwrap"><div class="wb-modal">
+    <button type="button" class="wb-close" onclick="closeResModal()" aria-label="Fermer">×</button>
+    <h3 id="res-m-title" contenteditable="true"></h3>
+    <div class="wb-meta" id="res-m-meta"></div>
+    <div class="wb-row"><b>Type</b><span id="res-m-type" contenteditable="true"></span></div>
+    <div class="wb-row"><b>Lien</b><span id="res-m-link" contenteditable="true"></span><a id="res-m-open" class="res-open-link" href="#" target="_blank" rel="noopener" style="display:none">↗ Ouvrir</a></div>
+    <div class="wb-row"><b>À quoi ça sert</b><span id="res-m-why" contenteditable="true"></span></div>
+    <div class="wb-row"><b>Accès agent</b>
+      <span class="wb-statusbtns">
+        <button type="button" id="res-st-ro" onclick="setResAccess('🔒 Lecture seule')">🔒 Lecture seule</button>
+        <button type="button" id="res-st-rw" onclick="setResAccess('✏️ Modifiable')">✏️ Modifiable</button>
+      </span>
+    </div>
+  </div></div>
+</div>
+
+<script>
+const WB_PHASES = ["Conception","Construction","Tests","Lancement"];
+const WB_TODO = "À faire", WB_DOING = "En cours", WB_DONE = "Fait";
+const RES_RO = "🔒 Lecture seule", RES_RW = "✏️ Modifiable";
+let wbCurrent = null, resCurrent = null;
+
+function refreshWbCounts() {
+  document.querySelectorAll('.wb-items').forEach(box => {
+    const p = box.dataset.phase;
+    const items = box.querySelectorAll('.wb-item');
+    const done = [...items].filter(i => i.dataset.status === WB_DONE).length;
+    const cnt = document.querySelector('[data-phase-count="' + p + '"]');
+    if (cnt) cnt.textContent = done + " / " + items.length + " fait";
+  });
+}
+function openWbModal(el) {
+  wbCurrent = el;
+  const phase = el.closest('.wb-items').dataset.phase;
+  document.getElementById('wb-m-title').textContent = el.querySelector('.wb-t').textContent;
+  document.getElementById('wb-m-meta').textContent = "Phase : " + (WB_PHASES[phase] || "") + " — clique un texte pour le modifier";
+  document.getElementById('wb-m-livrable').textContent = el.dataset.livrable || "";
+  document.getElementById('wb-m-where').textContent = el.dataset.where || "";
+  document.getElementById('wb-m-dep').textContent = el.dataset.dep || "";
+  document.getElementById('wb-m-who').textContent = el.dataset.who || "";
+  document.getElementById('wb-m-proof').textContent = el.dataset.proof || "";
+  paintWbStatus(el.dataset.status || WB_TODO);
+  document.getElementById('wb-overlay').classList.add('open');
+}
+function paintWbStatus(s) {
+  document.getElementById('wb-st-todo').className = s === WB_TODO ? 'on-todo' : '';
+  document.getElementById('wb-st-doing').className = s === WB_DOING ? 'on-doing' : '';
+  document.getElementById('wb-st-done').className = s === WB_DONE ? 'on-done' : '';
+}
+function setWbStatus(s) {
+  if (!wbCurrent) return;
+  wbCurrent.dataset.status = s;
+  paintWbStatus(s);
+  refreshWbCounts();
+  if (window._brainSaveNow) window._brainSaveNow(false);
+}
+function closeWbModal() {
+  if (wbCurrent) {
+    wbCurrent.querySelector('.wb-t').textContent = document.getElementById('wb-m-title').textContent.trim();
+    wbCurrent.dataset.livrable = document.getElementById('wb-m-livrable').textContent.trim();
+    wbCurrent.dataset.where = document.getElementById('wb-m-where').textContent.trim();
+    wbCurrent.dataset.dep = document.getElementById('wb-m-dep').textContent.trim();
+    wbCurrent.dataset.who = document.getElementById('wb-m-who').textContent.trim();
+    wbCurrent.dataset.proof = document.getElementById('wb-m-proof').textContent.trim();
+    if (window._brainSaveNow) window._brainSaveNow(false);
+  }
+  document.getElementById('wb-overlay').classList.remove('open');
+  wbCurrent = null;
+}
+function addWbItem(phase) {
+  const title = prompt("Titre du nouveau livrable :", "Nouveau livrable");
+  if (title === null) return;
+  const box = document.querySelector('.wb-items[data-phase="' + phase + '"]');
+  if (!box) return;
+  const div = document.createElement('div');
+  div.className = 'wb-item';
+  div.dataset.status = WB_TODO;
+  div.dataset.livrable = "À décrire…";
+  div.dataset.where = "—"; div.dataset.dep = "—"; div.dataset.who = "—"; div.dataset.proof = "—";
+  div.setAttribute('onclick', 'openWbModal(this)');
+  div.innerHTML = '<span class="wb-t"></span><span class="wb-chev">›</span>';
+  div.querySelector('.wb-t').textContent = title.trim() || "Nouveau livrable";
+  box.appendChild(div);
+  refreshWbCounts();
+  if (window._brainSaveNow) window._brainSaveNow(false);
+}
+function openResModal(el) {
+  resCurrent = el;
+  document.getElementById('res-m-title').textContent = el.querySelector('.res-t').textContent;
+  document.getElementById('res-m-meta').textContent = "Ressource du domaine — clique un texte pour le modifier";
+  document.getElementById('res-m-type').textContent = el.dataset.type || "Documentation officielle";
+  const link = el.dataset.link || "";
+  document.getElementById('res-m-link').textContent = link;
+  updateResOpenBtn(link);
+  document.getElementById('res-m-why').textContent = el.dataset.why || "";
+  paintResAccess(el.dataset.access || RES_RO);
+  document.getElementById('res-overlay').classList.add('open');
+}
+function updateResOpenBtn(link) {
+  const a = document.getElementById('res-m-open');
+  if (!a) return;
+  const clean = (link || "").trim();
+  if (clean.startsWith("http://") || clean.startsWith("https://")) { a.href = clean; a.style.display = "inline-block"; }
+  else { a.style.display = "none"; }
+}
+function paintResAccess(acc) {
+  document.getElementById('res-st-ro').className = acc === RES_RO ? 'on-todo' : '';
+  document.getElementById('res-st-rw').className = acc === RES_RW ? 'on-done' : '';
+}
+function setResAccess(acc) {
+  if (!resCurrent) return;
+  resCurrent.dataset.access = acc;
+  const b = resCurrent.querySelector('.res-access-badge');
+  if (b) { b.textContent = acc; b.className = 'badge res-access-badge ' + (acc === RES_RW ? 'badge-rw' : 'badge-ro'); }
+  paintResAccess(acc);
+  if (window._brainSaveNow) window._brainSaveNow(false);
+}
+function closeResModal() {
+  if (resCurrent) {
+    resCurrent.querySelector('.res-t').textContent = document.getElementById('res-m-title').textContent.trim();
+    const tp = document.getElementById('res-m-type').textContent.trim();
+    resCurrent.dataset.type = tp;
+    const tb = resCurrent.querySelector('.res-type-badge');
+    if (tb) tb.textContent = tp;
+    resCurrent.dataset.link = document.getElementById('res-m-link').textContent.trim();
+    resCurrent.dataset.why = document.getElementById('res-m-why').textContent.trim();
+    if (window._brainSaveNow) window._brainSaveNow(false);
+  }
+  document.getElementById('res-overlay').classList.remove('open');
+  resCurrent = null;
+}
+function addResItem(btn) {
+  const title = prompt("Nom de la ressource :", "Nouvelle ressource");
+  if (title === null) return;
+  const sec = btn.closest('section.brain-sec');
+  const list = sec.querySelector('.res-list');
+  if (!list) return;
+  const div = document.createElement('div');
+  div.className = 'res-item';
+  div.dataset.type = "Documentation officielle"; div.dataset.link = "https://…"; div.dataset.why = "À décrire…"; div.dataset.access = RES_RO;
+  div.setAttribute('onclick', 'openResModal(this)');
+  div.innerHTML = '<span class="res-t"></span><span class="badge badge-blue res-type-badge">Documentation officielle</span><span class="badge badge-ro res-access-badge">' + RES_RO + '</span><span class="wb-chev">›</span>';
+  div.querySelector('.res-t').textContent = title.trim() || "Nouvelle ressource";
+  list.appendChild(div);
+  if (window._brainSaveNow) window._brainSaveNow(false);
+  openResModal(div);
+}
+function addTableRow(btn) {
+  let tbl = btn.previousElementSibling;
+  while (tbl && tbl.tagName !== 'TABLE') tbl = tbl.previousElementSibling;
+  if (!tbl) return;
+  const cols = tbl.querySelectorAll('thead th').length || 2;
+  const tbody = tbl.querySelector('tbody') || tbl.appendChild(document.createElement('tbody'));
+  const tr = document.createElement('tr');
+  for (let i = 0; i < cols; i++) {
+    const td = document.createElement('td');
+    td.setAttribute('contenteditable', 'true');
+    td.textContent = "—";
+    td.addEventListener('input', () => window._brainScheduleSave && window._brainScheduleSave());
+    td.addEventListener('blur', () => window._brainSaveNow && window._brainSaveNow(false));
+    tr.appendChild(td);
+  }
+  tbody.appendChild(tr);
+  tr.querySelector('td').focus();
+  if (window._brainSaveNow) window._brainSaveNow(false);
+}
+function copyPrompt(btn) {
+  const card = btn.closest('.prompt-card');
+  const el = card && card.querySelector('.prompt-text');
+  if (!el) return;
+  const text = el.innerText.trim();
+  const done = () => { const old = btn.dataset.label || btn.textContent; btn.dataset.label = old; btn.textContent = '✅ Copié !'; setTimeout(() => { btn.textContent = old; }, 1800); };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done);
+}
+function addPromptCard(btn) {
+  const sec = btn.closest('section.brain-sec');
+  const list = sec.querySelector('.prompt-list');
+  if (!list) return;
+  const div = document.createElement('div');
+  div.className = 'prompt-card';
+  div.innerHTML = '<div class="prompt-head"><span class="prompt-title field">Nouveau workflow</span><button type="button" class="copy-btn" onclick="copyPrompt(this)">📋 Copier le prompt pour l\'agent</button></div><div class="prompt-text field">Objectif : …\nÉtapes : …\nPreuve que c\'est fait : …</div>';
+  list.appendChild(div);
+  div.querySelectorAll('.field').forEach(el => el.setAttribute('contenteditable', 'true'));
+}
+function addBlock(btn) {
+  const sec = btn.closest('section.brain-sec');
+  let container = sec.querySelector('.sec-blocks');
+  if (!container) { container = document.createElement('div'); container.className = 'sec-blocks'; sec.insertBefore(container, btn); }
+  const div = document.createElement('div');
+  div.className = 'block'; div.setAttribute('contenteditable', 'true');
+  div.textContent = "Nouveau bloc — clique et écris…";
+  container.appendChild(div); div.focus();
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeWbModal(); closeResModal(); } });
+(function() {
+  const STORAGE_KEY = "brain_draft_v4_" + location.pathname;
+  const isLocalServer = (location.hostname === "localhost" || location.hostname === "127.0.0.1") && location.pathname.startsWith("/f/");
+  const relPath = isLocalServer ? decodeURIComponent(location.pathname.slice(3)) : "";
+  const nav = document.querySelector("nav.brain-nav");
+  let statusEl = null;
+  if (nav && !nav.querySelector(".brain-toolbar")) {
+    const bar = document.createElement("div");
+    bar.className = "brain-toolbar"; bar.setAttribute("data-transient", "1");
+    bar.innerHTML = '<span class="brain-status" id="brain-save-status">✏️ Cliquer sur un texte pour éditer</span><button type="button" class="brain-save-btn" id="brain-save-btn">💾 Enregistrer</button>';
+    nav.appendChild(bar);
+    statusEl = bar.querySelector("#brain-save-status");
+    bar.querySelector("#brain-save-btn").addEventListener("click", () => saveNow(true));
+  }
+  function setStatus(txt, ok) { if (statusEl) { statusEl.textContent = txt; statusEl.style.color = ok ? "var(--success)" : "var(--muted)"; } }
+  let timer = null;
+  function scheduleSave() { setStatus("⏳ Modifications en cours...", false); if (timer) clearTimeout(timer); timer = setTimeout(() => saveNow(false), 700); }
+  window._brainScheduleSave = scheduleSave;
+  function cleanCloneHtml() {
+    const clone = document.documentElement.cloneNode(true);
+    clone.querySelectorAll("[data-transient]").forEach(el => el.remove());
+    clone.querySelectorAll("[contenteditable]").forEach(el => { if (!el.closest('.wb-modal')) el.removeAttribute("contenteditable"); });
+    clone.querySelectorAll(".wb-overlay.open").forEach(ov => ov.classList.remove("open"));
+    return "<!doctype html>\n" + clone.outerHTML;
+  }
+  async function saveNow(manualDownload) {
+    if (timer) { clearTimeout(timer); timer = null; }
+    if (manualDownload) { if (wbCurrent) closeWbModal(); if (resCurrent) closeResModal(); }
+    const fullHtml = cleanCloneHtml();
+    if (isLocalServer && relPath) {
+      try {
+        const r = await fetch("/api/save", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ path: relPath, content: fullHtml }) });
+        const j = await r.json();
+        if (r.ok && j.ok) { localStorage.removeItem(STORAGE_KEY); setStatus("✓ Enregistré sur le disque", true); return; }
+      } catch (e) {}
+    }
+    if (manualDownload) {
+      const blob = new Blob([fullHtml], { type: "text/html;charset=utf-8" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "vitrine-claude-skills_build_brain.html"; a.click(); URL.revokeObjectURL(a.href);
+      setStatus("✓ Fichier HTML téléchargé", true);
+    } else { setStatus("✓ Sauvegardé", true); }
+  }
+  window._brainSaveNow = saveNow;
+  document.querySelectorAll(".field, .block, td").forEach(el => {
+    el.setAttribute("contenteditable", "true");
+    el.addEventListener("input", scheduleSave);
+    el.addEventListener("blur", () => saveNow(false));
+  });
+  refreshWbCounts();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Toolbox</title>
+  <meta property="og:title" content="AI Toolbox">
+  <meta property="og:description" content="Construis avec l'IA, une brique à la fois. Build with AI, one brick at a time.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Comprendre les briques de l'IA et trouver le bon outil. Understand AI building blocks and find the right tool.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="page-header">
+        <div class="title-col">
+          <h1>AI Toolbox</h1>
+          <p class="page-desc" id="subtitle"></p>
+        </div>
+        <div class="head-actions">
+          <div class="seg" role="group" aria-label="Langue / Language">
+            <button type="button" class="seg-btn" data-lang="fr">FR</button>
+            <button type="button" class="seg-btn" data-lang="en">EN</button>
+          </div>
+          <button type="button" class="btn btn-sm btn-icon" id="themeBtn"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg></button>
+        </div>
+      </div>
+      <nav class="section-nav" id="nav"></nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="panel" id="p-comprendre" hidden></section>
+
+    <section class="panel" id="p-catalogue" hidden>
+      <div class="types" id="types" role="group"></div>
+      <div class="frame">
+        <div class="db-bar">
+          <div class="views-list" id="views" role="group"></div>
+          <div class="db-settings">
+            <div class="seg" id="disp" role="group"></div>
+            <button type="button" class="ico-btn" id="btnFilter" aria-haspopup="dialog" aria-expanded="false"></button>
+            <input type="search" class="search-in" id="q" />
+          </div>
+        </div>
+        <div class="chips-bar" id="chips" hidden></div>
+        <div id="region"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="p-artifacts" hidden></section>
+  </main>
+
+  <div class="peek-bg" id="peekBg" hidden></div>
+  <aside class="peek" id="peek" role="dialog" aria-modal="true" aria-labelledby="pkTitle" hidden>
+    <div class="peek-head">
+      <button type="button" class="fav-star" id="peekFav">★</button>
+      <button type="button" class="btn btn-sm btn-icon" id="peekClose">✕</button>
+    </div>
+    <div class="peek-body" id="peekBody"></div>
+  </aside>
+  <div class="pop" id="pop" role="dialog" hidden></div>
+  <div class="sr-only" id="live" aria-live="polite"></div>
+
+  <noscript>Ce site a besoin de JavaScript. / This site needs JavaScript.</noscript>
+  <script src="data/catalog.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
