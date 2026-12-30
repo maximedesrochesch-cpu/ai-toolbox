@@ -8751,6 +8751,665 @@ window.TOOLBOX = {
    }
   }
  ],
+ "learn": {
+  "checked": {
+   "fr": "30 décembre 2026",
+   "en": "December 30, 2026"
+  },
+  "courses": [
+   {
+    "id": "openai-foundations",
+    "url": "https://academy.openai.com/pages/courses",
+    "by": "OpenAI",
+    "proof": "certificate",
+    "level": "beginner",
+    "langs": [
+     "en"
+    ],
+    "topics": [
+     "productivity",
+     "automation",
+     "ai-agents"
+    ],
+    "time": {
+     "fr": "4 h",
+     "en": "4 h"
+    },
+    "fr": {
+     "name": "AI Foundations",
+     "why": "Trois cours pour passer des premiers prompts aux agents. Le certificat vient quand tu as fini les trois."
+    },
+    "en": {
+     "name": "AI Foundations",
+     "why": "Three courses that take you from first prompts to agents. You get the certificate after all three."
+    }
+   },
+   {
+    "id": "google-educators",
+    "url": "https://grow.google/ai-for-educators/",
+    "by": "Google",
+    "proof": "certificate",
+    "level": "beginner",
+    "langs": [
+     "en"
+    ],
+    "topics": [
+     "learning"
+    ],
+    "time": {
+     "fr": "2 h",
+     "en": "2 h"
+    },
+    "fr": {
+     "name": "Generative AI for Educators",
+     "why": "Apprends à préparer des leçons et du matériel avec Gemini. Conçu pour les personnes qui enseignent."
+    },
+    "en": {
+     "name": "Generative AI for Educators",
+     "why": "Learn to prepare lessons and materials with Gemini. Made for people who teach."
+    }
+   },
+   {
+    "id": "elements-of-ai",
+    "url": "https://www.elementsofai.com/",
+    "by": "University of Helsinki",
+    "proof": "certificate",
+    "level": "beginner",
+    "langs": [
+     "fr",
+     "en"
+    ],
+    "topics": [
+     "learning",
+     "business"
+    ],
+    "fr": {
+     "name": "Elements of AI",
+     "why": "Comprends ce que l'IA peut faire et ses limites, sans coder. Seule la première partie a un certificat gratuit."
+    },
+    "en": {
+     "name": "Elements of AI",
+     "why": "Understand what AI can and can't do, without coding. Only the first part has a free certificate."
+    }
+   },
+   {
+    "id": "semrush-ai-visibility",
+    "url": "https://academy.semrush.com/ai-seo-course",
+    "by": "Semrush",
+    "proof": "certificate",
+    "level": "beginner",
+    "langs": [
+     "en"
+    ],
+    "topics": [
+     "seo",
+     "marketing"
+    ],
+    "fr": {
+     "name": "AI Visibility Essentials",
+     "why": "Fais apparaître une marque dans les réponses de ChatGPT et de Google. L'examen est gratuit aussi."
+    },
+    "en": {
+     "name": "AI Visibility Essentials",
+     "why": "Get a brand to show up in ChatGPT and Google answers. The exam is free too."
+    }
+   },
+   {
+    "id": "n8n-first-workflows",
+    "url": "https://learn.n8n.io/courses/course-v1:n8n+N8N101+2026H2/about",
+    "by": "n8n",
+    "proof": "certificate",
+    "level": "beginner",
+    "langs": [
+     "en"
+    ],
+    "topics": [
+     "automation",
+     "ai-agents"
+    ],
+    "time": {
+     "fr": "2 à 4 h",
+     "en": "2 to 4 h"
+    },
+    "fr": {
+     "name": "Essentials: Your First Workflows",
+     "why": "Construis tes premières automatisations dans n8n. Il te faut un essai gratuit ou ta propre installation."
+    },
+    "en": {
+     "name": "Essentials: Your First Workflows",
+     "why": "Build your first automations in n8n. You need a free trial or your own install."
+    }
+   },
+   {
+    "id": "oracle-ai-foundations",
+    "url": "https://mylearn.oracle.com/ou/learning-path/become-an-oci-ai-foundations-associate-2026/163544",
+    "by": "Oracle",
+    "proof": "certificate",
+    "level": "beginner",
+    "langs": [
+     "en"
+    ],
+    "topics": [
+     "business",
+     "data-analysis"
+    ],
+    "fr": {
+     "name": "OCI AI Foundations Associate",
+     "why": "Prépare un examen officiel sur les bases de l'IA et les services d'Oracle. Le cours et l'examen sont gratuits."
+    },
+    "en": {
+     "name": "OCI AI Foundations Associate",
+     "why": "Prepare for an official exam on AI basics and Oracle's services. Both the course and the exam are free."
+    }
+   },
+   {
+    "id": "kaggle-intro-ml",
+    "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+    "by": "Kaggle (Google)",
+    "proof": "certificate",
+    "level": "python",
+    "langs": [
+     "en"
+    ],
+    "topics": [
+     "data-analysis",
+     "coding"
+    ],
+    "time": {
+     "fr": "3 h",
+     "en": "3 h"
+    },
+    "fr": {
+     "name": "Intro to Machine Learning",
+     "why": "Entraîne tes premiers modèles sur de vraies données, directement dans le navigateur."
+    },
+    "en": {
+     "name": "Intro to Machine Learning",
+     "why": "Train your first models on real data, right in the browser."
+    }
+   },
+   {
+    "id": "huggingface-agents",
+    "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+    "by": "Hugging Face",
+    "proof": "certificate",
+    "level": "python",
+    "langs": [
+     "fr",
+     "en"
+    ],
+    "topics": [
+     "ai-agents",
+     "coding"
+    ],
+    "time": {
+     "fr": "3 à 4 h par semaine",
+     "en": "3 to 4 h a week"
+    },
+    "fr": {
+     "name": "AI Agents Course",
+     "why": "Crée et teste tes propres agents. Un premier certificat arrive dès la fin de l'unité 1."
+    },
+    "en": {
+     "name": "AI Agents Course",
+     "why": "Build and test your own agents. A first certificate comes at the end of unit 1."
+    }
+   },
+   {
+    "id": "cs50-ai",
+    "url": "https://cs50.harvard.edu/ai/",
+    "by": "Harvard",
+    "proof": "certificate",
+    "level": "python",
+    "langs": [
+     "en"
+    ],
+    "topics": [
+     "coding"
+    ],
+    "time": {
+     "fr": "7 semaines",
+     "en": "7 weeks"
+    },
+    "fr": {
+     "name": "CS50's Introduction to AI with Python",
+     "why": "Le plus exigeant de la liste : un projet par semaine. Le certificat de CS50 est gratuit, celui d'edX est payant."
+    },
+    "en": {
+     "name": "CS50's Introduction to AI with Python",
+     "why": "The most demanding one here: a project each week. The CS50 certificate is free, the edX one is paid."
+    }
+   },
+   {
+    "id": "anthropic-fluency",
+    "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+    "by": "Anthropic",
+    "proof": "badge",
+    "level": "beginner",
+    "langs": [
+     "fr",
+     "en"
+    ],
+    "topics": [
+     "productivity",
+     "learning"
+    ],
+    "time": {
+     "fr": "4 h",
+     "en": "4 h"
+    },
+    "fr": {
+     "name": "AI Fluency: Framework & Foundations",
+     "why": "Une méthode pour bien déléguer à l'IA et vérifier ce qu'elle répond."
+    },
+    "en": {
+     "name": "AI Fluency: Framework & Foundations",
+     "why": "A method to delegate well to AI and check what it answers."
+    }
+   },
+   {
+    "id": "claude-101",
+    "url": "https://academy.claude.com/courses/claude-101",
+    "by": "Anthropic",
+    "proof": "badge",
+    "level": "beginner",
+    "langs": [
+     "fr",
+     "en"
+    ],
+    "topics": [
+     "writing",
+     "productivity"
+    ],
+    "time": {
+     "fr": "2 h 30",
+     "en": "2.5 h"
+    },
+    "fr": {
+     "name": "Claude 101",
+     "why": "Prends Claude en main pour le travail de tous les jours."
+    },
+    "en": {
+     "name": "Claude 101",
+     "why": "Get started with Claude for everyday work."
+    }
+   },
+   {
+    "id": "anthropic-small-business",
+    "url": "https://academy.claude.com/courses/ai-fluency-for-small-businesses",
+    "by": "Anthropic",
+    "proof": "badge",
+    "level": "beginner",
+    "langs": [
+     "en"
+    ],
+    "topics": [
+     "business"
+    ],
+    "time": {
+     "fr": "3 h 30",
+     "en": "3.5 h"
+    },
+    "fr": {
+     "name": "AI Fluency for small businesses",
+     "why": "Trouve où l'IA peut aider une petite entreprise."
+    },
+    "en": {
+     "name": "AI Fluency for small businesses",
+     "why": "Find where AI can help a small business."
+    }
+   },
+   {
+    "id": "claude-code-action",
+    "url": "https://academy.claude.com/courses/claude-code-in-action",
+    "by": "Anthropic",
+    "proof": "badge",
+    "level": "code",
+    "langs": [
+     "en"
+    ],
+    "topics": [
+     "coding",
+     "web-design"
+    ],
+    "time": {
+     "fr": "1 h",
+     "en": "1 h"
+    },
+    "fr": {
+     "name": "Claude Code in Action",
+     "why": "Apprends à construire un projet avec Claude Code."
+    },
+    "en": {
+     "name": "Claude Code in Action",
+     "why": "Learn to build a project with Claude Code."
+    }
+   },
+   {
+    "id": "google-genai-intro",
+    "url": "https://www.skills.google/course_templates/536",
+    "by": "Google",
+    "proof": "badge",
+    "level": "beginner",
+    "langs": [
+     "en"
+    ],
+    "topics": [
+     "learning",
+     "productivity"
+    ],
+    "time": {
+     "fr": "45 min",
+     "en": "45 min"
+    },
+    "fr": {
+     "name": "Introduction to Generative AI",
+     "why": "Le plus court : ce qu'est l'IA générative et comment elle fonctionne."
+    },
+    "en": {
+     "name": "Introduction to Generative AI",
+     "why": "The shortest one: what generative AI is and how it works."
+    }
+   },
+   {
+    "id": "make-foundation",
+    "url": "https://academy.make.com/bundles/foundation",
+    "by": "Make",
+    "proof": "badge",
+    "level": "beginner",
+    "langs": [
+     "en"
+    ],
+    "topics": [
+     "automation"
+    ],
+    "time": {
+     "fr": "3 h 30",
+     "en": "3.5 h"
+    },
+    "fr": {
+     "name": "Make Foundation",
+     "why": "Relie tes applications entre elles, sans coder."
+    },
+    "en": {
+     "name": "Make Foundation",
+     "why": "Connect your apps to each other, without coding."
+    }
+   },
+   {
+    "id": "ibm-ai-fundamentals",
+    "url": "https://skillsbuild.org/college-students/course-catalog/artificial-intelligence-fundamentals",
+    "by": "IBM SkillsBuild",
+    "proof": "badge",
+    "level": "beginner",
+    "langs": [
+     "fr",
+     "en"
+    ],
+    "topics": [
+     "learning",
+     "business"
+    ],
+    "time": {
+     "fr": "10 h et plus",
+     "en": "10 h or more"
+    },
+    "fr": {
+     "name": "Artificial Intelligence Fundamentals",
+     "why": "Un tour complet des bases de l'IA, avec des exercices et des quiz notés."
+    },
+    "en": {
+     "name": "Artificial Intelligence Fundamentals",
+     "why": "A full tour of AI basics, with exercises and graded quizzes."
+    }
+   }
+  ],
+  "creators": [
+   {
+    "id": "nick-saraev",
+    "name": "Nick Saraev",
+    "url": "https://www.youtube.com/@nicksaraev",
+    "platform": "YouTube",
+    "followers": 697000,
+    "lang": "en",
+    "topics": [
+     "automation",
+     "ai-agents",
+     "business",
+     "coding"
+    ],
+    "fr": {
+     "why": "Des cours complets et gratuits sur Claude Code et n8n, et comment en vivre."
+    },
+    "en": {
+     "why": "Full free courses on Claude Code and n8n, and how to make a living from them."
+    },
+    "pick": true
+   },
+   {
+    "id": "charlie-hills",
+    "name": "Charlie Hills",
+    "url": "https://charliehills.substack.com",
+    "platform": "Substack",
+    "followers": 81000,
+    "lang": "en",
+    "topics": [
+     "marketing",
+     "writing"
+    ],
+    "fr": {
+     "why": "L'IA pour créer du contenu, surtout sur LinkedIn."
+    },
+    "en": {
+     "why": "AI for creating content, mostly on LinkedIn."
+    },
+    "pick": true
+   },
+   {
+    "id": "kem-glitch",
+    "name": "Kem (@kem_glitch)",
+    "url": "https://www.instagram.com/kem_glitch/",
+    "platform": "Instagram",
+    "followers": 32000,
+    "lang": "en",
+    "topics": [
+     "graphic-design",
+     "web-design",
+     "data-analysis"
+    ],
+    "fr": {
+     "why": "Code créatif, algorithmes de design et organisation des données."
+    },
+    "en": {
+     "why": "Creative code, design algorithms and data organization."
+    },
+    "pick": true
+   },
+   {
+    "id": "kaizn-soze",
+    "name": "@kaizn_soze",
+    "url": "https://www.instagram.com/kaizn_soze/",
+    "platform": "Instagram",
+    "followers": 12000,
+    "lang": "fr",
+    "topics": [
+     "graphic-design",
+     "web-design"
+    ],
+    "fr": {
+     "why": "Technologie créative, avec un point de vue assumé."
+    },
+    "en": {
+     "why": "Creative technology, with a point of view."
+    },
+    "pick": true
+   },
+   {
+    "id": "kevin-stratvert",
+    "name": "Kevin Stratvert",
+    "url": "https://www.youtube.com/@kevinstratvert",
+    "platform": "YouTube",
+    "followers": 4540000,
+    "lang": "en",
+    "topics": [
+     "productivity"
+    ],
+    "fr": {
+     "why": "Des tutoriels simples pour débuter avec les outils de tous les jours."
+    },
+    "en": {
+     "why": "Simple beginner tutorials for everyday tools."
+    }
+   },
+   {
+    "id": "andrej-karpathy",
+    "name": "Andrej Karpathy",
+    "url": "https://www.youtube.com/@AndrejKarpathy",
+    "platform": "YouTube",
+    "followers": 1840000,
+    "lang": "en",
+    "topics": [
+     "coding",
+     "ai-agents"
+    ],
+    "fr": {
+     "why": "Comment les modèles fonctionnent à l'intérieur, expliqué en profondeur."
+    },
+    "en": {
+     "why": "How models work on the inside, explained in depth."
+    }
+   },
+   {
+    "id": "tina-huang",
+    "name": "Tina Huang",
+    "url": "https://www.youtube.com/@TinaHuang1",
+    "platform": "YouTube",
+    "followers": 1410000,
+    "lang": "en",
+    "topics": [
+     "data-analysis",
+     "learning",
+     "coding"
+    ],
+    "fr": {
+     "why": "Apprendre l'IA, le code et les données, étape par étape."
+    },
+    "en": {
+     "why": "Learning AI, code and data, step by step."
+    }
+   },
+   {
+    "id": "nate-herk",
+    "name": "Nate Herk",
+    "url": "https://www.youtube.com/@nateherk",
+    "platform": "YouTube",
+    "followers": 1200000,
+    "lang": "en",
+    "topics": [
+     "automation",
+     "ai-agents"
+    ],
+    "fr": {
+     "why": "Des automatisations et des agents construits à l'écran."
+    },
+    "en": {
+     "why": "Automations and agents built on screen."
+    }
+   },
+   {
+    "id": "matt-wolfe",
+    "name": "Matt Wolfe",
+    "url": "https://www.youtube.com/@mreflow",
+    "platform": "YouTube",
+    "followers": 1050000,
+    "lang": "en",
+    "topics": [
+     "productivity"
+    ],
+    "fr": {
+     "why": "L'actualité de l'IA et les nouveaux outils."
+    },
+    "en": {
+     "why": "AI news and new tools."
+    }
+   },
+   {
+    "id": "liam-ottley",
+    "name": "Liam Ottley",
+    "url": "https://www.youtube.com/@LiamOttley",
+    "platform": "YouTube",
+    "followers": 881000,
+    "lang": "en",
+    "topics": [
+     "business"
+    ],
+    "fr": {
+     "why": "Lancer une entreprise qui vend des services d'IA."
+    },
+    "en": {
+     "why": "Starting a business that sells AI services."
+    }
+   },
+   {
+    "id": "sabrina-ramonov",
+    "name": "Sabrina Ramonov",
+    "url": "https://www.youtube.com/@sabrina_ramonov",
+    "platform": "YouTube",
+    "followers": 495000,
+    "lang": "en",
+    "topics": [
+     "marketing",
+     "business"
+    ],
+    "fr": {
+     "why": "L'IA pour les réseaux sociaux et les entreprises d'une seule personne."
+    },
+    "en": {
+     "why": "AI for social media and one-person businesses."
+    }
+   },
+   {
+    "id": "shubham-sharma",
+    "name": "Shubham Sharma",
+    "url": "https://www.youtube.com/@shubham_sharma",
+    "platform": "YouTube",
+    "followers": 335000,
+    "lang": "fr",
+    "topics": [
+     "productivity",
+     "automation"
+    ],
+    "fr": {
+     "why": "Les outils d'IA et l'automatisation, en français."
+    },
+    "en": {
+     "why": "AI tools and automation, in French."
+    }
+   },
+   {
+    "id": "ludo-salenne",
+    "name": "Ludo Salenne",
+    "url": "https://www.youtube.com/@LudovicSalenne",
+    "platform": "YouTube",
+    "followers": 277000,
+    "lang": "fr",
+    "topics": [
+     "marketing",
+     "productivity"
+    ],
+    "fr": {
+     "why": "Des tutoriels d'IA pour le marketing, en français."
+    },
+    "en": {
+     "why": "AI tutorials for marketing, in French."
+    }
+   }
+  ],
+  "page": {
+   "fr": "formation-ia-gratuite-certificat/",
+   "en": "en/free-ai-courses-with-certificates/"
+  }
+ },
  "period": {
   "fr": "du 22 au 29 décembre 2026",
   "en": "December 22 to 29, 2026"

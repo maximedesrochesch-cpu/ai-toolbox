@@ -9,6 +9,7 @@
   var CONCEPTS = DATA.concepts;
   var ARTIFACTS = DATA.artifacts;
   var TOPICS = DATA.topics;
+  var LEARN = DATA.learn;
   var TREND = DATA.period;
   /* Chaque langue a sa propre adresse, pour que Google montre la bonne. Sans adresse voisine, on change la langue sur place. */
   var ROOT = document.documentElement.dataset.root || '', ALT = document.documentElement.dataset.alt || '';
@@ -16,7 +17,8 @@
   var TX = {
     fr: {
       by: ["Créé par Maxime", "Créé par Maxime, voir son profil GitHub"], subtitle: "Construis avec l'IA, une brique à la fois.",
-      nav: { comprendre: "Comprendre", sujets: "Compétences", catalogue: "Toolbox", artifacts: "Artifacts" },
+      nav: { comprendre: "Comprendre", sujets: "Compétences", catalogue: "Toolbox", apprendre: "Apprendre", artifacts: "Artifacts" },
+      learn: { h: "Apprends l'IA gratuitement", lead: "Des cours gratuits, et des créateurs à suivre. Ouvre une compétence pour voir les outils qui vont avec.", first: "Tu débutes ? Commence par les mots de base", certificate: "Cours avec certificat", badge: "Cours avec badge", badgeD: "Un badge prouve que tu as fini le cours, mais ce n'est pas un certificat. Les cours d'Anthropic donnent un badge.", creators: "Créateurs à suivre", pick: "Choix de Maxime", level: { beginner: "Débutant", code: "Bases de code", python: "Bases de Python" }, lang: { fr: "En français", en: "En anglais" }, subs: function (n) { return n + " abonnés"; }, note: function (d) { return "Vérifié le " + d + ". Une offre gratuite peut changer : regarde la page du cours avant de commencer."; }, tab: "s'ouvre dans un nouvel onglet", all: "Voir tous les cours et créateurs", page: "Page à partager", topic: "Apprendre" },
       topics: { h: "Quelle compétence veux-tu équiper ?", lead: "Choisis-en une pour voir ses responsabilités et ce qu'il faut utiliser pour chacune.", of: "Outils IA pour ", back: "‹ Toutes les compétences", duties: "Responsabilités", dutiesD: "Ouvre-en une pour voir quoi utiliser. La plus importante est en premier.", see: function (n) { return "Voir les " + n + " choix"; }, imp: "Importance", needs: "Ce que le métier demande", rank: "Quoi utiliser", rankD: "La note sur 100 combine l'importance de la tâche dans le métier et ce que le composant en fait. Ce deuxième point est notre avis, sans essai.", ads: "Les plus demandés dans les offres d'emploi : ", src: function (j) { return "Importance des tâches et offres d'emploi : O*NET (États-Unis), métier « " + j + " »."; }, srcL: "Voir la source ↗", lic: "Données du département américain du Travail, traduites et résumées, licence CC BY 4.0.", skills: "Skills", tools: "Outils à maîtriser", kind: { agent: "Agent", process: "Processus" }, get: "Installer", more: function (n) { return "Voir les " + n + " outils dans la toolbox"; }, prop: "Compétences", every: "Toutes les compétences", page: "Page à partager" },
       hero: ["Quel outil IA te faut-il ?", "Skill, MCP, hook, agent : ces mots se ressemblent. Pars de ton besoin."], steps: ["Choisis ce que tu veux faire", "Vois la brique qui le fait", "Copie la commande d'un outil"], start: "Choisir mon besoin", browseAll: "Voir tous les outils", page: "Lire le guide", list: "Par besoin", compare: "Comparer", bricks: "Que veux-tu faire ?", around: "Ce qui les entoure",
       when: "Choisis-le si", avoid: "Évite-le si", ex: "Exemple", see: "Voir : ", crit: "Critère",
@@ -37,7 +39,8 @@
     },
     en: {
       by: ["Made by Maxime", "Made by Maxime, see their GitHub profile"], subtitle: "Build with AI, one brick at a time.",
-      nav: { comprendre: "Understand", sujets: "Topics", catalogue: "Toolbox", artifacts: "Artifacts" },
+      nav: { comprendre: "Understand", sujets: "Topics", catalogue: "Toolbox", apprendre: "Learn", artifacts: "Artifacts" },
+      learn: { h: "Learn AI for free", lead: "Free courses, and creators to follow. Open a topic to see the tools that go with it.", first: "New to this? Start with the basic words", certificate: "Courses with a certificate", badge: "Courses with a badge", badgeD: "A badge proves you finished the course, but it is not a certificate. Anthropic's courses give a badge.", creators: "Creators to follow", pick: "Maxime's pick", level: { beginner: "Beginner", code: "Some coding", python: "Some Python" }, lang: { fr: "In French", en: "In English" }, subs: function (n) { return n + " followers"; }, note: function (d) { return "Checked on " + d + ". A free offer can change: look at the course page before you start."; }, tab: "opens in a new tab", all: "See all courses and creators", page: "Page to share", topic: "Learn" },
       topics: { h: "What do you want to get better at?", lead: "Pick a topic to see its responsibilities and what to use for each one.", of: "AI tools for ", back: "‹ All topics", duties: "Responsibilities", dutiesD: "Open one to see what to use. The most important comes first.", see: function (n) { return "See the " + n + " options"; }, imp: "Importance", needs: "What the field demands", rank: "What to use", rankD: "The score out of 100 combines how important the task is in the field and how much of it the component does. That second part is our opinion, not a test.", ads: "Most requested in job ads: ", src: function (j) { return "Task importance and job ads: O*NET (United States), occupation “" + j + "”."; }, srcL: "See the source ↗", lic: "Data from the U.S. Department of Labor, summarized, CC BY 4.0 license.", skills: "Skills", tools: "Tools to master", kind: { agent: "Agent", process: "Process" }, get: "Install", more: function (n) { return "See all " + n + " tools in the toolbox"; }, prop: "Topics", every: "All topics", page: "Page to share" },
       hero: ["Which AI tool do you need?", "Skill, MCP, hook, agent: the words sound alike. Start from what you need."], steps: ["Pick what you want to do", "See the block that does it", "Copy a tool's command"], start: "Pick what I need", browseAll: "See all tools", page: "Read the guide", list: "By need", compare: "Compare", bricks: "What do you want to do?", around: "What surrounds them",
       when: "Pick it if", avoid: "Skip it if", ex: "Example", see: "See: ", crit: "Criterion",
@@ -345,6 +348,35 @@
   /* L'icône dit de quel sujet il s'agit. Les briques restent réservées aux types d'outils.
      Icônes : Phosphor Icons (github.com/phosphor-icons/core), licence MIT, © 2023 Phosphor Icons. */
   function icon(j) { return '<span class="ticon" style="--h:' + j.icon.hue + '" aria-hidden="true"><svg viewBox="0 0 256 256" fill="currentColor">' + j.icon.svg + '</svg></span>'; }
+  /* ---- Apprendre : cours gratuits et créateurs, reliés aux compétences ---- */
+  function followers(n) {
+    if (n < 1e6) return Math.floor(n / 1000) + (S.lang === 'fr' ? ' k' : 'k');
+    var s = (Math.floor(n / 1e5) / 10).toFixed(1).replace('.0', '');
+    return S.lang === 'fr' ? s.replace('.', ',') + ' M' : s + 'M';
+  }
+  function lesson(x, tags) {
+    var t = T().learn, course = !!x.proof;
+    var meta = course ? [x.by, x.time && L(x.time), t.level[x.level], t.lang[x.langs.indexOf(S.lang) >= 0 ? S.lang : x.langs[0]]] : [x.platform, t.subs(followers(x.followers)), t.lang[x.lang]];
+    return '<li>' + icon(topic(x.topics[0])) + '<div class="learn-b"><h3><a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.name || L(x).name) + '&nbsp;<span aria-hidden="true">↗</span><span class="sr-only"> (' + t.tab + ')</span></a>' + (x.pick ? '<span class="learn-pick">' + t.pick + '</span>' : '') + '</h3><p>' + esc(L(x).why) + '</p><p class="learn-m">' + meta.filter(Boolean).map(esc).join(' · ') + '</p>' +
+      (tags ? '<div class="learn-t">' + x.topics.slice(0, 3).map(function (id) { return '<button type="button" class="learn-tag" data-topic="' + id + '">' + esc(L(topic(id)).name) + '</button>'; }).join('') + '</div>' : '') + '</div></li>';
+  }
+  function lessons(list, tags) { return '<ul class="learn-list" role="list">' + list.map(function (x) { return lesson(x, tags); }).join('') + '</ul>'; }
+  /* Au plus 4 ressources par compétence : 2 cours et 2 créateurs, les plus proches du sujet d'abord */
+  function learnFor(id) {
+    var near = function (xs) { return xs.filter(function (x) { return x.topics.indexOf(id) >= 0; }).sort(function (a, b) { return a.topics.indexOf(id) - b.topics.indexOf(id); }).slice(0, 2); };
+    var list = near(LEARN.courses).concat(near(LEARN.creators)), t = T().learn;
+    return list.length ? '<section><h2 class="topic-h2">' + t.topic + '</h2>' + lessons(list) + '<button type="button" class="txt-btn topic-all" id="learnAll">' + t.all + ' ›</button></section>' : '';
+  }
+  function renderLearn() {
+    var t = T().learn, el = $('p-apprendre'), of = function (p) { return LEARN.courses.filter(function (x) { return x.proof === p; }); };
+    el.innerHTML = '<div class="topic-hd"><h1>' + t.h + '</h1><p>' + t.lead + '</p><button type="button" class="txt-btn topic-all" id="learnFirst">' + t.first + ' ›</button></div>' +
+      '<section><h2 class="topic-h2">' + t.certificate + '</h2>' + lessons(of('certificate'), true) + '</section>' +
+      '<section><h2 class="topic-h2">' + t.badge + '</h2><p class="topic-note">' + t.badgeD + '</p>' + lessons(of('badge'), true) + '</section>' +
+      '<section><h2 class="topic-h2">' + t.creators + '</h2>' + lessons(LEARN.creators, true) + '</section>' +
+      '<p class="topic-src">' + esc(t.note(L(LEARN.checked))) + '</p>' + (LEARN.page && ALT ? '<a class="txt-btn topic-share" href="' + ROOT + L(LEARN.page) + '">' + t.page + '</a>' : '');
+    on(el, '[data-topic]', function (b) { goTopic(b.dataset.topic); $('topicBack').focus({ preventScroll: true }); });
+    $('learnFirst').onclick = function () { go('comprendre'); };
+  }
   function renderTopics() {
     var t = T().topics, j = topic(S.topic), el = $('p-sujets'), h;
     if (!j) {
@@ -377,7 +409,7 @@
           return '<li class="t-' + partType(ranked(d)[0]) + '" data-duty="' + d.id + '"><span class="topic-n" aria-hidden="true">' + (k + 1) + '</span><h3>' + esc(L(d)) + '</h3><p>' + esc(L(d.needs.find(function (n) { return n.score === w; }))) + '</p><span class="topic-imp">' + t.imp + ' ' + bar(w) + '<b>' + w + '</b></span><button type="button" class="txt-btn open-btn2">' + t.see(d.parts.length) + ' ›</button></li>';
         }).join('') + '</ol></section><div class="topic-cols">' + group('skills', more.filter(isSkill)) + group('tools', more.filter(function (i) { return !isSkill(i); })) + '</div>' +
         '<button type="button" class="txt-btn topic-all" id="topicAll">' + t.more(ITEMS.filter(function (i) { return !i.trendOnly && i.topics.indexOf(j.id) >= 0; }).length) + ' ›</button>' +
-        source(j) +
+        learnFor(j.id) + source(j) +
         (L(j).page && ALT ? '<a class="txt-btn topic-share" href="' + ROOT + L(j).page + '">' + t.page + '</a>' : '');
     }
     el.innerHTML = h;
@@ -386,6 +418,7 @@
     on(el, '[data-open]', function (n) { openPeek(n.dataset.open); });
     on(el, '[data-fav]', function (b, e) { e.stopPropagation(); toggleFav(b.dataset.fav); var again = el.querySelector('[data-fav="' + b.dataset.fav + '"]'); if (again) again.focus(); });
     if ($('topicBack')) $('topicBack').onclick = function () { var was = S.topic, wd = S.duty; goTopic(wd ? was : null); el.querySelector(wd ? '[data-duty="' + wd + '"] button' : '[data-topic="' + was + '"]').focus({ preventScroll: !wd }); };
+    if ($('learnAll')) $('learnAll').onclick = function () { go('apprendre'); };
     if ($('topicAll')) $('topicAll').onclick = function () { S.filters = { topic: [S.topic] }; S.type = 'all'; S.view = 'all'; S.q = ''; S.shut = {}; go('catalogue'); };
   }
 
@@ -476,7 +509,7 @@
     $('nav').innerHTML = Object.keys(t.nav).map(function (k) { return '<button type="button" class="sec-tab" data-tab="' + k + '" aria-selected="' + (S.tab === k) + '"' + (S.tab === k ? ' aria-current="page"' : '') + '>' + t.nav[k] + '</button>'; }).join('');
     on($('nav'), '[data-tab]', function (b) { if (b.dataset.tab === 'sujets') S.topic = S.duty = null; go(b.dataset.tab); $('nav').querySelector('[data-tab="' + S.tab + '"]').focus(); });
     Object.keys(t.nav).forEach(function (k) { $('p-' + k).hidden = k !== S.tab; });
-    renderComprendre(); renderTopics(); renderCatalogue(); renderArtifacts();
+    renderComprendre(); renderTopics(); renderCatalogue(); renderLearn(); renderArtifacts();
   }
   document.querySelectorAll('[data-lang]').forEach(function (b) { b.onclick = function () { if (ALT && b.dataset.lang !== S.lang) { location.href = ALT + location.hash; return; } S.lang = b.dataset.lang; save(); closePop(); render(); }; });
   $('themeBtn').onclick = function () { S.theme = S.theme === 'light' ? 'dark' : 'light'; save(); render(); };

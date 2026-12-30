@@ -1154,3 +1154,16 @@ a.topic-share { align-self: flex-start; margin-left: 0; }
 .by { display: inline-flex; align-items: center; gap: 5px; padding: 6px 0; color: var(--mc-body); font-weight: 600; white-space: nowrap; text-decoration: none; }
 .by:hover, .by:focus-visible { color: var(--mc-ink); text-decoration: underline; }
 .guides .by { margin-top: var(--mc-space-3); }
+
+/* Apprendre : cours et créateurs */
+.learn-list { list-style: none; margin: var(--mc-space-3) 0 var(--mc-space-2); padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: var(--mc-space-3); }
+.learn-list li { display: flex; gap: var(--mc-space-3); padding: var(--mc-space-4); background: var(--mc-surface); border: 1.5px solid var(--mc-line); border-radius: 14px; min-width: 0; }
+.learn-list .ticon { width: 44px; height: 44px; border-radius: 12px; }
+.learn-b { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--mc-space-1); } .learn-b p { margin: 0; font-size: var(--mc-text-base); }
+.learn-b h3 { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 2px var(--mc-space-2); font-size: var(--mc-text-md); } .learn-b h3 a { color: var(--mc-ink); text-decoration: none; padding: 2px 0; } .learn-b h3 a:hover { color: var(--mc-electric); text-decoration: underline; }
+.learn-b .learn-m, .doc .learn-m { font-size: var(--mc-text-sm); color: var(--mc-body); }
+.learn-pick { padding: 1px 8px; border-radius: var(--mc-r-full); background: var(--mc-electric-wash); color: var(--mc-electric); font-size: var(--mc-text-xs); font-weight: var(--mc-w-heading); }
+.learn-t { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: var(--mc-space-2); }
+.learn-tag { min-height: 28px; padding: 3px 10px; border: 1px solid var(--mc-line); border-radius: var(--mc-r-full); background: var(--mc-surface-2); color: var(--mc-ink); font: inherit; font-size: var(--mc-text-sm); cursor: pointer; } .learn-tag:hover { border-color: var(--mc-electric); color: var(--mc-electric); }
+@media (max-width: 480px) { .section-nav { margin-inline: -10px; } .sec-tab { padding: 8px 4px; font-size: 12px; } }
+@media (pointer: coarse) { .learn-tag { min-height: 34px; } }
