@@ -4,6 +4,11 @@ window.TOOLBOX = {
   {
    "id": "project-brain",
    "type": "skill",
+   "topics": [
+    "business",
+    "productivity",
+    "project-management"
+   ],
    "repo": "",
    "llms": [
     "Claude",
@@ -34,6 +39,13 @@ window.TOOLBOX = {
   {
    "id": "i-have-adhd",
    "type": "skill",
+   "topics": [
+    "learning",
+    "business",
+    "writing",
+    "productivity",
+    "project-management"
+   ],
    "repo": "ayghri/i-have-adhd",
    "llms": [
     "Claude",
@@ -63,6 +75,12 @@ window.TOOLBOX = {
   {
    "id": "matt-skills",
    "type": "skill",
+   "topics": [
+    "learning",
+    "business",
+    "project-management",
+    "coding"
+   ],
    "repo": "mattpocock/skills",
    "llms": [
     "Claude",
@@ -95,6 +113,21 @@ window.TOOLBOX = {
   {
    "id": "anthropic-skills",
    "type": "skill",
+   "topics": [
+    "web-design",
+    "marketing",
+    "sales",
+    "finance",
+    "learning",
+    "business",
+    "graphic-design",
+    "writing",
+    "productivity",
+    "data-analysis",
+    "project-management",
+    "automation",
+    "ai-agents"
+   ],
    "repo": "anthropics/skills",
    "llms": [
     "Claude"
@@ -124,6 +157,10 @@ window.TOOLBOX = {
   {
    "id": "taste",
    "type": "skill",
+   "topics": [
+    "web-design",
+    "graphic-design"
+   ],
    "repo": "senlindesign/taste-skill",
    "llms": [
     "Claude"
@@ -149,6 +186,9 @@ window.TOOLBOX = {
   {
    "id": "karpathy",
    "type": "skill",
+   "topics": [
+    "coding"
+   ],
    "repo": "multica-ai/andrej-karpathy-skills",
    "llms": [
     "Claude"
@@ -175,6 +215,11 @@ window.TOOLBOX = {
   {
    "id": "ui-ux",
    "type": "skill",
+   "topics": [
+    "web-design",
+    "graphic-design",
+    "coding"
+   ],
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "llms": [
     "Claude",
@@ -205,6 +250,10 @@ window.TOOLBOX = {
   {
    "id": "graphify",
    "type": "skill",
+   "topics": [
+    "learning",
+    "coding"
+   ],
    "repo": "Graphify-Labs/graphify",
    "llms": [
     "Claude",
@@ -235,6 +284,10 @@ window.TOOLBOX = {
   {
    "id": "find-skills",
    "type": "skill",
+   "topics": [
+    "coding",
+    "ai-agents"
+   ],
    "repo": "vercel-labs/skills",
    "llms": [
     "Claude",
@@ -262,6 +315,11 @@ window.TOOLBOX = {
   {
    "id": "devtools",
    "type": "plugin",
+   "topics": [
+    "web-design",
+    "seo",
+    "coding"
+   ],
    "repo": "ChromeDevTools/chrome-devtools-mcp",
    "llms": [
     "Claude",
@@ -289,6 +347,10 @@ window.TOOLBOX = {
   {
    "id": "figma",
    "type": "plugin",
+   "topics": [
+    "web-design",
+    "graphic-design"
+   ],
    "repo": "figma/mcp-server-guide",
    "llms": [
     "Claude",
@@ -315,6 +377,9 @@ window.TOOLBOX = {
   {
    "id": "firebase",
    "type": "plugin",
+   "topics": [
+    "coding"
+   ],
    "repo": "firebase/agent-skills",
    "llms": [
     "Claude",
@@ -341,6 +406,9 @@ window.TOOLBOX = {
   {
    "id": "commit-commands",
    "type": "plugin",
+   "topics": [
+    "coding"
+   ],
    "repo": "anthropics/claude-plugins-official",
    "llms": [
     "Claude"
@@ -366,6 +434,9 @@ window.TOOLBOX = {
   {
    "id": "ponytail",
    "type": "plugin",
+   "topics": [
+    "coding"
+   ],
    "repo": "DietrichGebert/ponytail",
    "llms": [
     "Claude",
@@ -396,6 +467,24 @@ window.TOOLBOX = {
   {
    "id": "agency-agents",
    "type": "subagent",
+   "topics": [
+    "web-design",
+    "marketing",
+    "sales",
+    "finance",
+    "learning",
+    "business",
+    "seo",
+    "graphic-design",
+    "video",
+    "writing",
+    "productivity",
+    "data-analysis",
+    "project-management",
+    "automation",
+    "coding",
+    "ai-agents"
+   ],
    "repo": "msitarzewski/agency-agents",
    "llms": [
     "Claude",
@@ -424,6 +513,10 @@ window.TOOLBOX = {
   {
    "id": "wshobson",
    "type": "subagent",
+   "topics": [
+    "coding",
+    "ai-agents"
+   ],
    "repo": "wshobson/agents",
    "llms": [
     "Claude",
@@ -450,6 +543,10 @@ window.TOOLBOX = {
   {
    "id": "bmad",
    "type": "team",
+   "topics": [
+    "project-management",
+    "coding"
+   ],
    "repo": "bmad-code-org/BMAD-METHOD",
    "llms": [
     "Claude",
@@ -478,6 +575,11 @@ window.TOOLBOX = {
   {
    "id": "superpowers",
    "type": "workflow",
+   "topics": [
+    "web-design",
+    "coding",
+    "ai-agents"
+   ],
    "repo": "obra/superpowers",
    "llms": [
     "Claude",
@@ -508,6 +610,10 @@ window.TOOLBOX = {
   {
    "id": "spec-kit",
    "type": "workflow",
+   "topics": [
+    "project-management",
+    "coding"
+   ],
    "repo": "github/spec-kit",
    "llms": [
     "Claude",
@@ -537,6 +643,10 @@ window.TOOLBOX = {
   {
    "id": "hooks-mastery",
    "type": "hook",
+   "topics": [
+    "coding",
+    "ai-agents"
+   ],
    "repo": "disler/claude-code-hooks-mastery",
    "llms": [
     "Claude"
@@ -562,6 +672,16 @@ window.TOOLBOX = {
   {
    "id": "n8n",
    "type": "automation",
+   "topics": [
+    "marketing",
+    "sales",
+    "finance",
+    "business",
+    "seo",
+    "productivity",
+    "automation",
+    "ai-agents"
+   ],
    "repo": "n8n-io/n8n",
    "llms": [
     "Claude",
@@ -592,6 +712,14 @@ window.TOOLBOX = {
   {
    "id": "activepieces",
    "type": "automation",
+   "topics": [
+    "marketing",
+    "sales",
+    "business",
+    "productivity",
+    "project-management",
+    "automation"
+   ],
    "repo": "activepieces/activepieces",
    "llms": [
     "Claude",
@@ -619,6 +747,14 @@ window.TOOLBOX = {
   {
    "id": "firecrawl",
    "type": "mcp",
+   "topics": [
+    "marketing",
+    "sales",
+    "learning",
+    "business",
+    "seo",
+    "data-analysis"
+   ],
    "repo": "firecrawl/firecrawl",
    "llms": [
     "Claude",
@@ -649,6 +785,10 @@ window.TOOLBOX = {
   {
    "id": "context7",
    "type": "mcp",
+   "topics": [
+    "web-design",
+    "coding"
+   ],
    "repo": "upstash/context7",
    "llms": [
     "Claude",
@@ -678,6 +818,10 @@ window.TOOLBOX = {
   {
    "id": "playwright",
    "type": "mcp",
+   "topics": [
+    "web-design",
+    "coding"
+   ],
    "repo": "microsoft/playwright-mcp",
    "llms": [
     "Claude",
@@ -706,6 +850,10 @@ window.TOOLBOX = {
   {
    "id": "mcp-servers",
    "type": "mcp",
+   "topics": [
+    "coding",
+    "ai-agents"
+   ],
    "repo": "modelcontextprotocol/servers",
    "llms": [
     "Claude",
@@ -733,6 +881,11 @@ window.TOOLBOX = {
   {
    "id": "basic-memory",
    "type": "mcp",
+   "topics": [
+    "learning",
+    "writing",
+    "productivity"
+   ],
    "repo": "basicmachines-co/basic-memory",
    "llms": [
     "Claude",
@@ -759,6 +912,9 @@ window.TOOLBOX = {
   {
    "id": "rea",
    "type": "mcp",
+   "topics": [
+    "coding"
+   ],
    "repo": "morluto/rea",
    "llms": [
     "Claude",
@@ -788,6 +944,18 @@ window.TOOLBOX = {
   {
    "id": "notion",
    "type": "app",
+   "topics": [
+    "web-design",
+    "marketing",
+    "sales",
+    "learning",
+    "business",
+    "graphic-design",
+    "writing",
+    "productivity",
+    "project-management",
+    "automation"
+   ],
    "repo": null,
    "llms": [
     "Claude",
@@ -816,6 +984,13 @@ window.TOOLBOX = {
   {
    "id": "apify",
    "type": "app",
+   "topics": [
+    "marketing",
+    "sales",
+    "learning",
+    "seo",
+    "data-analysis"
+   ],
    "repo": null,
    "llms": [
     "Claude",
@@ -844,6 +1019,11 @@ window.TOOLBOX = {
   {
    "id": "obsidian",
    "type": "app",
+   "topics": [
+    "learning",
+    "writing",
+    "productivity"
+   ],
    "repo": null,
    "llms": [
     "Claude",
@@ -872,6 +1052,11 @@ window.TOOLBOX = {
   {
    "id": "gemini-notebook",
    "type": "app",
+   "topics": [
+    "learning",
+    "writing",
+    "productivity"
+   ],
    "repo": null,
    "llms": [
     "Gemini"
@@ -896,6 +1081,24 @@ window.TOOLBOX = {
   {
    "id": "claude-code",
    "type": "app",
+   "topics": [
+    "web-design",
+    "marketing",
+    "sales",
+    "finance",
+    "learning",
+    "business",
+    "seo",
+    "graphic-design",
+    "video",
+    "writing",
+    "productivity",
+    "data-analysis",
+    "project-management",
+    "automation",
+    "coding",
+    "ai-agents"
+   ],
    "repo": "anthropics/claude-code",
    "llms": [
     "Claude"
@@ -922,6 +1125,9 @@ window.TOOLBOX = {
   {
    "id": "opencode",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "anomalyco/opencode",
    "llms": [
     "Claude",
@@ -954,6 +1160,10 @@ window.TOOLBOX = {
   {
    "id": "ollama",
    "type": "app",
+   "topics": [
+    "data-analysis",
+    "ai-agents"
+   ],
    "repo": "ollama/ollama",
    "llms": [
     "Local"
@@ -980,6 +1190,9 @@ window.TOOLBOX = {
   {
    "id": "open-webui",
    "type": "app",
+   "topics": [
+    "ai-agents"
+   ],
    "repo": "open-webui/open-webui",
    "llms": [
     "Claude",
@@ -1010,6 +1223,11 @@ window.TOOLBOX = {
   {
    "id": "anything-llm",
    "type": "app",
+   "topics": [
+    "finance",
+    "learning",
+    "data-analysis"
+   ],
    "repo": "Mintplex-Labs/anything-llm",
    "llms": [
     "Claude",
@@ -1039,6 +1257,9 @@ window.TOOLBOX = {
   {
    "id": "orca",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "stablyai/orca",
    "llms": [
     "Claude",
@@ -1068,6 +1289,9 @@ window.TOOLBOX = {
   {
    "id": "claude-squad",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "smtg-ai/claude-squad",
    "llms": [
     "Claude",
@@ -1095,6 +1319,9 @@ window.TOOLBOX = {
   {
    "id": "cc-switch",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "farion1231/cc-switch",
    "llms": [
     "Claude",
@@ -1123,6 +1350,11 @@ window.TOOLBOX = {
   {
    "id": "prompts-chat",
    "type": "app",
+   "topics": [
+    "marketing",
+    "learning",
+    "writing"
+   ],
    "repo": "f/prompts.chat",
    "llms": [
     "Claude",
@@ -1153,6 +1385,12 @@ window.TOOLBOX = {
   {
    "id": "markitdown",
    "type": "app",
+   "topics": [
+    "finance",
+    "learning",
+    "data-analysis",
+    "automation"
+   ],
    "repo": "microsoft/markitdown",
    "llms": [
     "Claude",
@@ -1183,6 +1421,10 @@ window.TOOLBOX = {
   {
    "id": "comfyui",
    "type": "app",
+   "topics": [
+    "graphic-design",
+    "video"
+   ],
    "repo": "Comfy-Org/ComfyUI",
    "llms": [
     "Local"
@@ -1209,6 +1451,9 @@ window.TOOLBOX = {
   {
    "id": "sd-webui",
    "type": "app",
+   "topics": [
+    "graphic-design"
+   ],
    "repo": "AUTOMATIC1111/stable-diffusion-webui",
    "llms": [
     "Local"
@@ -1235,6 +1480,10 @@ window.TOOLBOX = {
   {
    "id": "moneyprinter",
    "type": "app",
+   "topics": [
+    "marketing",
+    "video"
+   ],
    "repo": "harry0703/MoneyPrinterTurbo",
    "llms": [
     "Claude",
@@ -1265,6 +1514,11 @@ window.TOOLBOX = {
   {
    "id": "openclaw",
    "type": "system",
+   "topics": [
+    "business",
+    "productivity",
+    "automation"
+   ],
    "repo": "openclaw/openclaw",
    "llms": [
     "Claude",
@@ -1294,6 +1548,11 @@ window.TOOLBOX = {
   {
    "id": "hermes",
    "type": "system",
+   "topics": [
+    "business",
+    "productivity",
+    "ai-agents"
+   ],
    "repo": "NousResearch/hermes-agent",
    "llms": [
     "Claude",
@@ -1324,6 +1583,9 @@ window.TOOLBOX = {
   {
    "id": "ecc",
    "type": "system",
+   "topics": [
+    "coding"
+   ],
    "repo": "affaan-m/ECC",
    "llms": [
     "Claude",
@@ -1353,6 +1615,9 @@ window.TOOLBOX = {
   {
    "id": "deepseek-harness",
    "type": "system",
+   "topics": [
+    "ai-agents"
+   ],
    "repo": "deepseek-ai/deepseek-harness",
    "llms": [],
    "cmd": "npx @deepseek-ai/dsh web",
@@ -1379,6 +1644,10 @@ window.TOOLBOX = {
   {
    "id": "autogpt",
    "type": "system",
+   "topics": [
+    "automation",
+    "ai-agents"
+   ],
    "repo": "Significant-Gravitas/AutoGPT",
    "llms": [
     "Claude",
@@ -1409,6 +1678,9 @@ window.TOOLBOX = {
   {
    "id": "dify",
    "type": "system",
+   "topics": [
+    "ai-agents"
+   ],
    "repo": "langgenius/dify",
    "llms": [
     "Claude",
@@ -1439,6 +1711,9 @@ window.TOOLBOX = {
   {
    "id": "langflow",
    "type": "system",
+   "topics": [
+    "ai-agents"
+   ],
    "repo": "langflow-ai/langflow",
    "llms": [
     "Claude",
@@ -1469,6 +1744,11 @@ window.TOOLBOX = {
   {
    "id": "freefall",
    "type": "app",
+   "topics": [
+    "business",
+    "productivity",
+    "automation"
+   ],
    "repo": "walidboulanouar/freefall",
    "llms": [
     "Claude",
@@ -1501,6 +1781,10 @@ window.TOOLBOX = {
   {
    "id": "gstack",
    "type": "skill",
+   "topics": [
+    "web-design",
+    "coding"
+   ],
    "repo": "garrytan/gstack",
    "llms": [
     "Claude",
@@ -1528,6 +1812,9 @@ window.TOOLBOX = {
   {
    "id": "addy-skills",
    "type": "skill",
+   "topics": [
+    "coding"
+   ],
    "repo": "addyosmani/agent-skills",
    "llms": [
     "Claude",
@@ -1556,6 +1843,10 @@ window.TOOLBOX = {
   {
    "id": "taste-frontend",
    "type": "skill",
+   "topics": [
+    "web-design",
+    "business"
+   ],
    "repo": "Leonxlnx/taste-skill",
    "llms": [
     "Claude",
@@ -1585,6 +1876,10 @@ window.TOOLBOX = {
   {
    "id": "impeccable",
    "type": "skill",
+   "topics": [
+    "web-design",
+    "graphic-design"
+   ],
    "repo": "pbakaus/impeccable",
    "llms": [
     "Claude",
@@ -1615,6 +1910,12 @@ window.TOOLBOX = {
   {
    "id": "agent-reach",
    "type": "skill",
+   "topics": [
+    "marketing",
+    "learning",
+    "video",
+    "writing"
+   ],
    "repo": "Panniantong/Agent-Reach",
    "llms": [
     "Claude",
@@ -1645,6 +1946,12 @@ window.TOOLBOX = {
   {
    "id": "archify",
    "type": "skill",
+   "topics": [
+    "learning",
+    "project-management",
+    "automation",
+    "coding"
+   ],
    "repo": "tt-a1i/archify",
    "llms": [
     "Claude",
@@ -1675,6 +1982,10 @@ window.TOOLBOX = {
   {
    "id": "claude-mem",
    "type": "plugin",
+   "topics": [
+    "project-management",
+    "coding"
+   ],
    "repo": "thedotmack/claude-mem",
    "llms": [
     "Claude",
@@ -1702,6 +2013,9 @@ window.TOOLBOX = {
   {
    "id": "caveman",
    "type": "plugin",
+   "topics": [
+    "coding"
+   ],
    "repo": "JuliusBrussee/caveman",
    "llms": [
     "Claude",
@@ -1730,6 +2044,10 @@ window.TOOLBOX = {
   {
    "id": "trading-agents",
    "type": "team",
+   "topics": [
+    "finance",
+    "data-analysis"
+   ],
    "repo": "TauricResearch/TradingAgents",
    "llms": [
     "Claude",
@@ -1760,6 +2078,9 @@ window.TOOLBOX = {
   {
    "id": "codex",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "openai/codex",
    "llms": [
     "ChatGPT",
@@ -1787,6 +2108,9 @@ window.TOOLBOX = {
   {
    "id": "gemini-cli",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "google-gemini/gemini-cli",
    "llms": [
     "Gemini"
@@ -1812,6 +2136,10 @@ window.TOOLBOX = {
   {
    "id": "pi",
    "type": "app",
+   "topics": [
+    "coding",
+    "ai-agents"
+   ],
    "repo": "earendil-works/pi",
    "llms": [
     "Claude",
@@ -1843,6 +2171,9 @@ window.TOOLBOX = {
   {
    "id": "llama-cpp",
    "type": "app",
+   "topics": [
+    "ai-agents"
+   ],
    "repo": "ggml-org/llama.cpp",
    "llms": [
     "Local"
@@ -1869,6 +2200,12 @@ window.TOOLBOX = {
   {
    "id": "whisper",
    "type": "app",
+   "topics": [
+    "learning",
+    "video",
+    "writing",
+    "productivity"
+   ],
    "repo": "openai/whisper",
    "llms": [
     "Local"
@@ -1895,6 +2232,10 @@ window.TOOLBOX = {
   {
    "id": "voicestudio",
    "type": "app",
+   "topics": [
+    "learning",
+    "video"
+   ],
    "repo": "debpalash/VoiceStudio",
    "llms": [
     "Local"
@@ -1923,6 +2264,13 @@ window.TOOLBOX = {
   {
    "id": "open-design",
    "type": "app",
+   "topics": [
+    "web-design",
+    "marketing",
+    "sales",
+    "graphic-design",
+    "data-analysis"
+   ],
    "repo": "nexu-io/open-design",
    "llms": [
     "Claude",
@@ -1950,6 +2298,11 @@ window.TOOLBOX = {
   {
    "id": "browser-use",
    "type": "app",
+   "topics": [
+    "sales",
+    "data-analysis",
+    "automation"
+   ],
    "repo": "browser-use/browser-use",
    "llms": [
     "Claude",
@@ -1979,6 +2332,11 @@ window.TOOLBOX = {
   {
    "id": "hyperframes",
    "type": "app",
+   "topics": [
+    "marketing",
+    "learning",
+    "video"
+   ],
    "repo": "heygen-com/hyperframes",
    "llms": [
     "Claude",
@@ -2009,6 +2367,9 @@ window.TOOLBOX = {
   {
    "id": "scrapling",
    "type": "app",
+   "topics": [
+    "data-analysis"
+   ],
    "repo": "D4Vinci/Scrapling",
    "llms": [
     "Claude"
@@ -2035,6 +2396,10 @@ window.TOOLBOX = {
   {
    "id": "paperclip",
    "type": "system",
+   "topics": [
+    "business",
+    "ai-agents"
+   ],
    "repo": "paperclipai/paperclip",
    "llms": [
     "Claude",
@@ -2063,6 +2428,11 @@ window.TOOLBOX = {
   {
    "id": "obsidian-skills",
    "type": "skill",
+   "topics": [
+    "learning",
+    "writing",
+    "productivity"
+   ],
    "repo": "obsidianmd/obsidian-skills",
    "llms": [
     "Claude",
@@ -2088,8 +2458,248 @@ window.TOOLBOX = {
    "stars": 60246
   },
   {
+   "id": "marketing-skills",
+   "type": "skill",
+   "topics": [
+    "web-design",
+    "marketing",
+    "sales",
+    "business",
+    "seo",
+    "video",
+    "writing"
+   ],
+   "repo": "coreyhaines31/marketingskills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "llms": [
+    "Claude",
+    "Codex"
+   ],
+   "cmd": "npx skills add coreyhaines31/marketingskills",
+   "fr": {
+    "name": "Skills de marketing",
+    "desc": "Recettes pour vendre mieux : textes, SEO, conversion, analyse.",
+    "when": "Quand tes pages attirent peu de clients.",
+    "setup": "Choisis deux ou trois recettes à l'installation, comme cro et copywriting.",
+    "lic": "MIT"
+   },
+   "en": {
+    "name": "Marketing Skills",
+    "desc": "Recipes to sell better: copy, SEO, conversion, analytics.",
+    "when": "When your pages bring in few clients.",
+    "setup": "Pick two or three recipes during install, such as cro and copywriting.",
+    "lic": "MIT"
+   },
+   "stars": 69845
+  },
+  {
+   "id": "claude-seo",
+   "type": "plugin",
+   "topics": [
+    "marketing",
+    "seo"
+   ],
+   "repo": "AgriciDaniel/claude-seo",
+   "url": "https://github.com/AgriciDaniel/claude-seo",
+   "llms": [
+    "Claude"
+   ],
+   "cmd": "/plugin marketplace add AgriciDaniel/claude-seo\n/plugin install claude-seo@agricidaniel-claude-seo\n/seo setup",
+   "fr": {
+    "name": "Claude SEO",
+    "desc": "Analyse un site et dit quoi corriger pour Google.",
+    "when": "Quand ton site est difficile à trouver.",
+    "setup": "Tape /seo audit avec ton adresse. Si ça bloque, tape /seo doctor.",
+    "lic": "MIT"
+   },
+   "en": {
+    "name": "Claude SEO",
+    "desc": "Audits a site and says what to fix for Google.",
+    "when": "When your site is hard to find.",
+    "setup": "Type /seo audit with your address. If it gets stuck, type /seo doctor.",
+    "lic": "MIT"
+   },
+   "stars": 37340
+  },
+  {
+   "id": "sales-plugin",
+   "type": "plugin",
+   "topics": [
+    "sales",
+    "business"
+   ],
+   "repo": "anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/sales",
+   "llms": [
+    "Claude"
+   ],
+   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install sales@knowledge-work-plugins",
+   "fr": {
+    "name": "Sales d'Anthropic",
+    "desc": "Prépare tes appels, tes messages et le suivi de tes ventes.",
+    "when": "Quand tu perds du temps avant et après chaque appel.",
+    "setup": "Tape /sales:setup. Sans CRM, donne-lui simplement un fichier.",
+    "lic": "Apache-2.0"
+   },
+   "en": {
+    "name": "Anthropic Sales",
+    "desc": "Prepares your calls, messages and sales follow-up.",
+    "when": "When you lose time before and after each call.",
+    "setup": "Type /sales:setup. No CRM? Just give it a file.",
+    "lic": "Apache-2.0"
+   },
+   "stars": 38805
+  },
+  {
+   "id": "finance-plugin",
+   "type": "plugin",
+   "topics": [
+    "finance"
+   ],
+   "repo": "anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/finance",
+   "llms": [
+    "Claude"
+   ],
+   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install finance@knowledge-work-plugins",
+   "fr": {
+    "name": "Finance d'Anthropic",
+    "desc": "Compare les comptes et prépare les états financiers.",
+    "when": "Quand la fin du mois te prend des heures.",
+    "setup": "Commence par une copie d'un relevé. Fais valider les résultats par un professionnel.",
+    "lic": "Apache-2.0"
+   },
+   "en": {
+    "name": "Anthropic Finance",
+    "desc": "Compares accounts and prepares financial statements.",
+    "when": "When month-end takes you hours.",
+    "setup": "Start with a copy of one statement. Have a professional check the results.",
+    "lic": "Apache-2.0"
+   },
+   "stars": 38805
+  },
+  {
+   "id": "data-plugin",
+   "type": "plugin",
+   "topics": [
+    "data-analysis"
+   ],
+   "repo": "anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/data",
+   "llms": [
+    "Claude"
+   ],
+   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install data@knowledge-work-plugins",
+   "fr": {
+    "name": "Data d'Anthropic",
+    "desc": "Explore tes données, fait des graphiques et vérifie les calculs.",
+    "when": "Quand tu as un fichier et une question.",
+    "setup": "Donne-lui un fichier, puis pose ta question en mots simples.",
+    "lic": "Apache-2.0"
+   },
+   "en": {
+    "name": "Anthropic Data",
+    "desc": "Explores your data, makes charts and checks the math.",
+    "when": "When you have a file and a question.",
+    "setup": "Give it a file, then ask your question in plain words.",
+    "lic": "Apache-2.0"
+   },
+   "stars": 38805
+  },
+  {
+   "id": "productivity-plugin",
+   "type": "plugin",
+   "topics": [
+    "learning",
+    "productivity"
+   ],
+   "repo": "anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/productivity",
+   "llms": [
+    "Claude"
+   ],
+   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install productivity@knowledge-work-plugins",
+   "fr": {
+    "name": "Productivity d'Anthropic",
+    "desc": "Garde tes tâches et ton contexte dans des fichiers simples.",
+    "when": "Quand tu réexpliques tout à chaque conversation.",
+    "setup": "Tape /productivity:start et réponds aux questions.",
+    "lic": "Apache-2.0"
+   },
+   "en": {
+    "name": "Anthropic Productivity",
+    "desc": "Keeps your tasks and context in simple files.",
+    "when": "When you explain everything again in each chat.",
+    "setup": "Type /productivity:start and answer the questions.",
+    "lic": "Apache-2.0"
+   },
+   "stars": 38805
+  },
+  {
+   "id": "operations-plugin",
+   "type": "plugin",
+   "topics": [
+    "project-management",
+    "automation"
+   ],
+   "repo": "anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/operations",
+   "llms": [
+    "Claude"
+   ],
+   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install operations@knowledge-work-plugins",
+   "fr": {
+    "name": "Operations d'Anthropic",
+    "desc": "Documente et améliore tes façons de travailler.",
+    "when": "Quand une procédure existe seulement dans ta tête.",
+    "setup": "Décris une tâche que tu répètes. Il en fait une procédure.",
+    "lic": "Apache-2.0"
+   },
+   "en": {
+    "name": "Anthropic Operations",
+    "desc": "Documents and improves the way you work.",
+    "when": "When a procedure only exists in your head.",
+    "setup": "Describe a task you repeat. It turns it into a procedure.",
+    "lic": "Apache-2.0"
+   },
+   "stars": 38805
+  },
+  {
+   "id": "design-plugin",
+   "type": "plugin",
+   "topics": [
+    "web-design",
+    "graphic-design",
+    "writing"
+   ],
+   "repo": "anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design",
+   "llms": [
+    "Claude"
+   ],
+   "cmd": "claude plugin marketplace add anthropics/knowledge-work-plugins\nclaude plugin install design@knowledge-work-plugins",
+   "fr": {
+    "name": "Design d'Anthropic",
+    "desc": "Critique tes maquettes et vérifie leur accessibilité.",
+    "when": "Quand tu veux un avis avant de montrer ton travail.",
+    "setup": "Donne-lui une image de ta maquette et demande une critique.",
+    "lic": "Apache-2.0"
+   },
+   "en": {
+    "name": "Anthropic Design",
+    "desc": "Critiques your mockups and checks accessibility.",
+    "when": "When you want feedback before showing your work.",
+    "setup": "Give it an image of your mockup and ask for a critique.",
+    "lic": "Apache-2.0"
+   },
+   "stars": 38805
+  },
+  {
    "id": "t-dsh-go",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "ccch1mneyyy/dsh-Go",
    "llms": [
     "Claude",
@@ -2119,6 +2729,9 @@ window.TOOLBOX = {
   {
    "id": "t-t3code",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "pingdotgg/t3code",
    "llms": [
     "Claude",
@@ -2149,6 +2762,9 @@ window.TOOLBOX = {
   {
    "id": "t-alma",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "yetone/alma",
    "llms": [
     "Claude",
@@ -2172,6 +2788,9 @@ window.TOOLBOX = {
   {
    "id": "t-reverse-api-engineer",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "kalil0321/reverse-api-engineer",
    "llms": [
     "Claude",
@@ -2195,6 +2814,9 @@ window.TOOLBOX = {
   {
    "id": "t-noca",
    "type": "app",
+   "topics": [
+    "automation"
+   ],
    "repo": "NVIDIA/NOCA",
    "llms": [],
    "cmd": "",
@@ -2221,6 +2843,9 @@ window.TOOLBOX = {
   {
    "id": "t-sculta",
    "type": "mcp",
+   "topics": [
+    "graphic-design"
+   ],
    "repo": "wrong-nebula/sculta",
    "llms": [],
    "cmd": "",
@@ -2247,6 +2872,10 @@ window.TOOLBOX = {
   {
    "id": "t-cinetic",
    "type": "skill",
+   "topics": [
+    "marketing",
+    "video"
+   ],
    "repo": "Leonxlnx/cinetic",
    "llms": [],
    "cmd": "",
@@ -2273,6 +2902,9 @@ window.TOOLBOX = {
   {
    "id": "t-omega",
    "type": "system",
+   "topics": [
+    "ai-agents"
+   ],
    "repo": "future-agi/omega",
    "llms": [],
    "cmd": "",
@@ -2293,6 +2925,10 @@ window.TOOLBOX = {
   {
    "id": "t-popost",
    "type": "app",
+   "topics": [
+    "marketing",
+    "video"
+   ],
    "repo": "PopostAI/popost",
    "llms": [],
    "cmd": "",
@@ -2319,6 +2955,9 @@ window.TOOLBOX = {
   {
    "id": "t-future-agi",
    "type": "system",
+   "topics": [
+    "ai-agents"
+   ],
    "repo": "future-agi/future-agi",
    "llms": [],
    "cmd": "",
@@ -2339,6 +2978,10 @@ window.TOOLBOX = {
   {
    "id": "t-obscura",
    "type": "app",
+   "topics": [
+    "coding",
+    "ai-agents"
+   ],
    "repo": "h4ckf0r0day/obscura",
    "llms": [],
    "cmd": "",
@@ -2359,6 +3002,9 @@ window.TOOLBOX = {
   {
    "id": "t-strata",
    "type": "app",
+   "topics": [
+    "ai-agents"
+   ],
    "repo": "Niko1221/Strata",
    "llms": [
     "Local"
@@ -2387,6 +3033,10 @@ window.TOOLBOX = {
   {
    "id": "t-openui",
    "type": "system",
+   "topics": [
+    "coding",
+    "ai-agents"
+   ],
    "repo": "thesysdev/openui",
    "llms": [],
    "cmd": "",
@@ -2407,6 +3057,11 @@ window.TOOLBOX = {
   {
    "id": "t-mineru",
    "type": "app",
+   "topics": [
+    "finance",
+    "learning",
+    "data-analysis"
+   ],
    "repo": "opendatalab/MinerU",
    "llms": [],
    "cmd": "",
@@ -2427,6 +3082,9 @@ window.TOOLBOX = {
   {
    "id": "t-openultron",
    "type": "app",
+   "topics": [
+    "business"
+   ],
    "repo": "codeWithNitish01/OpenUltron",
    "llms": [],
    "cmd": "",
@@ -2453,6 +3111,9 @@ window.TOOLBOX = {
   {
    "id": "t-100x",
    "type": "skill",
+   "topics": [
+    "coding"
+   ],
    "repo": "DeadInternetStudios/100x-engineer-skill",
    "llms": [
     "Claude",
@@ -2476,6 +3137,9 @@ window.TOOLBOX = {
   {
    "id": "t-cursor-plugins",
    "type": "plugin",
+   "topics": [
+    "coding"
+   ],
    "repo": "cursor/plugins",
    "llms": [],
    "cmd": "",
@@ -2496,6 +3160,10 @@ window.TOOLBOX = {
   {
    "id": "t-skyfall",
    "type": "app",
+   "topics": [
+    "productivity",
+    "automation"
+   ],
    "repo": "PycKamil/skyfall",
    "llms": [
     "Local"
@@ -2518,6 +3186,10 @@ window.TOOLBOX = {
   {
    "id": "t-vibe-trading",
    "type": "system",
+   "topics": [
+    "finance",
+    "data-analysis"
+   ],
    "repo": "HKUDS/Vibe-Trading",
    "llms": [],
    "cmd": "",
@@ -2544,6 +3216,9 @@ window.TOOLBOX = {
   {
    "id": "t-open-code-review",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "alibaba/open-code-review",
    "llms": [],
    "cmd": "",
@@ -2564,6 +3239,9 @@ window.TOOLBOX = {
   {
    "id": "t-lemo-opuscar",
    "type": "skill",
+   "topics": [
+    "video"
+   ],
    "repo": "lemomo-ai/lemo-opuscar",
    "llms": [
     "Claude"
@@ -2592,6 +3270,10 @@ window.TOOLBOX = {
   {
    "id": "t-explainer-video",
    "type": "skill",
+   "topics": [
+    "learning",
+    "video"
+   ],
    "repo": "doorlessai/explainer-video",
    "llms": [],
    "cmd": "",
@@ -2618,6 +3300,10 @@ window.TOOLBOX = {
   {
    "id": "t-opensky",
    "type": "app",
+   "topics": [
+    "productivity",
+    "automation"
+   ],
    "repo": "saadkamal/opensky",
    "llms": [
     "ChatGPT"
@@ -2646,6 +3332,10 @@ window.TOOLBOX = {
   {
    "id": "t-stickman-video-director",
    "type": "skill",
+   "topics": [
+    "learning",
+    "video"
+   ],
    "repo": "doorlessai/stickman-video-director",
    "llms": [
     "Claude",
@@ -2669,6 +3359,9 @@ window.TOOLBOX = {
   {
    "id": "t-unslop",
    "type": "skill",
+   "topics": [
+    "web-design"
+   ],
    "repo": "heydamir/unslop",
    "llms": [
     "Claude"
@@ -2697,6 +3390,9 @@ window.TOOLBOX = {
   {
    "id": "t-craft-anything",
    "type": "skill",
+   "topics": [
+    "coding"
+   ],
    "repo": "storytold/craft-anything",
    "llms": [],
    "cmd": "",
@@ -2723,6 +3419,11 @@ window.TOOLBOX = {
   {
    "id": "t-humanizer",
    "type": "skill",
+   "topics": [
+    "marketing",
+    "sales",
+    "writing"
+   ],
    "repo": "blader/humanizer",
    "llms": [],
    "cmd": "",
@@ -2749,6 +3450,11 @@ window.TOOLBOX = {
   {
    "id": "t-anarlog",
    "type": "app",
+   "topics": [
+    "sales",
+    "productivity",
+    "project-management"
+   ],
    "repo": "fastrepl/anarlog",
    "llms": [
     "Local"
@@ -2777,6 +3483,9 @@ window.TOOLBOX = {
   {
    "id": "t-zword",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "sai2fast/zword",
    "llms": [],
    "cmd": "",
@@ -2797,6 +3506,9 @@ window.TOOLBOX = {
   {
    "id": "t-magpie",
    "type": "app",
+   "topics": [
+    "coding"
+   ],
    "repo": "yetone/magpie",
    "llms": [
     "Claude",
@@ -3185,6 +3897,4857 @@ window.TOOLBOX = {
     "name": "First mockup",
     "desc": "Version 1 of the catalogue.",
     "prompt": "Design a clear static mockup inspired by someclaudeskills.com without the Win3.1 theme."
+   }
+  }
+ ],
+ "topics": [
+  {
+   "id": "web-design",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "fix-problems-on-the-site",
+     "fr": "Régler les problèmes du site",
+     "en": "Fix problems on the site",
+     "needs": [
+      {
+       "score": 83,
+       "fr": "Corriger ce que les tests ou les clients signalent",
+       "en": "Fix what tests or customers report"
+      },
+      {
+       "score": 77,
+       "fr": "Tester le site après chaque changement",
+       "en": "Test the site after each change"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "devtools",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Evidence Collector",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-evidence-collector.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "superpowers",
+       "kind": "process",
+       "name": "Systematic Debugging",
+       "url": "https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Frontend Developer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-frontend-developer.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "playwright",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Test Automation Engineer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-test-automation-engineer.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "gstack",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "build-and-code-the-pages",
+     "fr": "Bâtir et programmer les pages",
+     "en": "Build and code the pages",
+     "needs": [
+      {
+       "score": 78,
+       "fr": "Construire et entretenir le site",
+       "en": "Build and maintain the site"
+      },
+      {
+       "score": 70,
+       "fr": "Mettre le site à jour",
+       "en": "Update the site"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Frontend Developer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-frontend-developer.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "taste-frontend",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "context7",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "CMS Developer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-cms-developer.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Minimal Change Engineer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-minimal-change-engineer.md",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "design-the-interface",
+     "fr": "Concevoir l'interface",
+     "en": "Design the interface",
+     "needs": [
+      {
+       "score": 75,
+       "fr": "Créer et retoucher les visuels du site",
+       "en": "Create and revise the site's visuals"
+      },
+      {
+       "score": 72,
+       "fr": "Faire un prototype",
+       "en": "Make a prototype"
+      },
+      {
+       "score": 64,
+       "fr": "Écrire les règles de style",
+       "en": "Write the style rules"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "UI Designer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-ui-designer.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "impeccable",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "ui-ux",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "taste",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "design-plugin",
+       "kind": "process",
+       "name": "Design Critique",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/design-critique/SKILL.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "open-design",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "figma",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "design-plugin",
+       "kind": "process",
+       "name": "Design System",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/design-system/SKILL.md",
+       "need": 2,
+       "fit": 5
+      }
+     ]
+    },
+    {
+     "id": "understand-visitors",
+     "fr": "Comprendre les visiteurs",
+     "en": "Understand visitors",
+     "needs": [
+      {
+       "score": 70,
+       "fr": "Étudier les besoins et les avis des utilisateurs",
+       "en": "Study users' needs and feedback"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "UX Researcher",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-ux-researcher.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "design-plugin",
+       "kind": "process",
+       "name": "User Research",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/user-research/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "design-plugin",
+       "kind": "process",
+       "name": "Research Synthesis",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/research-synthesis/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Persona Walkthrough Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-persona-walkthrough.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Feedback Synthesizer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/product/product-feedback-synthesizer.md",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "plan-the-site",
+     "fr": "Planifier le site",
+     "en": "Plan the site",
+     "needs": [
+      {
+       "score": 66,
+       "fr": "Préparer la direction et l'échéancier",
+       "en": "Prepare the direction and timeline"
+      },
+      {
+       "score": 55,
+       "fr": "Dessiner le plan du site et les gabarits",
+       "en": "Draw the site map and templates"
+      },
+      {
+       "score": 54,
+       "fr": "Prévoir l'accessibilité, le budget et la performance",
+       "en": "Plan for accessibility, budget and speed"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Site Architecture",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/site-architecture/SKILL.md",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "UX Architect",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-ux-architect.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "figma",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "notion",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "design-plugin",
+       "kind": "process",
+       "name": "Accessibility Review",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/accessibility-review/SKILL.md",
+       "need": 2,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Accessibility Auditor",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-accessibility-auditor.md",
+       "need": 2,
+       "fit": 4
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Web design",
+    "phrase": "le web design",
+    "slug": "outils-ia-web-design",
+    "lead": "D'un site qui t'inspire à une page bien finie.",
+    "page": "outils-ia-web-design/"
+   },
+   "en": {
+    "name": "Web design",
+    "phrase": "web design",
+    "slug": "ai-tools-for-web-design",
+    "lead": "From a site that inspires you to a polished page.",
+    "page": "en/ai-tools-for-web-design/"
+   },
+   "job": {
+    "code": "15-1255.00",
+    "en": "Web and Digital Interface Designers",
+    "fr": "designer web et d'interfaces",
+    "software": [
+     {
+      "fr": "Figma",
+      "en": "Figma",
+      "share": 40
+     },
+     {
+      "fr": "CSS",
+      "en": "CSS",
+      "share": 19
+     },
+     {
+      "fr": "JavaScript",
+      "en": "JavaScript",
+      "share": 17
+     },
+     {
+      "fr": "HTML",
+      "en": "HTML",
+      "share": 16
+     }
+    ]
+   },
+   "icon": {
+    "hue": 255,
+    "svg": "<path d=\"M224,56V96H32V56a8,8,0,0,1,8-8H216A8,8,0,0,1,224,56Z\" opacity=\"0.2\"/><path d=\"M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V88H40V56Zm0,144H40V104H216v96Z\"/>"
+   }
+  },
+  {
+   "id": "marketing",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "show-where-the-company-stands",
+     "fr": "Montrer où en est l'entreprise",
+     "en": "Show where the company stands",
+     "needs": [
+      {
+       "score": 77,
+       "fr": "Résumer les résultats en graphiques et en mots simples",
+       "en": "Sum up results in charts and plain words"
+      },
+      {
+       "score": 77,
+       "fr": "Situer l'entreprise dans son marché",
+       "en": "Place the company in its market"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Analytics Reporter",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-analytics-reporter.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "open-design",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Product Marketing",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/product-marketing/SKILL.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Marketing Plan",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-plan/SKILL.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Trend Researcher",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/product/product-trend-researcher.md",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "understand-customers",
+     "fr": "Comprendre les clients",
+     "en": "Understand customers",
+     "needs": [
+      {
+       "score": 74,
+       "fr": "Étudier les opinions des consommateurs",
+       "en": "Study what consumers think"
+      },
+      {
+       "score": 72,
+       "fr": "Analyser les habitudes d'achat et la demande",
+       "en": "Analyze buying habits and demand"
+      },
+      {
+       "score": 71,
+       "fr": "Préparer un sondage ou trouver des données",
+       "en": "Prepare a survey or find data"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Customer Research",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/customer-research/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Feedback Synthesizer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/product/product-feedback-synthesizer.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agent-reach",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Marketing Psychology",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-psychology/SKILL.md",
+       "need": 1,
+       "fit": 3
+      },
+      {
+       "tool": "apify",
+       "need": 2,
+       "fit": 3
+      },
+      {
+       "tool": "firecrawl",
+       "need": 2,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "study-competitors",
+     "fr": "Étudier les concurrents",
+     "en": "Study competitors",
+     "needs": [
+      {
+       "score": 66,
+       "fr": "Comparer leurs prix, leurs ventes et leur marketing",
+       "en": "Compare their prices, sales and marketing"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Competitor Profiling",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/competitor-profiling/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Reverse Engineer Marketing",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/reverse-engineer-marketing/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "firecrawl",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "apify",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Trend Researcher",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/product/product-trend-researcher.md",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "advise-on-promotion-and-pricing",
+     "fr": "Conseiller la promotion et les prix",
+     "en": "Advise on promotion and pricing",
+     "needs": [
+      {
+       "score": 61,
+       "fr": "Conseiller la direction sur la promotion et les prix",
+       "en": "Advise managers on promotion and pricing"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Marketing Plan",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-plan/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Social Media Strategist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-social-media-strategist.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Pricing",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/pricing/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Content Creator",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-content-creator.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Launch",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/launch/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Growth Hacker",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-growth-hacker.md",
+       "need": 0,
+       "fit": 4
+      }
+     ]
+    },
+    {
+     "id": "measure-what-works",
+     "fr": "Mesurer ce qui fonctionne",
+     "en": "Measure what works",
+     "needs": [
+      {
+       "score": 59,
+       "fr": "Mesurer l'effet des campagnes",
+       "en": "Measure how well campaigns work"
+      },
+      {
+       "score": 53,
+       "fr": "Prévoir et suivre les tendances de vente",
+       "en": "Forecast and track sales trends"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Analytics",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/analytics/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Attribution",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/attribution/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Tracking & Measurement Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/paid-media/paid-media-tracking-specialist.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "A/B Testing",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ab-testing/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Paid Media Auditor",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/paid-media/paid-media-auditor.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Pipeline Analyst",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-pipeline-analyst.md",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Marketing",
+    "phrase": "le marketing",
+    "slug": "outils-ia-marketing",
+    "lead": "De l'étude des concurrents à un calendrier rempli.",
+    "page": "outils-ia-marketing/"
+   },
+   "en": {
+    "name": "Marketing",
+    "phrase": "marketing",
+    "slug": "ai-tools-for-marketing",
+    "lead": "From studying competitors to a full calendar.",
+    "page": "en/ai-tools-for-marketing/"
+   },
+   "job": {
+    "code": "13-1161.00",
+    "en": "Market Research Analysts and Marketing Specialists",
+    "fr": "spécialiste en marketing et études de marché",
+    "software": [
+     {
+      "fr": "Excel",
+      "en": "Excel",
+      "share": 15
+     },
+     {
+      "fr": "PowerPoint",
+      "en": "PowerPoint",
+      "share": 12
+     },
+     {
+      "fr": "Salesforce",
+      "en": "Salesforce",
+      "share": 10
+     },
+     {
+      "fr": "Canva",
+      "en": "Canva",
+      "share": 7
+     }
+    ]
+   },
+   "icon": {
+    "hue": 25,
+    "svg": "<path d=\"M240,120a40,40,0,0,1-40,40H160V80h40A40,40,0,0,1,240,120Z\" opacity=\"0.2\"/><path d=\"M248,120a48.05,48.05,0,0,0-48-48H160.2c-2.91-.17-53.62-3.74-101.91-44.24A16,16,0,0,0,32,40V200a16,16,0,0,0,26.29,12.25c37.77-31.68,77-40.76,93.71-43.3v31.72A16,16,0,0,0,159.12,214l11,7.33A16,16,0,0,0,194.5,212l11.77-44.36A48.07,48.07,0,0,0,248,120ZM48,199.93V40h0c42.81,35.91,86.63,45,104,47.24v65.48C134.65,155,90.84,164.07,48,199.93Zm131,8,0,.11-11-7.33V168h21.6ZM200,152H168V88h32a32,32,0,1,1,0,64Z\"/>"
+   }
+  },
+  {
+   "id": "sales",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "follow-up-with-clients",
+     "fr": "Suivre et aider les clients",
+     "en": "Follow up with clients",
+     "needs": [
+      {
+       "score": 85,
+       "fr": "Aider le client après la vente",
+       "en": "Help the client after the sale"
+      },
+      {
+       "score": 84,
+       "fr": "Répondre aux questions des clients",
+       "en": "Answer customers' questions"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Account Strategist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-account-strategist.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Customer Health",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/customer-health/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Call Summary",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/call-summary/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Inbox Sweep",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/inbox-sweep/SKILL.md",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Support Responder",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-support-responder.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Call Prep",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/call-prep/SKILL.md",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "write-the-proposal",
+     "fr": "Rédiger la proposition",
+     "en": "Write the proposal",
+     "needs": [
+      {
+       "score": 84,
+       "fr": "Monter une présentation ou une proposition de vente",
+       "en": "Build a sales pitch or proposal"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Proposal Strategist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-proposal-strategist.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Create An Asset",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/create-an-asset/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Sales Enablement",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "open-design",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "find-clients",
+     "fr": "Trouver des clients",
+     "en": "Find clients",
+     "needs": [
+      {
+       "score": 81,
+       "fr": "Écrire ou parler à des clients potentiels",
+       "en": "Contact potential clients"
+      },
+      {
+       "score": 75,
+       "fr": "Trouver des clients potentiels",
+       "en": "Find potential clients"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Outbound Strategist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-outbound-strategist.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Draft Outreach",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/draft-outreach/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Cold Email",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/cold-email/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Sales Outreach",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/sales-outreach.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Prospecting",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/prospecting/SKILL.md",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Account Research",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/account-research/SKILL.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "apify",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Lead Triage",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/lead-triage/SKILL.md",
+       "need": 1,
+       "fit": 3
+      },
+      {
+       "tool": "firecrawl",
+       "need": 1,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "negotiate-and-close",
+     "fr": "Négocier et conclure",
+     "en": "Negotiate and close",
+     "needs": [
+      {
+       "score": 81,
+       "fr": "Préparer l'entente qui conclut la vente",
+       "en": "Prepare the agreement that closes the sale"
+      },
+      {
+       "score": 80,
+       "fr": "Négocier le prix et les conditions",
+       "en": "Negotiate price and terms"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Close Plan",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/close-plan/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Deal Strategist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-deal-strategist.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Handle Objection",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/handle-objection/SKILL.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Deal Advance Gap",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/deal-advance-gap/SKILL.md",
+       "need": 1,
+       "fit": 3
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Deal Review",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/deal-review/SKILL.md",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "keep-records-up-to-date",
+     "fr": "Tenir les dossiers à jour",
+     "en": "Keep records up to date",
+     "needs": [
+      {
+       "score": 76,
+       "fr": "Tenir les dossiers clients dans un logiciel",
+       "en": "Keep customer records in a system"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Log Activity",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/log-activity/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "Update Opportunity",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/update-opportunity/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "sales-plugin",
+       "kind": "process",
+       "name": "CRM Hygiene Check",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/crm-hygiene-check/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "notion",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "n8n",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Vente",
+    "phrase": "la vente",
+    "slug": "outils-ia-vente",
+    "lead": "D'une liste de clients possibles à une offre envoyée.",
+    "page": "outils-ia-vente/"
+   },
+   "en": {
+    "name": "Sales",
+    "phrase": "sales",
+    "slug": "ai-tools-for-sales",
+    "lead": "From a list of possible clients to an offer sent.",
+    "page": "en/ai-tools-for-sales/"
+   },
+   "job": {
+    "code": "41-3091.00",
+    "en": "Sales Representatives of Services",
+    "fr": "représentant aux ventes de services",
+    "software": [
+     {
+      "fr": "Microsoft Office",
+      "en": "Microsoft Office",
+      "share": 9
+     },
+     {
+      "fr": "Excel",
+      "en": "Excel",
+      "share": 7
+     },
+     {
+      "fr": "Salesforce",
+      "en": "Salesforce",
+      "share": 7
+     }
+    ]
+   },
+   "icon": {
+    "hue": 145,
+    "svg": "<path d=\"M200,152l-40,40L96,176,40,136,72.68,70.63,128,56l55.32,14.63L183.6,72H144L98.34,116.29a8,8,0,0,0,1.38,12.42C117.23,139.9,141,139.13,160,120Z\" opacity=\"0.2\"/><path d=\"M254.3,107.91,228.78,56.85a16,16,0,0,0-21.47-7.15L182.44,62.13,130.05,48.27a8.14,8.14,0,0,0-4.1,0L73.56,62.13,48.69,49.7a16,16,0,0,0-21.47,7.15L1.7,107.9a16,16,0,0,0,7.15,21.47l27,13.51,55.49,39.63a8.06,8.06,0,0,0,2.71,1.25l64,16a8,8,0,0,0,7.6-2.1l55.07-55.08,26.42-13.21a16,16,0,0,0,7.15-21.46Zm-54.89,33.37L165,113.72a8,8,0,0,0-10.68.61C136.51,132.27,116.66,130,104,122L147.24,80h31.81l27.21,54.41ZM41.53,64,62,74.22,36.43,125.27,16,115.06Zm116,119.13L99.42,168.61l-49.2-35.14,28-56L128,64.28l9.8,2.59-45,43.68-.08.09a16,16,0,0,0,2.72,24.81c20.56,13.13,45.37,11,64.91-5L188,152.66Zm62-57.87-25.52-51L214.47,64,240,115.06Zm-87.75,92.67a8,8,0,0,1-7.75,6.06,8.13,8.13,0,0,1-1.95-.24L80.41,213.33a7.89,7.89,0,0,1-2.71-1.25L51.35,193.26a8,8,0,0,1,9.3-13l25.11,17.94L126,208.24A8,8,0,0,1,131.82,217.94Z\"/>"
+   }
+  },
+  {
+   "id": "finance",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "check-and-pay",
+     "fr": "Vérifier et payer",
+     "en": "Check and pay",
+     "needs": [
+      {
+       "score": 90,
+       "fr": "Vérifier que les registres sont exacts",
+       "en": "Check that records are accurate"
+      },
+      {
+       "score": 89,
+       "fr": "Traiter les factures à payer",
+       "en": "Process invoices for payment"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Bookkeeper & Controller",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-bookkeeper-controller.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "finance-plugin",
+       "kind": "process",
+       "name": "Audit Support",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/audit-support/SKILL.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Accounts Payable Agent",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/accounts-payable-agent.md",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "markitdown",
+       "need": 1,
+       "fit": 2
+      },
+      {
+       "tool": "n8n",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "reconcile-the-accounts",
+     "fr": "Rapprocher les comptes",
+     "en": "Reconcile the accounts",
+     "needs": [
+      {
+       "score": 87,
+       "fr": "Trouver et corriger les écarts entre les comptes",
+       "en": "Find and fix differences between accounts"
+      },
+      {
+       "score": 82,
+       "fr": "Préparer les écritures de régularisation",
+       "en": "Prepare adjusting entries"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "finance-plugin",
+       "kind": "process",
+       "name": "Reconciliation",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/reconciliation/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Bookkeeper & Controller",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-bookkeeper-controller.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "finance-plugin",
+       "kind": "process",
+       "name": "Journal Entry",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/journal-entry/SKILL.md",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "finance-plugin",
+       "kind": "process",
+       "name": "Close Management",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/close-management/SKILL.md",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "prepare-taxes",
+     "fr": "Préparer les impôts",
+     "en": "Prepare taxes",
+     "needs": [
+      {
+       "score": 82,
+       "fr": "Calculer les impôts et préparer les déclarations",
+       "en": "Calculate taxes and prepare returns"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Tax Strategist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-tax-strategist.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Bookkeeper & Controller",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-bookkeeper-controller.md",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "markitdown",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "anything-llm",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "prepare-financial-statements",
+     "fr": "Préparer les états financiers",
+     "en": "Prepare financial statements",
+     "needs": [
+      {
+       "score": 77,
+       "fr": "Préparer et analyser les états financiers",
+       "en": "Prepare and analyze financial statements"
+      },
+      {
+       "score": 73,
+       "fr": "Présenter les finances à la direction",
+       "en": "Report the finances to management"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "finance-plugin",
+       "kind": "process",
+       "name": "Financial Statements",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/financial-statements/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Financial Analyst",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-financial-analyst.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Executive Summary Generator",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-executive-summary-generator.md",
+       "need": 1,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Chief Financial Officer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/chief-financial-officer.md",
+       "need": 1,
+       "fit": 4
+      }
+     ]
+    },
+    {
+     "id": "budget-and-forecast",
+     "fr": "Faire le budget et les prévisions",
+     "en": "Budget and forecast",
+     "needs": [
+      {
+       "score": 66,
+       "fr": "Comparer le budget aux coûts réels",
+       "en": "Compare the budget with actual costs"
+      },
+      {
+       "score": 66,
+       "fr": "Prévoir les revenus et les dépenses",
+       "en": "Forecast revenue and expenses"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "finance-plugin",
+       "kind": "process",
+       "name": "Variance Analysis",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/finance/skills/variance-analysis/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Finance Tracker",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-finance-tracker.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "FP&A Analyst",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-fpa-analyst.md",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Financial Analyst",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-financial-analyst.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 1,
+       "fit": 2
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Finance",
+    "phrase": "la finance",
+    "slug": "outils-ia-finance",
+    "lead": "De relevés en vrac à un budget clair. Fais valider les chiffres importants par un professionnel.",
+    "page": "outils-ia-finance/"
+   },
+   "en": {
+    "name": "Finance",
+    "phrase": "finance",
+    "slug": "ai-tools-for-finance",
+    "lead": "From messy statements to a clear budget. Have a professional check the numbers that matter.",
+    "page": "en/ai-tools-for-finance/"
+   },
+   "job": {
+    "code": "13-2011.00",
+    "en": "Accountants and Auditors",
+    "fr": "comptable ou auditeur",
+    "software": [
+     {
+      "fr": "Excel",
+      "en": "Excel",
+      "share": 29
+     },
+     {
+      "fr": "Microsoft Office",
+      "en": "Microsoft Office",
+      "share": 16
+     },
+     {
+      "fr": "logiciel comptable",
+      "en": "accounting software",
+      "share": 13
+     },
+     {
+      "fr": "QuickBooks",
+      "en": "QuickBooks",
+      "share": 8
+     }
+    ]
+   },
+   "icon": {
+    "hue": 95,
+    "svg": "<path d=\"M240,132c0,19.88-35.82,36-80,36-19.6,0-37.56-3.17-51.47-8.44h0C146.76,156.85,176,142,176,124V96.72h0C212.52,100.06,240,114.58,240,132ZM176,84c0-19.88-35.82-36-80-36S16,64.12,16,84s35.82,36,80,36S176,103.88,176,84Z\" opacity=\"0.2\"/><path d=\"M184,89.57V84c0-25.08-37.83-44-88-44S8,58.92,8,84v40c0,20.89,26.25,37.49,64,42.46V172c0,25.08,37.83,44,88,44s88-18.92,88-44V132C248,111.3,222.58,94.68,184,89.57ZM232,132c0,13.22-30.79,28-72,28-3.73,0-7.43-.13-11.08-.37C170.49,151.77,184,139,184,124V105.74C213.87,110.19,232,122.27,232,132ZM72,150.25V126.46A183.74,183.74,0,0,0,96,128a183.74,183.74,0,0,0,24-1.54v23.79A163,163,0,0,1,96,152,163,163,0,0,1,72,150.25Zm96-40.32V124c0,8.39-12.41,17.4-32,22.87V123.5C148.91,120.37,159.84,115.71,168,109.93ZM96,56c41.21,0,72,14.78,72,28s-30.79,28-72,28S24,97.22,24,84,54.79,56,96,56ZM24,124V109.93c8.16,5.78,19.09,10.44,32,13.57v23.37C36.41,141.4,24,132.39,24,124Zm64,48v-4.17c2.63.1,5.29.17,8,.17,3.88,0,7.67-.13,11.39-.35A121.92,121.92,0,0,0,120,171.41v23.46C100.41,189.4,88,180.39,88,172Zm48,26.25V174.4a179.48,179.48,0,0,0,24,1.6,183.74,183.74,0,0,0,24-1.54v23.79a165.45,165.45,0,0,1-48,0Zm64-3.38V171.5c12.91-3.13,23.84-7.79,32-13.57V172C232,180.39,219.59,189.4,200,194.87Z\"/>"
+   }
+  },
+  {
+   "id": "learning",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "explain-in-several-ways",
+     "fr": "Expliquer de plusieurs façons",
+     "en": "Explain in several ways",
+     "needs": [
+      {
+       "score": 91,
+       "fr": "Présenter la matière de façons variées",
+       "en": "Present the material in varied ways"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "gemini-notebook",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "hyperframes",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "voicestudio",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "archify",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "i-have-adhd",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "create-the-course-material",
+     "fr": "Créer le matériel de cours",
+     "en": "Create the course material",
+     "needs": [
+      {
+       "score": 91,
+       "fr": "Créer des guides et du matériel de cours",
+       "en": "Create guides and course material"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Corporate Training Designer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/corporate-training-designer.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Technical Writer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-technical-writer.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "gemini-notebook",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "obsidian",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "find-what-to-learn",
+     "fr": "Trouver quoi apprendre",
+     "en": "Find what to learn",
+     "needs": [
+      {
+       "score": 86,
+       "fr": "Évaluer les besoins de formation",
+       "en": "Assess learning needs"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Corporate Training Designer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/corporate-training-designer.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Personal Growth Mentor",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/personal-growth-mentor.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "matt-skills",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "track-progress",
+     "fr": "Suivre les progrès",
+     "en": "Track progress",
+     "needs": [
+      {
+       "score": 85,
+       "fr": "Suivre et évaluer l'apprentissage",
+       "en": "Track and evaluate learning"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Personal Growth Mentor",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/personal-growth-mentor.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "productivity-plugin",
+       "kind": "process",
+       "name": "Memory Management",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/productivity/skills/memory-management/SKILL.md",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "basic-memory",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "notion",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "obsidian",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "keep-up-to-date",
+     "fr": "Rester à jour",
+     "en": "Keep up to date",
+     "needs": [
+      {
+       "score": 68,
+       "fr": "Lire pour suivre son domaine",
+       "en": "Read to keep up with your field"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Research Synthesist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/research/research-synthesist.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agent-reach",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "firecrawl",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "gemini-notebook",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "ZK Steward",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/zk-steward.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "whisper",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Apprentissage",
+    "phrase": "apprendre",
+    "slug": "outils-ia-apprendre",
+    "lead": "D'une question à une idée que tu retiens.",
+    "page": "outils-ia-apprendre/"
+   },
+   "en": {
+    "name": "Learning",
+    "phrase": "learning",
+    "slug": "ai-tools-for-learning",
+    "lead": "From a question to an idea you remember.",
+    "page": "en/ai-tools-for-learning/"
+   },
+   "job": {
+    "code": "13-1151.00",
+    "en": "Training and Development Specialists",
+    "fr": "spécialiste en formation",
+    "software": [
+     {
+      "fr": "Microsoft Office",
+      "en": "Microsoft Office",
+      "share": 19
+     },
+     {
+      "fr": "Excel",
+      "en": "Excel",
+      "share": 16
+     },
+     {
+      "fr": "LMS",
+      "en": "LMS",
+      "share": 16
+     },
+     {
+      "fr": "PowerPoint",
+      "en": "PowerPoint",
+      "share": 16
+     }
+    ]
+   },
+   "icon": {
+    "hue": 285,
+    "svg": "<path d=\"M216,113.07v53.22a8,8,0,0,1-2,5.31c-11.3,12.59-38.9,36.4-86,36.4s-74.68-23.81-86-36.4a8,8,0,0,1-2-5.31V113.07L128,160Z\" opacity=\"0.2\"/><path d=\"M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V240a8,8,0,0,0,16,0V199.51a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,200c-43.27,0-68.72-21.14-80-33.71V126.4l76.24,40.66a8,8,0,0,0,7.52,0L176,143.47v46.34C163.4,195.69,147.52,200,128,200Zm80-33.75a97.83,97.83,0,0,1-16,14.25V134.93l16-8.53ZM188,118.94l-.22-.13-56-29.87a8,8,0,0,0-7.52,14.12L171,128l-43,22.93L25,96,128,41.07,231,96Z\"/>"
+   }
+  },
+  {
+   "id": "business",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "track-results",
+     "fr": "Suivre les résultats",
+     "en": "Track results",
+     "needs": [
+      {
+       "score": 80,
+       "fr": "Lire les chiffres pour mesurer les progrès",
+       "en": "Read the numbers to measure progress"
+      },
+      {
+       "score": 73,
+       "fr": "Gérer le budget",
+       "en": "Manage the budget"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Analytics Reporter",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-analytics-reporter.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Chief Financial Officer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/chief-financial-officer.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Operations Manager",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/operations-manager.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Finance Tracker",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-finance-tracker.md",
+       "need": 1,
+       "fit": 5
+      }
+     ]
+    },
+    {
+     "id": "run-the-daily-work",
+     "fr": "Organiser les activités",
+     "en": "Run the daily work",
+     "needs": [
+      {
+       "score": 79,
+       "fr": "Coordonner la production, les prix et les ventes",
+       "en": "Coordinate production, pricing and sales"
+      },
+      {
+       "score": 75,
+       "fr": "Répartir les tâches et les horaires",
+       "en": "Assign tasks and schedules"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Operations Manager",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/operations-manager.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Chief of Staff",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-chief-of-staff.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Studio Operations",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-studio-operations.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "activepieces",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "notion",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "paperclip",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "set-the-prices",
+     "fr": "Fixer les prix",
+     "en": "Set the prices",
+     "needs": [
+      {
+       "score": 75,
+       "fr": "Fixer les prix selon la demande",
+       "en": "Set prices based on demand"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Pricing Analyst",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-pricing-analyst.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Pricing",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/pricing/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Offers",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/offers/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "firecrawl",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "set-the-strategy",
+     "fr": "Définir la stratégie",
+     "en": "Set the strategy",
+     "needs": [
+      {
+       "score": 69,
+       "fr": "Fixer les objectifs et les façons de faire",
+       "en": "Set goals and ways of working"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Business Strategist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/business-strategist.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Executive Summary Generator",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-executive-summary-generator.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "matt-skills",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Chief of Staff",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-chief-of-staff.md",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "launch-and-promote",
+     "fr": "Lancer et promouvoir",
+     "en": "Launch and promote",
+     "needs": [
+      {
+       "score": 64,
+       "fr": "Préparer la publicité et les promotions",
+       "en": "Prepare advertising and promotions"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Launch",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/launch/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Marketing Plan",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-plan/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Offers",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/offers/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Growth Hacker",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-growth-hacker.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "taste-frontend",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Business",
+    "phrase": "le business",
+    "slug": "outils-ia-business",
+    "lead": "D'une idée d'offre à tes premiers contacts.",
+    "page": "outils-ia-business/"
+   },
+   "en": {
+    "name": "Business",
+    "phrase": "business",
+    "slug": "ai-tools-for-business",
+    "lead": "From an idea for an offer to your first contacts.",
+    "page": "en/ai-tools-for-business/"
+   },
+   "job": {
+    "code": "11-1021.00",
+    "en": "General and Operations Managers",
+    "fr": "directeur général ou des opérations",
+    "software": [
+     {
+      "fr": "Microsoft Office",
+      "en": "Microsoft Office",
+      "share": 11
+     },
+     {
+      "fr": "Excel",
+      "en": "Excel",
+      "share": 11
+     },
+     {
+      "fr": "PowerPoint",
+      "en": "PowerPoint",
+      "share": 6
+     }
+    ]
+   },
+   "icon": {
+    "hue": 235,
+    "svg": "<path d=\"M224,118.31V200a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V118.31h0A191.14,191.14,0,0,0,128,144,191.08,191.08,0,0,0,224,118.31Z\" opacity=\"0.2\"/><path d=\"M104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112ZM232,72V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V72A16,16,0,0,1,40,56H80V48a24,24,0,0,1,24-24h48a24,24,0,0,1,24,24v8h40A16,16,0,0,1,232,72ZM96,56h64V48a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8ZM40,72v41.62A184.07,184.07,0,0,0,128,136a184,184,0,0,0,88-22.39V72ZM216,200V131.63A200.25,200.25,0,0,1,128,152a200.19,200.19,0,0,1-88-20.36V200H216Z\"/>"
+   }
+  },
+  {
+   "id": "seo",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "optimize-the-pages",
+     "fr": "Optimiser les pages",
+     "en": "Optimize the pages",
+     "needs": [
+      {
+       "score": 88,
+       "fr": "Adapter les textes et les images pour bien se classer",
+       "en": "Adapt text and images to rank well"
+      },
+      {
+       "score": 82,
+       "fr": "Structurer le site pour les moteurs de recherche",
+       "en": "Structure the site for search engines"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "SEO Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-seo-specialist.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "claude-seo",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "SEO Audit",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/seo-audit/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "AI SEO",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/SKILL.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "AI Citation Strategist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-ai-citation-strategist.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Schema",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/schema/SKILL.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Site Architecture",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/site-architecture/SKILL.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "devtools",
+       "need": 1,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "measure-traffic",
+     "fr": "Mesurer le trafic",
+     "en": "Measure traffic",
+     "needs": [
+      {
+       "score": 88,
+       "fr": "Analyser le trafic, les ventes et les coûts",
+       "en": "Analyze traffic, sales and costs"
+      },
+      {
+       "score": 79,
+       "fr": "Installer ou améliorer le suivi des visiteurs",
+       "en": "Set up or improve visitor tracking"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Analytics",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/analytics/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Analytics Reporter",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-analytics-reporter.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Attribution",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/attribution/SKILL.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Conversion Tracking",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/conversion-tracking/SKILL.md",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Tracking & Measurement Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/paid-media/paid-media-tracking-specialist.md",
+       "need": 1,
+       "fit": 5
+      }
+     ]
+    },
+    {
+     "id": "choose-the-keywords",
+     "fr": "Choisir les mots-clés",
+     "en": "Choose the keywords",
+     "needs": [
+      {
+       "score": 82,
+       "fr": "Décider où placer les mots-clés et le contenu",
+       "en": "Decide where keywords and content go"
+      },
+      {
+       "score": 77,
+       "fr": "Comprendre ce que les gens cherchent",
+       "en": "Understand what people search for"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "SEO Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-seo-specialist.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "claude-seo",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Search Query Analyst",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/paid-media/paid-media-search-query-analyst.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "apify",
+       "need": 1,
+       "fit": 3
+      },
+      {
+       "tool": "firecrawl",
+       "need": 1,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "plan-the-content",
+     "fr": "Planifier le contenu",
+     "en": "Plan the content",
+     "needs": [
+      {
+       "score": 79,
+       "fr": "Créer une stratégie de contenu",
+       "en": "Create a content strategy"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Content Strategy",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/content-strategy/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Content Creator",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-content-creator.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Programmatic SEO",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/programmatic-seo/SKILL.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "claude-seo",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "earn-links",
+     "fr": "Obtenir des liens",
+     "en": "Earn links",
+     "needs": [
+      {
+       "score": 62,
+       "fr": "Placer des liens avec des sites partenaires",
+       "en": "Place links with partner sites"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Link Building",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/link-building/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Public Relations",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/public-relations/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Directory Submissions",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/directory-submissions/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "PR & Communications Manager",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-pr-communications-manager.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "SEO Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-seo-specialist.md",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "SEO",
+    "phrase": "le SEO",
+    "slug": "outils-ia-seo",
+    "lead": "D'une recherche Google à une page plus facile à trouver.",
+    "page": "outils-ia-seo/"
+   },
+   "en": {
+    "name": "SEO",
+    "phrase": "SEO",
+    "slug": "ai-tools-for-seo",
+    "lead": "From a Google search to a page that is easier to find.",
+    "page": "en/ai-tools-for-seo/"
+   },
+   "job": {
+    "code": "13-1161.01",
+    "en": "Search Marketing Strategists",
+    "fr": "stratège en marketing de recherche",
+    "software": [
+     {
+      "fr": "Google Analytics",
+      "en": "Google Analytics",
+      "share": 34
+     },
+     {
+      "fr": "Semrush",
+      "en": "Semrush",
+      "share": 25
+     },
+     {
+      "fr": "Ahrefs",
+      "en": "Ahrefs",
+      "share": 16
+     },
+     {
+      "fr": "HTML",
+      "en": "HTML",
+      "share": 16
+     }
+    ]
+   },
+   "icon": {
+    "hue": 205,
+    "svg": "<path d=\"M192,112a80,80,0,1,1-80-80A80,80,0,0,1,192,112Z\" opacity=\"0.2\"/><path d=\"M229.66,218.34,179.6,168.28a88.21,88.21,0,1,0-11.32,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z\"/>"
+   }
+  },
+  {
+   "id": "graphic-design",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "build-the-layout",
+     "fr": "Monter la mise en page",
+     "en": "Build the layout",
+     "needs": [
+      {
+       "score": 93,
+       "fr": "Créer des mises en page à l'ordinateur",
+       "en": "Create layouts on the computer"
+      },
+      {
+       "score": 90,
+       "fr": "Placer les images, les textes et choisir les polices",
+       "en": "Arrange images and text, and choose fonts"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "open-design",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "figma",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "ui-ux",
+       "need": 1,
+       "fit": 3
+      },
+      {
+       "tool": "impeccable",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "review-before-delivery",
+     "fr": "Réviser avant de livrer",
+     "en": "Review before delivery",
+     "needs": [
+      {
+       "score": 91,
+       "fr": "Réviser la version finale et proposer des améliorations",
+       "en": "Review the final version and suggest improvements"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "design-plugin",
+       "kind": "process",
+       "name": "Design Critique",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/design-critique/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "UI Finish-Gate Reviewer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-ui-finish-gate-reviewer.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Brand Guardian",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-brand-guardian.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "impeccable",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "taste",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "create-a-logo-and-brand",
+     "fr": "Créer un logo et une image de marque",
+     "en": "Create a logo and brand",
+     "needs": [
+      {
+       "score": 89,
+       "fr": "Créer des logos, des sites et des illustrations de produits",
+       "en": "Create logos, sites and product illustrations"
+      },
+      {
+       "score": 88,
+       "fr": "Trouver des concepts et faire des esquisses",
+       "en": "Find concepts and make sample layouts"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Brand Guardian",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-brand-guardian.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "design-plugin",
+       "kind": "process",
+       "name": "Design System",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/design-system/SKILL.md",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Visual Storyteller",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-visual-storyteller.md",
+       "need": 1,
+       "fit": 3
+      },
+      {
+       "tool": "open-design",
+       "need": 1,
+       "fit": 3
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "create-images",
+     "fr": "Créer des images",
+     "en": "Create images",
+     "needs": [
+      {
+       "score": 87,
+       "fr": "Produire de nouvelles images à l'ordinateur",
+       "en": "Produce new images on the computer"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "comfyui",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "sd-webui",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Image Prompt Engineer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-image-prompt-engineer.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Inclusive Visuals Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-inclusive-visuals-specialist.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "open-design",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "understand-the-client-and-audience",
+     "fr": "Comprendre le client et le public",
+     "en": "Understand the client and audience",
+     "needs": [
+      {
+       "score": 82,
+       "fr": "Discuter de la mise en page avec le client",
+       "en": "Discuss the layout with the client"
+      },
+      {
+       "score": 81,
+       "fr": "Étudier le public visé",
+       "en": "Study the target audience"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "notion",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "UX Researcher",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-ux-researcher.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "design-plugin",
+       "kind": "process",
+       "name": "User Research",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/user-research/SKILL.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "design-plugin",
+       "kind": "process",
+       "name": "Research Synthesis",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/research-synthesis/SKILL.md",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Design graphique",
+    "phrase": "le design graphique",
+    "slug": "outils-ia-design-graphique",
+    "lead": "Du brief du client jusqu'à la présentation finale.",
+    "page": "outils-ia-design-graphique/"
+   },
+   "en": {
+    "name": "Graphic design",
+    "phrase": "graphic design",
+    "slug": "ai-tools-for-graphic-design",
+    "lead": "From the client's brief to the final presentation.",
+    "page": "en/ai-tools-for-graphic-design/"
+   },
+   "job": {
+    "code": "27-1024.00",
+    "en": "Graphic Designers",
+    "fr": "graphiste",
+    "software": [
+     {
+      "fr": "Illustrator",
+      "en": "Illustrator",
+      "share": 64
+     },
+     {
+      "fr": "Photoshop",
+      "en": "Photoshop",
+      "share": 62
+     },
+     {
+      "fr": "InDesign",
+      "en": "InDesign",
+      "share": 49
+     },
+     {
+      "fr": "Creative Cloud",
+      "en": "Creative Cloud",
+      "share": 47
+     }
+    ]
+   },
+   "icon": {
+    "hue": 340,
+    "svg": "<path d=\"M224,127.17a96.48,96.48,0,0,1-2.39,22.18A24,24,0,0,1,198.21,168H152a24,24,0,0,0-24,24,24,24,0,0,1-32,22.61C58.73,201.44,32,169.81,32,128a96,96,0,0,1,95-96C179.84,31.47,223.55,74.35,224,127.17Z\" opacity=\"0.2\"/><path d=\"M200.77,53.89A103.27,103.27,0,0,0,128,24h-1.07A104,104,0,0,0,24,128c0,43,26.58,79.06,69.36,94.17A32,32,0,0,0,136,192a16,16,0,0,1,16-16h46.21a31.81,31.81,0,0,0,31.2-24.88,104.43,104.43,0,0,0,2.59-24A103.28,103.28,0,0,0,200.77,53.89Zm13,93.71A15.89,15.89,0,0,1,198.21,160H152a32,32,0,0,0-32,32,16,16,0,0,1-21.31,15.07C62.49,194.3,40,164,40,128a88,88,0,0,1,87.09-88h.9a88.35,88.35,0,0,1,88,87.25A88.86,88.86,0,0,1,213.81,147.6ZM140,76a12,12,0,1,1-12-12A12,12,0,0,1,140,76ZM96,100A12,12,0,1,1,84,88,12,12,0,0,1,96,100Zm0,56a12,12,0,1,1-12-12A12,12,0,0,1,96,156Zm88-56a12,12,0,1,1-12-12A12,12,0,0,1,184,100Z\"/>"
+   }
+  },
+  {
+   "id": "video",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "edit-the-story",
+     "fr": "Monter l'histoire",
+     "en": "Edit the story",
+     "needs": [
+      {
+       "score": 92,
+       "fr": "Assembler les images en une histoire continue",
+       "en": "Assemble footage into a continuous story"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Short-Video Editing Coach",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-short-video-editing-coach.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "hyperframes",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Visual Storyteller",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-visual-storyteller.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "moneyprinter",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "add-sound-and-voice",
+     "fr": "Ajouter le son et la voix",
+     "en": "Add sound and voice",
+     "needs": [
+      {
+       "score": 90,
+       "fr": "Ajouter la musique, les dialogues et les effets",
+       "en": "Add music, dialogue and sound effects"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "voicestudio",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Short-Video Editing Coach",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-short-video-editing-coach.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "moneyprinter",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "whisper",
+       "need": 0,
+       "fit": 1
+      }
+     ]
+    },
+    {
+     "id": "add-titles-and-effects",
+     "fr": "Ajouter les titres et les effets",
+     "en": "Add titles and effects",
+     "needs": [
+      {
+       "score": 88,
+       "fr": "Faire les titres, les transitions et les effets",
+       "en": "Make titles, transitions and effects"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "hyperframes",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "comfyui",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Short-Video Editing Coach",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-short-video-editing-coach.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "whisper",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "review-the-edit",
+     "fr": "Réviser le montage",
+     "en": "Review the edit",
+     "needs": [
+      {
+       "score": 84,
+       "fr": "Regarder le montage et décider quoi corriger",
+       "en": "Watch the edit and decide what to fix"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Short-Video Editing Coach",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-short-video-editing-coach.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Video Optimization Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-video-optimization-specialist.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Video",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/video/SKILL.md",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "prepare-the-script",
+     "fr": "Préparer le scénario",
+     "en": "Prepare the script",
+     "needs": [
+      {
+       "score": 74,
+       "fr": "Étudier le scénario et le concept",
+       "en": "Study the script and concept"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Visual Storyteller",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-visual-storyteller.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Video",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/video/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Video Optimization Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-video-optimization-specialist.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agent-reach",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Vidéo",
+    "phrase": "la vidéo",
+    "slug": "outils-ia-video",
+    "lead": "D'un sujet qui intéresse les gens à une vidéo sous-titrée.",
+    "page": "outils-ia-video/"
+   },
+   "en": {
+    "name": "Video",
+    "phrase": "video",
+    "slug": "ai-tools-for-video",
+    "lead": "From a topic people care about to a captioned video.",
+    "page": "en/ai-tools-for-video/"
+   },
+   "job": {
+    "code": "27-4032.00",
+    "en": "Film and Video Editors",
+    "fr": "monteur de films et de vidéos",
+    "software": [
+     {
+      "fr": "Premiere Pro",
+      "en": "Premiere Pro",
+      "share": 49
+     },
+     {
+      "fr": "After Effects",
+      "en": "After Effects",
+      "share": 39
+     },
+     {
+      "fr": "Photoshop",
+      "en": "Photoshop",
+      "share": 25
+     },
+     {
+      "fr": "Final Cut Pro",
+      "en": "Final Cut Pro",
+      "share": 13
+     }
+    ]
+   },
+   "icon": {
+    "hue": 10,
+    "svg": "<path d=\"M67.71,64.59l47.79,27.6L40.43,112,32.27,82a7.76,7.76,0,0,1,5.58-9.52ZM199.84,37.76a7.9,7.9,0,0,0-9.66-5.49L126.61,49.05,174.4,76.64,208,67.77Z\" opacity=\"0.2\"/><path d=\"M216,104H102.09L210,75.51a8,8,0,0,0,5.68-9.84l-8.16-30a15.93,15.93,0,0,0-19.42-11.13L35.81,64.74a15.75,15.75,0,0,0-9.7,7.4,15.51,15.51,0,0,0-1.55,12L32,111.56c0,.14,0,.29,0,.44v88a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V112A8,8,0,0,0,216,104ZM192.16,40l6,22.07-22.62,6L147.42,51.83Zm-66.69,17.6,28.12,16.24-36.94,9.75L88.53,67.37Zm-79.4,44.62-6-22.08,26.5-7L94.69,89.4ZM208,200H48V120H208v80Z\"/>"
+   }
+  },
+  {
+   "id": "writing",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "write-a-long-text",
+     "fr": "Écrire un texte long",
+     "en": "Write a long text",
+     "needs": [
+      {
+       "score": 93,
+       "fr": "Écrire des histoires, des livres ou des essais",
+       "en": "Write stories, books or essays"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Book Co-Author",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-book-co-author.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "obsidian",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "whisper",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "revise-and-edit",
+     "fr": "Réviser et corriger",
+     "en": "Revise and edit",
+     "needs": [
+      {
+       "score": 93,
+       "fr": "Réviser le texte selon les besoins du client",
+       "en": "Revise the text to the client's needs"
+      },
+      {
+       "score": 88,
+       "fr": "Adapter le ton au format",
+       "en": "Fit the tone to the format"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Copy Editing",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "i-have-adhd",
+       "need": 0,
+       "fit": 1
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Brand Guardian",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-brand-guardian.md",
+       "need": 1,
+       "fit": 2
+      },
+      {
+       "tool": "design-plugin",
+       "kind": "process",
+       "name": "UX Copy",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/design/skills/ux-copy/SKILL.md",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "do-the-research",
+     "fr": "Faire la recherche",
+     "en": "Do the research",
+     "needs": [
+      {
+       "score": 91,
+       "fr": "Trouver des faits et des détails exacts",
+       "en": "Find facts and accurate details"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Research Synthesist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/research/research-synthesist.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "gemini-notebook",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agent-reach",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "obsidian",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "basic-memory",
+       "need": 0,
+       "fit": 1
+      }
+     ]
+    },
+    {
+     "id": "write-to-sell",
+     "fr": "Écrire pour vendre",
+     "en": "Write to sell",
+     "needs": [
+      {
+       "score": 88,
+       "fr": "Écrire des articles, des lettres de vente et des promotions",
+       "en": "Write articles, sales letters and promotions"
+      },
+      {
+       "score": 85,
+       "fr": "Écrire des publicités",
+       "en": "Write ads"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Copywriting",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copywriting/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Content Creator",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-content-creator.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Emails",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/emails/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Ad Creative",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ad-creative/SKILL.md",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Ad Creative Strategist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/paid-media/paid-media-creative-strategist.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "prompts-chat",
+       "need": 1,
+       "fit": 1
+      }
+     ]
+    },
+    {
+     "id": "plan-the-text",
+     "fr": "Planifier le texte",
+     "en": "Plan the text",
+     "needs": [
+      {
+       "score": 78,
+       "fr": "Faire le plan et organiser la matière",
+       "en": "Make the outline and organize the material"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "marketing-skills",
+       "kind": "process",
+       "name": "Content Strategy",
+       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/content-strategy/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "obsidian",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "notion",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "ZK Steward",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/zk-steward.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "obsidian-skills",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Rédaction",
+    "phrase": "la rédaction",
+    "slug": "outils-ia-redaction",
+    "lead": "D'une idée dite à voix haute à un document propre.",
+    "page": "outils-ia-redaction/"
+   },
+   "en": {
+    "name": "Writing",
+    "phrase": "writing",
+    "slug": "ai-tools-for-writing",
+    "lead": "From an idea said out loud to a clean document.",
+    "page": "en/ai-tools-for-writing/"
+   },
+   "job": {
+    "code": "27-3043.00",
+    "en": "Writers and Authors",
+    "fr": "rédacteur ou auteur",
+    "software": [
+     {
+      "fr": "TikTok",
+      "en": "TikTok",
+      "share": 18
+     },
+     {
+      "fr": "Microsoft Office",
+      "en": "Microsoft Office",
+      "share": 9
+     },
+     {
+      "fr": "Canva",
+      "en": "Canva",
+      "share": 9
+     },
+     {
+      "fr": "Photoshop",
+      "en": "Photoshop",
+      "share": 9
+     }
+    ]
+   },
+   "icon": {
+    "hue": 310,
+    "svg": "<path d=\"M128,48,68.32,70.38a8,8,0,0,0-5.08,6.17L40,216l139.45-23.24a8,8,0,0,0,6.17-5.08L208,128Zm-4,104a20,20,0,1,1,20-20A20,20,0,0,1,124,152Z\" opacity=\"0.2\"/><path d=\"M248,92.68a15.86,15.86,0,0,0-4.69-11.31L174.63,12.68a16,16,0,0,0-22.63,0L123.57,41.11l-58,21.77A16.06,16.06,0,0,0,55.35,75.23L32.11,214.68A8,8,0,0,0,40,224a8.4,8.4,0,0,0,1.32-.11l139.44-23.24a16,16,0,0,0,12.35-10.17l21.77-58L243.31,104A15.87,15.87,0,0,0,248,92.68Zm-69.87,92.19L63.32,204l47.37-47.37a28,28,0,1,0-11.32-11.32L52,192.7,71.13,77.86,126,57.29,198.7,130ZM112,132a12,12,0,1,1,12,12A12,12,0,0,1,112,132Zm96-15.32L139.31,48l24-24L232,92.68Z\"/>"
+   }
+  },
+  {
+   "id": "productivity",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "manage-the-calendar",
+     "fr": "Gérer l'agenda",
+     "en": "Manage the calendar",
+     "needs": [
+      {
+       "score": 85,
+       "fr": "Tenir l'agenda à jour",
+       "en": "Keep the calendar up to date"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Chief of Staff",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-chief-of-staff.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "productivity-plugin",
+       "kind": "process",
+       "name": "Task Management",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/productivity/skills/task-management/SKILL.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "openclaw",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "activepieces",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "notion",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "productivity-plugin",
+       "kind": "process",
+       "name": "Update",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/productivity/skills/update/SKILL.md",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "prepare-documents",
+     "fr": "Préparer les documents",
+     "en": "Prepare documents",
+     "needs": [
+      {
+       "score": 79,
+       "fr": "Préparer des documents et des tableaux",
+       "en": "Prepare documents and spreadsheets"
+      },
+      {
+       "score": 72,
+       "fr": "Rassembler l'information pour la direction",
+       "en": "Gather information for managers"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Document Generator",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-document-generator.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Executive Summary Generator",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-executive-summary-generator.md",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "gemini-notebook",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Research Synthesist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/research/research-synthesist.md",
+       "need": 1,
+       "fit": 4
+      }
+     ]
+    },
+    {
+     "id": "handle-messages",
+     "fr": "Traiter les messages",
+     "en": "Handle messages",
+     "needs": [
+      {
+       "score": 76,
+       "fr": "Répondre aux demandes courantes",
+       "en": "Reply to routine requests"
+      },
+      {
+       "score": 75,
+       "fr": "Trier le courrier et les courriels",
+       "en": "Sort mail and email"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Support Responder",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-support-responder.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "openclaw",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Chief of Staff",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-chief-of-staff.md",
+       "need": 1,
+       "fit": 3
+      },
+      {
+       "tool": "activepieces",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "n8n",
+       "need": 1,
+       "fit": 4
+      }
+     ]
+    },
+    {
+     "id": "prepare-and-sum-up-meetings",
+     "fr": "Préparer et résumer les réunions",
+     "en": "Prepare and sum up meetings",
+     "needs": [
+      {
+       "score": 73,
+       "fr": "Préparer l'ordre du jour et la logistique",
+       "en": "Prepare the agenda and logistics"
+      },
+      {
+       "score": 65,
+       "fr": "Rédiger et partager le compte rendu",
+       "en": "Write and share the minutes"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Meeting Notes Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-meeting-notes-specialist.md",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "whisper",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "notion",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Chief of Staff",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-chief-of-staff.md",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "file-and-find",
+     "fr": "Classer et retrouver",
+     "en": "File and find",
+     "needs": [
+      {
+       "score": 70,
+       "fr": "Classer et retrouver les documents",
+       "en": "File and find documents"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "notion",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "obsidian",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "basic-memory",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "productivity-plugin",
+       "kind": "process",
+       "name": "Memory Management",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/productivity/skills/memory-management/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "ZK Steward",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/zk-steward.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "obsidian-skills",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Productivité",
+    "phrase": "la productivité",
+    "slug": "outils-ia-productivite",
+    "lead": "D'une tête pleine à une seule prochaine action.",
+    "page": "outils-ia-productivite/"
+   },
+   "en": {
+    "name": "Productivity",
+    "phrase": "productivity",
+    "slug": "ai-tools-for-productivity",
+    "lead": "From a full head to one next action.",
+    "page": "en/ai-tools-for-productivity/"
+   },
+   "job": {
+    "code": "43-6011.00",
+    "en": "Executive Secretaries and Executive Administrative Assistants",
+    "fr": "adjoint de direction",
+    "software": [
+     {
+      "fr": "Microsoft Office",
+      "en": "Microsoft Office",
+      "share": 43
+     },
+     {
+      "fr": "Excel",
+      "en": "Excel",
+      "share": 37
+     },
+     {
+      "fr": "PowerPoint",
+      "en": "PowerPoint",
+      "share": 35
+     },
+     {
+      "fr": "Outlook",
+      "en": "Outlook",
+      "share": 32
+     }
+    ]
+   },
+   "icon": {
+    "hue": 165,
+    "svg": "<path d=\"M216,64V192H128V64Z\" opacity=\"0.2\"/><path d=\"M224,128a8,8,0,0,1-8,8H128a8,8,0,0,1,0-16h88A8,8,0,0,1,224,128ZM128,72h88a8,8,0,0,0,0-16H128a8,8,0,0,0,0,16Zm88,112H128a8,8,0,0,0,0,16h88a8,8,0,0,0,0-16ZM82.34,42.34,56,68.69,45.66,58.34A8,8,0,0,0,34.34,69.66l16,16a8,8,0,0,0,11.32,0l32-32A8,8,0,0,0,82.34,42.34Zm0,64L56,132.69,45.66,122.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32,0l32-32a8,8,0,0,0-11.32-11.32Zm0,64L56,196.69,45.66,186.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32,0l32-32a8,8,0,0,0-11.32-11.32Z\"/>"
+   }
+  },
+  {
+   "id": "data-analysis",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "sum-up-the-numbers",
+     "fr": "Résumer les chiffres",
+     "en": "Sum up the numbers",
+     "needs": [
+      {
+       "score": 91,
+       "fr": "Produire des rapports clairs pour les décideurs",
+       "en": "Produce clear reports for decision makers"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "data-plugin",
+       "kind": "process",
+       "name": "Analyze",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/analyze/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Analytics Reporter",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-analytics-reporter.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "data-plugin",
+       "kind": "process",
+       "name": "Create Viz",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/create-viz/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "data-plugin",
+       "kind": "process",
+       "name": "Data Visualization",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/data-visualization/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Executive Summary Generator",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-executive-summary-generator.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "build-a-dashboard",
+     "fr": "Bâtir un tableau de bord",
+     "en": "Build a dashboard",
+     "needs": [
+      {
+       "score": 84,
+       "fr": "Entretenir les tableaux de bord et les bases de données",
+       "en": "Maintain dashboards and databases"
+      },
+      {
+       "score": 68,
+       "fr": "Créer de nouveaux tableaux de bord",
+       "en": "Create new dashboards"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Analytics Reporter",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-analytics-reporter.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Data Engineer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-data-engineer.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "data-plugin",
+       "kind": "process",
+       "name": "Write Query",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/write-query/SKILL.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "data-plugin",
+       "kind": "process",
+       "name": "Build Dashboard",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/build-dashboard/SKILL.md",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Data Visualization Engineer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-data-visualization-engineer.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "open-design",
+       "need": 1,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "spot-trends",
+     "fr": "Repérer les tendances",
+     "en": "Spot trends",
+     "needs": [
+      {
+       "score": 72,
+       "fr": "Repérer les tendances et ce qu'elles changent",
+       "en": "Spot trends and what they change"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "data-plugin",
+       "kind": "process",
+       "name": "Statistical Analysis",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/statistical-analysis/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "data-plugin",
+       "kind": "process",
+       "name": "Explore Data",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/explore-data/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Trend Researcher",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/product/product-trend-researcher.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "data-plugin",
+       "kind": "process",
+       "name": "Analyze",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/analyze/SKILL.md",
+       "need": 0,
+       "fit": 4
+      }
+     ]
+    },
+    {
+     "id": "find-the-data",
+     "fr": "Trouver les données",
+     "en": "Find the data",
+     "needs": [
+      {
+       "score": 67,
+       "fr": "Rassembler les données de sources publiques ou achetées",
+       "en": "Gather data from public or paid sources"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "apify",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "firecrawl",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "scrapling",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "browser-use",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "markitdown",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "check-the-analysis",
+     "fr": "Vérifier l'analyse",
+     "en": "Check the analysis",
+     "needs": [
+      {
+       "score": 66,
+       "fr": "Tester que les résultats répondent au besoin",
+       "en": "Test that results meet the need"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "data-plugin",
+       "kind": "process",
+       "name": "Validate Data",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/validate-data/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Model QA Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-model-qa.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Test Results Analyzer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-test-results-analyzer.md",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "data-plugin",
+       "kind": "process",
+       "name": "Statistical Analysis",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/data/skills/statistical-analysis/SKILL.md",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Analyse de données",
+    "phrase": "l'analyse de données",
+    "slug": "outils-ia-analyse-de-donnees",
+    "lead": "Des données éparpillées à un portrait clair.",
+    "page": "outils-ia-analyse-de-donnees/"
+   },
+   "en": {
+    "name": "Data analysis",
+    "phrase": "data analysis",
+    "slug": "ai-tools-for-data-analysis",
+    "lead": "From scattered data to a clear picture.",
+    "page": "en/ai-tools-for-data-analysis/"
+   },
+   "job": {
+    "code": "15-2051.01",
+    "en": "Business Intelligence Analysts",
+    "fr": "analyste en informatique décisionnelle",
+    "software": [
+     {
+      "fr": "SQL",
+      "en": "SQL",
+      "share": 35
+     },
+     {
+      "fr": "Power BI",
+      "en": "Power BI",
+      "share": 22
+     },
+     {
+      "fr": "Python",
+      "en": "Python",
+      "share": 20
+     },
+     {
+      "fr": "Tableau",
+      "en": "Tableau",
+      "share": 18
+     }
+    ]
+   },
+   "icon": {
+    "hue": 220,
+    "svg": "<path d=\"M208,40V208H152V40Z\" opacity=\"0.2\"/><path d=\"M224,200h-8V40a8,8,0,0,0-8-8H152a8,8,0,0,0-8,8V80H96a8,8,0,0,0-8,8v40H48a8,8,0,0,0-8,8v64H32a8,8,0,0,0,0,16H224a8,8,0,0,0,0-16ZM160,48h40V200H160ZM104,96h40V200H104ZM56,144H88v56H56Z\"/>"
+   }
+  },
+  {
+   "id": "project-management",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "define-the-project",
+     "fr": "Définir le projet",
+     "en": "Define the project",
+     "needs": [
+      {
+       "score": 89,
+       "fr": "Préciser les besoins et les objectifs avec les gens concernés",
+       "en": "Settle needs and goals with the people involved"
+      },
+      {
+       "score": 88,
+       "fr": "Trouver les ressources nécessaires",
+       "en": "Find the resources needed"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "matt-skills",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "spec-kit",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Project Shepherd",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-project-shepherd.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "operations-plugin",
+       "kind": "process",
+       "name": "Capacity Plan",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/capacity-plan/SKILL.md",
+       "need": 1,
+       "fit": 5
+      }
+     ]
+    },
+    {
+     "id": "plan-the-work",
+     "fr": "Planifier le travail",
+     "en": "Plan the work",
+     "needs": [
+      {
+       "score": 83,
+       "fr": "Planifier et coordonner les activités",
+       "en": "Plan and coordinate activities"
+      },
+      {
+       "score": 77,
+       "fr": "Répartir les responsabilités",
+       "en": "Assign responsibilities"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Project Shepherd",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-project-shepherd.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "notion",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "archify",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Senior Project Manager",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-manager-senior.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Sprint Prioritizer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/product/product-sprint-prioritizer.md",
+       "need": 1,
+       "fit": 4
+      }
+     ]
+    },
+    {
+     "id": "solve-problems-and-risks",
+     "fr": "Régler les problèmes et les risques",
+     "en": "Solve problems and risks",
+     "needs": [
+      {
+       "score": 83,
+       "fr": "Trouver et régler les problèmes avec l'équipe",
+       "en": "Find and solve problems with the team"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "operations-plugin",
+       "kind": "process",
+       "name": "Risk Assessment",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/risk-assessment/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Project Shepherd",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-project-shepherd.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "operations-plugin",
+       "kind": "process",
+       "name": "Change Request",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/change-request/SKILL.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "matt-skills",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "track-progress",
+     "fr": "Suivre l'avancement",
+     "en": "Track progress",
+     "needs": [
+      {
+       "score": 82,
+       "fr": "Demander des nouvelles et surveiller les échéances",
+       "en": "Ask for updates and watch deadlines"
+      },
+      {
+       "score": 72,
+       "fr": "Présenter l'état du projet",
+       "en": "Present the project status"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Project Shepherd",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-project-shepherd.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "notion",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "activepieces",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Jira Workflow Steward",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-jira-workflow-steward.md",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "operations-plugin",
+       "kind": "process",
+       "name": "Status Report",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/status-report/SKILL.md",
+       "need": 1,
+       "fit": 5
+      }
+     ]
+    },
+    {
+     "id": "run-meetings",
+     "fr": "Animer les réunions",
+     "en": "Run meetings",
+     "needs": [
+      {
+       "score": 66,
+       "fr": "Planifier et animer les réunions",
+       "en": "Schedule and run meetings"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Meeting Notes Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-meeting-notes-specialist.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "notion",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Project Shepherd",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-project-shepherd.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "i-have-adhd",
+       "need": 0,
+       "fit": 1
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Gestion de projet",
+    "phrase": "la gestion de projet",
+    "slug": "outils-ia-gestion-de-projet",
+    "lead": "D'une demande floue à un projet suivi sans effort.",
+    "page": "outils-ia-gestion-de-projet/"
+   },
+   "en": {
+    "name": "Project management",
+    "phrase": "project management",
+    "slug": "ai-tools-for-project-management",
+    "lead": "From a vague request to a project that is easy to follow.",
+    "page": "en/ai-tools-for-project-management/"
+   },
+   "job": {
+    "code": "13-1082.00",
+    "en": "Project Management Specialists",
+    "fr": "gestionnaire de projet",
+    "software": [
+     {
+      "fr": "Microsoft Office",
+      "en": "Microsoft Office",
+      "share": 21
+     },
+     {
+      "fr": "Excel",
+      "en": "Excel",
+      "share": 19
+     },
+     {
+      "fr": "PowerPoint",
+      "en": "PowerPoint",
+      "share": 12
+     },
+     {
+      "fr": "Microsoft Project",
+      "en": "Microsoft Project",
+      "share": 9
+     }
+    ]
+   },
+   "icon": {
+    "hue": 70,
+    "svg": "<path d=\"M216,56v64H160V56ZM40,208a8,8,0,0,0,8,8H88a8,8,0,0,0,8-8V120H40Z\" opacity=\"0.2\"/><path d=\"M216,48H40a8,8,0,0,0-8,8V208a16,16,0,0,0,16,16H88a16,16,0,0,0,16-16V160h48v16a16,16,0,0,0,16,16h40a16,16,0,0,0,16-16V56A8,8,0,0,0,216,48Zm-8,64H168V64h40ZM88,64v48H48V64Zm0,144H48V128H88Zm16-64V64h48v80Zm64,32V128h40v48Z\"/>"
+   }
+  },
+  {
+   "id": "automation",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "understand-the-current-process",
+     "fr": "Comprendre le processus actuel",
+     "en": "Understand the current process",
+     "needs": [
+      {
+       "score": 87,
+       "fr": "Rassembler l'information sur la procédure",
+       "en": "Gather information about the procedure"
+      },
+      {
+       "score": 78,
+       "fr": "Observer comment les gens travaillent",
+       "en": "Observe how people work"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "operations-plugin",
+       "kind": "process",
+       "name": "Process Doc",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/process-doc/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Workflow Architect",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-workflow-architect.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "archify",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Operations Manager",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/operations-manager.md",
+       "need": 1,
+       "fit": 3
+      },
+      {
+       "tool": "notion",
+       "need": 1,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "put-the-automation-in-place",
+     "fr": "Mettre l'automatisation en place",
+     "en": "Put the automation in place",
+     "needs": [
+      {
+       "score": 87,
+       "fr": "Vérifier que le nouveau système fonctionne bien",
+       "en": "Make sure the new system works well"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "n8n",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "activepieces",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Workflow Optimizer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-workflow-optimizer.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "browser-use",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "openclaw",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "find-a-better-way",
+     "fr": "Trouver une meilleure façon",
+     "en": "Find a better way",
+     "needs": [
+      {
+       "score": 86,
+       "fr": "Analyser les données et proposer des solutions",
+       "en": "Analyze the data and propose solutions"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "operations-plugin",
+       "kind": "process",
+       "name": "Process Optimization",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/process-optimization/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Workflow Optimizer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-workflow-optimizer.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Operations Manager",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/operations-manager.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "archify",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "decide-what-to-automate",
+     "fr": "Décider quoi automatiser",
+     "en": "Decide what to automate",
+     "needs": [
+      {
+       "score": 81,
+       "fr": "Recommander un nouveau système ou un changement",
+       "en": "Recommend a new system or a change"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Automation Governance Architect",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/automation-governance-architect.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "operations-plugin",
+       "kind": "process",
+       "name": "Change Request",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/change-request/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Tool Evaluator",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-tool-evaluator.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "operations-plugin",
+       "kind": "process",
+       "name": "Vendor Review",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/vendor-review/SKILL.md",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "write-the-manual",
+     "fr": "Écrire le mode d'emploi",
+     "en": "Write the manual",
+     "needs": [
+      {
+       "score": 71,
+       "fr": "Écrire le manuel et former les gens",
+       "en": "Write the manual and train people"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "operations-plugin",
+       "kind": "process",
+       "name": "Runbook",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/runbook/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "operations-plugin",
+       "kind": "process",
+       "name": "Process Doc",
+       "url": "https://github.com/anthropics/knowledge-work-plugins/blob/main/operations/skills/process-doc/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Technical Writer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-technical-writer.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Change Management Consultant",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/change-management-consultant.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Automatisation",
+    "phrase": "l'automatisation",
+    "slug": "outils-ia-automatisation",
+    "lead": "D'une tâche répétitive à un processus qui roule seul.",
+    "page": "outils-ia-automatisation/"
+   },
+   "en": {
+    "name": "Automation",
+    "phrase": "automation",
+    "slug": "ai-tools-for-automation",
+    "lead": "From a repetitive task to a process that runs itself.",
+    "page": "en/ai-tools-for-automation/"
+   },
+   "job": {
+    "code": "13-1111.00",
+    "en": "Management Analysts",
+    "fr": "analyste en gestion",
+    "software": [
+     {
+      "fr": "Excel",
+      "en": "Excel",
+      "share": 20
+     },
+     {
+      "fr": "SQL",
+      "en": "SQL",
+      "share": 19
+     },
+     {
+      "fr": "PowerPoint",
+      "en": "PowerPoint",
+      "share": 13
+     },
+     {
+      "fr": "Power BI",
+      "en": "Power BI",
+      "share": 12
+     }
+    ]
+   },
+   "icon": {
+    "hue": 45,
+    "svg": "<path d=\"M230.1,108.76,198.25,90.62c-.64-1.16-1.31-2.29-2-3.41l-.12-36A104.61,104.61,0,0,0,162,32L130,49.89c-1.34,0-2.69,0-4,0L94,32A104.58,104.58,0,0,0,59.89,51.25l-.16,36c-.7,1.12-1.37,2.26-2,3.41l-31.84,18.1a99.15,99.15,0,0,0,0,38.46l31.85,18.14c.64,1.16,1.31,2.29,2,3.41l.12,36A104.61,104.61,0,0,0,94,224l32-17.87c1.34,0,2.69,0,4,0L162,224a104.58,104.58,0,0,0,34.08-19.25l.16-36c.7-1.12,1.37-2.26,2-3.41l31.84-18.1A99.15,99.15,0,0,0,230.1,108.76ZM128,168a40,40,0,1,1,40-40A40,40,0,0,1,128,168Z\" opacity=\"0.2\"/><path d=\"M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Zm109.94-52.79a8,8,0,0,0-3.89-5.4l-29.83-17-.12-33.62a8,8,0,0,0-2.83-6.08,111.91,111.91,0,0,0-36.72-20.67,8,8,0,0,0-6.46.59L128,41.85,97.88,25a8,8,0,0,0-6.47-.6A111.92,111.92,0,0,0,54.73,45.15a8,8,0,0,0-2.83,6.07l-.15,33.65-29.83,17a8,8,0,0,0-3.89,5.4,106.47,106.47,0,0,0,0,41.56,8,8,0,0,0,3.89,5.4l29.83,17,.12,33.63a8,8,0,0,0,2.83,6.08,111.91,111.91,0,0,0,36.72,20.67,8,8,0,0,0,6.46-.59L128,214.15,158.12,231a7.91,7.91,0,0,0,3.9,1,8.09,8.09,0,0,0,2.57-.42,112.1,112.1,0,0,0,36.68-20.73,8,8,0,0,0,2.83-6.07l.15-33.65,29.83-17a8,8,0,0,0,3.89-5.4A106.47,106.47,0,0,0,237.94,107.21Zm-15,34.91-28.57,16.25a8,8,0,0,0-3,3c-.58,1-1.19,2.06-1.81,3.06a7.94,7.94,0,0,0-1.22,4.21l-.15,32.25a95.89,95.89,0,0,1-25.37,14.3L134,199.13a8,8,0,0,0-3.91-1h-.19c-1.21,0-2.43,0-3.64,0a8.1,8.1,0,0,0-4.1,1l-28.84,16.1A96,96,0,0,1,67.88,201l-.11-32.2a8,8,0,0,0-1.22-4.22c-.62-1-1.23-2-1.8-3.06a8.09,8.09,0,0,0-3-3.06l-28.6-16.29a90.49,90.49,0,0,1,0-28.26L61.67,97.63a8,8,0,0,0,3-3c.58-1,1.19-2.06,1.81-3.06a7.94,7.94,0,0,0,1.22-4.21l.15-32.25a95.89,95.89,0,0,1,25.37-14.3L122,56.87a8,8,0,0,0,4.1,1c1.21,0,2.43,0,3.64,0a8,8,0,0,0,4.1-1l28.84-16.1A96,96,0,0,1,188.12,55l.11,32.2a8,8,0,0,0,1.22,4.22c.62,1,1.23,2,1.8,3.06a8.09,8.09,0,0,0,3,3.06l28.6,16.29A90.49,90.49,0,0,1,222.9,142.12Z\"/>"
+   }
+  },
+  {
+   "id": "coding",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "understand-the-need",
+     "fr": "Comprendre le besoin",
+     "en": "Understand the need",
+     "needs": [
+      {
+       "score": 77,
+       "fr": "Vérifier que le besoin est réaliste",
+       "en": "Check that the need is realistic"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "superpowers",
+       "kind": "process",
+       "name": "Brainstorming",
+       "url": "https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "spec-kit",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "superpowers",
+       "kind": "process",
+       "name": "Writing Plans",
+       "url": "https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "matt-skills",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "bmad",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Rapid Prototyper",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-rapid-prototyper.md",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "test-and-review-the-code",
+     "fr": "Tester et réviser le code",
+     "en": "Test and review the code",
+     "needs": [
+      {
+       "score": 73,
+       "fr": "Diriger les tests et la validation",
+       "en": "Lead testing and validation"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "superpowers",
+       "kind": "process",
+       "name": "Test-Driven Development",
+       "url": "https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Test Automation Engineer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-test-automation-engineer.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "playwright",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Code Reviewer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-code-reviewer.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "superpowers",
+       "kind": "process",
+       "name": "Verification Before Completion",
+       "url": "https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "gstack",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "design-the-architecture",
+     "fr": "Concevoir l'architecture",
+     "en": "Design the architecture",
+     "needs": [
+      {
+       "score": 69,
+       "fr": "Concevoir le système et ses limites",
+       "en": "Design the system and its limits"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Software Architect",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-software-architect.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Backend Architect",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-backend-architect.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "archify",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "bmad",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "context7",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "fix-and-improve",
+     "fr": "Corriger et améliorer",
+     "en": "Fix and improve",
+     "needs": [
+      {
+       "score": 69,
+       "fr": "Corriger les erreurs et améliorer la performance",
+       "en": "Fix errors and improve speed"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "superpowers",
+       "kind": "process",
+       "name": "Systematic Debugging",
+       "url": "https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Minimal Change Engineer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-minimal-change-engineer.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "devtools",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "context7",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Performance Benchmarker",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-performance-benchmarker.md",
+       "need": 0,
+       "fit": 4
+      }
+     ]
+    },
+    {
+     "id": "document-the-project",
+     "fr": "Documenter le projet",
+     "en": "Document the project",
+     "needs": [
+      {
+       "score": 67,
+       "fr": "Écrire l'état et les détails du projet",
+       "en": "Write up the project's status and details"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Technical Writer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-technical-writer.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Codebase Onboarding Engineer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-codebase-onboarding-engineer.md",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "graphify",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "commit-commands",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "claude-mem",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Programmation",
+    "phrase": "la programmation",
+    "slug": "outils-ia-programmation",
+    "lead": "D'une idée de fonction à du code testé et enregistré.",
+    "page": "outils-ia-programmation/"
+   },
+   "en": {
+    "name": "Coding",
+    "phrase": "coding",
+    "slug": "ai-tools-for-coding",
+    "lead": "From a feature idea to tested, saved code.",
+    "page": "en/ai-tools-for-coding/"
+   },
+   "job": {
+    "code": "15-1252.00",
+    "en": "Software Developers",
+    "fr": "développeur de logiciels",
+    "software": [
+     {
+      "fr": "Python",
+      "en": "Python",
+      "share": 31
+     },
+     {
+      "fr": "AWS",
+      "en": "AWS",
+      "share": 26
+     },
+     {
+      "fr": "Java",
+      "en": "Java",
+      "share": 24
+     },
+     {
+      "fr": "SQL",
+      "en": "SQL",
+      "share": 23
+     }
+    ]
+   },
+   "icon": {
+    "hue": 265,
+    "svg": "<path d=\"M240,128l-48,40H64L16,128,64,88H192Z\" opacity=\"0.2\"/><path d=\"M69.12,94.15,28.5,128l40.62,33.85a8,8,0,1,1-10.24,12.29l-48-40a8,8,0,0,1,0-12.29l48-40a8,8,0,0,1,10.24,12.3Zm176,27.7-48-40a8,8,0,1,0-10.24,12.3L227.5,128l-40.62,33.85a8,8,0,1,0,10.24,12.29l48-40a8,8,0,0,0,0-12.29ZM162.73,32.48a8,8,0,0,0-10.25,4.79l-64,176a8,8,0,0,0,4.79,10.26A8.14,8.14,0,0,0,96,224a8,8,0,0,0,7.52-5.27l64-176A8,8,0,0,0,162.73,32.48Z\"/>"
+   }
+  },
+  {
+   "id": "ai-agents",
+   "base": "claude-code",
+   "duties": [
+    {
+     "id": "test-and-monitor-the-agent",
+     "fr": "Tester et surveiller l'agent",
+     "en": "Test and monitor the agent",
+     "needs": [
+      {
+       "score": 78,
+       "fr": "Vérifier que le système fait ce qui est prévu",
+       "en": "Check that the system does what was planned"
+      },
+      {
+       "score": 73,
+       "fr": "Diriger les tests et la validation",
+       "en": "Lead testing and validation"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Reality Checker",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-reality-checker.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "hooks-mastery",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "superpowers",
+       "kind": "process",
+       "name": "Verification Before Completion",
+       "url": "https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md",
+       "need": 1,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Evidence Collector",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-evidence-collector.md",
+       "need": 1,
+       "fit": 4
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Model QA Specialist",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-model-qa.md",
+       "need": 1,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "define-what-the-agent-must-do",
+     "fr": "Définir ce que l'agent doit faire",
+     "en": "Define what the agent must do",
+     "needs": [
+      {
+       "score": 77,
+       "fr": "Vérifier que le besoin est réaliste",
+       "en": "Check that the need is realistic"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "superpowers",
+       "kind": "process",
+       "name": "Brainstorming",
+       "url": "https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Prompt Engineer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-prompt-engineer.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Tool Evaluator",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-tool-evaluator.md",
+       "need": 0,
+       "fit": 2
+      }
+     ]
+    },
+    {
+     "id": "design-the-agent-team",
+     "fr": "Concevoir l'équipe d'agents",
+     "en": "Design the agent team",
+     "needs": [
+      {
+       "score": 69,
+       "fr": "Concevoir le système et ses limites",
+       "en": "Design the system and its limits"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Multi-Agent Systems Architect",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-multi-agent-systems-architect.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Agents Orchestrator",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/agents-orchestrator.md",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "dify",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "langflow",
+       "need": 0,
+       "fit": 4
+      },
+      {
+       "tool": "wshobson",
+       "need": 0,
+       "fit": 3
+      },
+      {
+       "tool": "paperclip",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "improve-the-instructions",
+     "fr": "Améliorer les consignes",
+     "en": "Improve the instructions",
+     "needs": [
+      {
+       "score": 69,
+       "fr": "Corriger les erreurs et améliorer la performance",
+       "en": "Fix errors and improve performance"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "Prompt Engineer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-prompt-engineer.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "superpowers",
+       "kind": "process",
+       "name": "Writing Skills",
+       "url": "https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "find-skills",
+       "need": 0,
+       "fit": 2
+      },
+      {
+       "tool": "anthropic-skills",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    },
+    {
+     "id": "connect-data-and-tools",
+     "fr": "Brancher les données et les outils",
+     "en": "Connect data and tools",
+     "needs": [
+      {
+       "score": 65,
+       "fr": "Stocker, retrouver et traiter les données",
+       "en": "Store, retrieve and process data"
+      }
+     ],
+     "parts": [
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "MCP Builder",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-mcp-builder.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "mcp-servers",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "agency-agents",
+       "kind": "agent",
+       "name": "RAG Pipeline Engineer",
+       "url": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-rag-pipeline-engineer.md",
+       "need": 0,
+       "fit": 5
+      },
+      {
+       "tool": "n8n",
+       "need": 0,
+       "fit": 3
+      }
+     ]
+    }
+   ],
+   "fr": {
+    "name": "Agents IA",
+    "phrase": "créer des agents IA",
+    "slug": "outils-ia-creer-agent",
+    "lead": "D'un besoin à un assistant que d'autres peuvent utiliser.",
+    "page": "outils-ia-creer-agent/"
+   },
+   "en": {
+    "name": "AI agents",
+    "phrase": "building AI agents",
+    "slug": "ai-tools-for-building-agents",
+    "lead": "From a need to an assistant others can use.",
+    "page": "en/ai-tools-for-building-agents/"
+   },
+   "job": {
+    "code": "15-1252.00",
+    "en": "Software Developers",
+    "fr": "développeur de logiciels",
+    "software": [
+     {
+      "fr": "Python",
+      "en": "Python",
+      "share": 31
+     },
+     {
+      "fr": "AWS",
+      "en": "AWS",
+      "share": 26
+     },
+     {
+      "fr": "Java",
+      "en": "Java",
+      "share": 24
+     },
+     {
+      "fr": "SQL",
+      "en": "SQL",
+      "share": 23
+     }
+    ]
+   },
+   "icon": {
+    "hue": 190,
+    "svg": "<path d=\"M200,56H56A24,24,0,0,0,32,80V192a24,24,0,0,0,24,24H200a24,24,0,0,0,24-24V80A24,24,0,0,0,200,56ZM164,184H92a20,20,0,0,1,0-40h72a20,20,0,0,1,0,40Z\" opacity=\"0.2\"/><path d=\"M200,48H136V16a8,8,0,0,0-16,0V48H56A32,32,0,0,0,24,80V192a32,32,0,0,0,32,32H200a32,32,0,0,0,32-32V80A32,32,0,0,0,200,48Zm16,144a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V80A16,16,0,0,1,56,64H200a16,16,0,0,1,16,16ZM72,108a12,12,0,1,1,12,12A12,12,0,0,1,72,108Zm88,0a12,12,0,1,1,12,12A12,12,0,0,1,160,108Zm4,28H92a28,28,0,0,0,0,56h72a28,28,0,0,0,0-56Zm-24,16v24H116V152ZM80,164a12,12,0,0,1,12-12h8v24H92A12,12,0,0,1,80,164Zm84,12h-8V152h8a12,12,0,0,1,0,24Z\"/>"
    }
   }
  ],

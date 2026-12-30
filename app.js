@@ -8,6 +8,7 @@
   var ITEMS = DATA.tools;
   var CONCEPTS = DATA.concepts;
   var ARTIFACTS = DATA.artifacts;
+  var TOPICS = DATA.topics;
   var TREND = DATA.period;
   /* Chaque langue a sa propre adresse, pour que Google montre la bonne. Sans adresse voisine, on change la langue sur place. */
   var ROOT = document.documentElement.dataset.root || '', ALT = document.documentElement.dataset.alt || '';
@@ -15,14 +16,15 @@
   var TX = {
     fr: {
       subtitle: "Construis avec l'IA, une brique à la fois.",
-      nav: { comprendre: "Comprendre", catalogue: "Catalogue", artifacts: "Artifacts" },
+      nav: { comprendre: "Comprendre", sujets: "Compétences", catalogue: "Catalogue", artifacts: "Artifacts" },
+      topics: { h: "Quelle compétence veux-tu équiper ?", lead: "Choisis-en une pour voir ses responsabilités et ce qu'il faut utiliser pour chacune.", of: "Outils IA pour ", back: "‹ Toutes les compétences", duties: "Responsabilités", dutiesD: "Ouvre-en une pour voir quoi utiliser. La plus importante est en premier.", see: function (n) { return "Voir les " + n + " choix"; }, imp: "Importance", needs: "Ce que le métier demande", rank: "Quoi utiliser", rankD: "La note sur 100 combine l'importance de la tâche dans le métier et ce que le composant en fait. Ce deuxième point est notre avis, sans essai.", ads: "Les plus demandés dans les offres d'emploi : ", src: function (j) { return "Importance des tâches et offres d'emploi : O*NET (États-Unis), métier « " + j + " »."; }, srcL: "Voir la source ↗", lic: "Données du département américain du Travail, traduites et résumées, licence CC BY 4.0.", skills: "Skills", tools: "Outils à maîtriser", kind: { agent: "Agent", process: "Processus" }, get: "Installer", more: function (n) { return "Voir les " + n + " outils dans le catalogue"; }, prop: "Compétences", every: "Toutes les compétences", page: "Page à partager" },
       hero: ["Quel outil IA te faut-il ?", "Skill, MCP, hook, agent : ces mots se ressemblent. Pars de ton besoin."], steps: ["Choisis ce que tu veux faire", "Vois la brique qui le fait", "Copie la commande d'un outil"], start: "Choisir mon besoin", browseAll: "Voir tous les outils", page: "Lire le guide", list: "Par besoin", compare: "Comparer", bricks: "Que veux-tu faire ?", around: "Ce qui les entoure",
       when: "Choisis-le si", avoid: "Évite-le si", ex: "Exemple", see: "Voir : ", crit: "Critère",
       rows: [["who", "Qui décide"], ["memory", "Où va la mémoire"], ["repeat", "Ce qui se réutilise"], ["scale", "Pour quelle taille"]],
       all: "Tous les types", whatIs: "C'est quoi ?",
       views: { all: "Tout", trend: "Trending", top: "Top 50", favs: "★ Favoris" }, disp: { list: "Afficher en liste", grid: "Afficher en grille" }, dispL: "Affichage",
       filter: "Filtrer", search: "Chercher un outil", clear: "Tout effacer", remove: "Retirer le filtre", back: "‹ Retour",
-      fields: { llm: "Compatible avec", src: "Source", mine: "Origine" }, src: { gh: "Sur GitHub", web: "Hors GitHub" }, mine: "Créé par moi",
+      groupBy: "Grouper par", group: { type: "Type", topic: "Compétence" }, openAll: "Tout ouvrir", shutAll: "Tout fermer", fields: { topic: "Compétence", llm: "Compatible avec", src: "Source", mine: "Origine" }, src: { gh: "Sur GitHub", web: "Hors GitHub" }, mine: "Créé par moi",
       name: "Nom", type: "Type", what: "À quoi ça sert", stars: "Étoiles", gain: "Gain",
       topNote: "Les 50 repos utiles en IA les plus étoilés, au " + DATA.starsDate.fr + ". Les listes, les cours et le code général sont exclus.",
       trendNote: function (n, d) { return "Les " + n + " outils IA qui ont gagné le plus d'étoiles sur GitHub, " + d + ". Les listes, les cours, le piratage et le contenu adulte sont exclus."; }, soon: "Bientôt disponible.", spotted: "Repéré dans Trending. Il n'est pas encore dans le catalogue : suis les instructions sur GitHub.", ask: "1. Envoie ce message à ton IA", install: "1. Installe", address: "1. Ajoute cette adresse", download: "1. Télécharge", getIt: "Va sur le site ou le dépôt pour l'obtenir.", setup: "2. Configure", connect: "1. Relie-le à Claude Code",
@@ -35,14 +37,15 @@
     },
     en: {
       subtitle: "Build with AI, one brick at a time.",
-      nav: { comprendre: "Understand", catalogue: "Catalogue", artifacts: "Artifacts" },
+      nav: { comprendre: "Understand", sujets: "Topics", catalogue: "Catalogue", artifacts: "Artifacts" },
+      topics: { h: "What do you want to get better at?", lead: "Pick a topic to see its responsibilities and what to use for each one.", of: "AI tools for ", back: "‹ All topics", duties: "Responsibilities", dutiesD: "Open one to see what to use. The most important comes first.", see: function (n) { return "See the " + n + " options"; }, imp: "Importance", needs: "What the field demands", rank: "What to use", rankD: "The score out of 100 combines how important the task is in the field and how much of it the component does. That second part is our opinion, not a test.", ads: "Most requested in job ads: ", src: function (j) { return "Task importance and job ads: O*NET (United States), occupation “" + j + "”."; }, srcL: "See the source ↗", lic: "Data from the U.S. Department of Labor, summarized, CC BY 4.0 license.", skills: "Skills", tools: "Tools to master", kind: { agent: "Agent", process: "Process" }, get: "Install", more: function (n) { return "See all " + n + " tools in the catalogue"; }, prop: "Topics", every: "All topics", page: "Page to share" },
       hero: ["Which AI tool do you need?", "Skill, MCP, hook, agent: the words sound alike. Start from what you need."], steps: ["Pick what you want to do", "See the block that does it", "Copy a tool's command"], start: "Pick what I need", browseAll: "See all tools", page: "Read the guide", list: "By need", compare: "Compare", bricks: "What do you want to do?", around: "What surrounds them",
       when: "Pick it if", avoid: "Skip it if", ex: "Example", see: "See: ", crit: "Criterion",
       rows: [["who", "Who decides"], ["memory", "Where memory goes"], ["repeat", "What is reusable"], ["scale", "For what size"]],
       all: "All types", whatIs: "What is it?",
       views: { all: "All", trend: "Trending", top: "Top 50", favs: "★ Saved" }, disp: { list: "Show as list", grid: "Show as grid" }, dispL: "Display",
       filter: "Filter", search: "Search a tool", clear: "Clear all", remove: "Remove filter", back: "‹ Back",
-      fields: { llm: "Works with", src: "Source", mine: "Origin" }, src: { gh: "On GitHub", web: "Not on GitHub" }, mine: "Created by me",
+      groupBy: "Group by", group: { type: "Type", topic: "Topic" }, openAll: "Expand all", shutAll: "Collapse all", fields: { topic: "Topic", llm: "Works with", src: "Source", mine: "Origin" }, src: { gh: "On GitHub", web: "Not on GitHub" }, mine: "Created by me",
       name: "Name", type: "Type", what: "What it does", stars: "Stars", gain: "Gain",
       topNote: "The 50 most starred repos useful for AI, as of " + DATA.starsDate.en + ". Lists, courses and general code are excluded.",
       trendNote: function (n, d) { return "The " + n + " AI tools that gained the most stars on GitHub, " + d + ". Lists, courses, hacking and adult content are excluded."; }, soon: "Coming soon.", spotted: "Spotted in Trending. Not in the catalogue yet: follow the instructions on GitHub.", ask: "1. Send this message to your AI", install: "1. Install", address: "1. Add this address", download: "1. Download", getIt: "Get it from the website or repo.", setup: "2. Set up", connect: "1. Connect it to Claude Code",
@@ -139,7 +142,7 @@
   }
 
   var TYPES = ['skill', 'plugin', 'subagent', 'team', 'workflow', 'hook', 'automation', 'mcp', 'app', 'system'];
-  var S = { lang: 'fr', theme: 'light', tab: 'comprendre', mode: 'list', open: null, type: 'all', view: 'all', disp: { all: 'grid', trend: 'list', top: 'list', favs: 'grid' }, q: '', filters: {}, favs: {}, peek: null, from: null, anc: null };
+  var S = { lang: 'fr', theme: 'light', tab: 'comprendre', mode: 'list', open: null, topic: null, duty: null, type: 'all', view: 'all', group: { all: 'type', trend: '', top: '', favs: '' }, shut: {}, disp: { all: 'grid', trend: 'list', top: 'list', favs: 'grid' }, q: '', filters: {}, favs: {}, peek: null, from: null, anc: null };
   if (TX[document.documentElement.lang]) S.lang = document.documentElement.lang;
   var T = function () { return TX[S.lang]; };
   var L = function (x) { return x[S.lang]; };
@@ -173,7 +176,8 @@
   }
   function go(tab) {
     S.tab = tab; closePop();
-    if (location.hash !== '#' + tab) history.replaceState(null, '', '#' + tab);
+    var h = '#' + tab + (tab === 'sujets' && S.topic ? '-' + S.topic + (S.duty ? '/' + S.duty : '') : '');
+    if (location.hash !== h) history.replaceState(null, '', h);
     window.scrollTo(0, 0); render();
   }
   function goType(t) { S.type = t; S.view = 'all'; S.q = ''; S.filters = {}; go('catalogue'); }
@@ -212,6 +216,7 @@
       var d = L(i);
       return (S.type === 'all' || i.type === S.type) && inView(i) &&
         (!q || [d.name, d.desc, d.when, i.inc, i.repo, L(concept(i.type)).one].join(' ').toLowerCase().indexOf(q) >= 0) &&
+        (!f.topic || f.topic.some(function (v) { return i.topics.indexOf(v) >= 0; })) &&
         (!f.llm || f.llm.some(function (v) { return i.llms.indexOf(v) >= 0; })) &&
         (!f.src || !i.soon && f.src.indexOf(i.repo ? 'gh' : 'web') >= 0) && (!f.mine || i.mine);
     });
@@ -238,7 +243,15 @@
   }
   var svg = function (d) { return '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; };
   var ICO = { list: svg('<path d="M5.5 4h8M5.5 8h8M5.5 12h8M2.5 4h.01M2.5 8h.01M2.5 12h.01"/>'), grid: svg('<rect x="2.5" y="2.5" width="4.5" height="4.5" rx="1"/><rect x="9" y="2.5" width="4.5" height="4.5" rx="1"/><rect x="2.5" y="9" width="4.5" height="4.5" rx="1"/><rect x="9" y="9" width="4.5" height="4.5" rx="1"/>'), filter: svg('<path d="M2 3h12L9.5 8.5v4L6.5 14V8.5z"/>') };
-  function optLabel(k, v) { var t = T(); return k === 'src' ? t.src[v] : k === 'mine' ? t.mine : v === 'Local' ? t.local : v; }
+  function optLabel(k, v) { var t = T(); return k === 'topic' ? esc(L(topic(v)).name) : k === 'src' ? t.src[v] : k === 'mine' ? t.mine : v === 'Local' ? t.local : v; }
+  /* Regroupe la liste par catégorie ou par compétence. Un outil utile partout va dans « Toutes », pas dans chaque groupe. */
+  function groups(list, by) {
+    if (by === 'type') return TYPES.map(function (k) { return { key: k, name: many(k), list: list.filter(function (i) { return i.type === k; }) }; }).filter(function (g) { return g.list.length; });
+    if (by !== 'topic') return [{ list: list }];
+    var every = function (i) { return i.topics.length === TOPICS.length; }, only = S.filters.topic;
+    return TOPICS.filter(function (x) { return !only || only.indexOf(x.id) >= 0; }).map(function (x) { return { key: x.id, name: L(x).name, topic: x.id, list: list.filter(function (i) { return !every(i) && i.topics.indexOf(x.id) >= 0; }) }; })
+      .concat({ key: 'every', name: T().topics.every, list: list.filter(every) }).filter(function (g) { return g.list.length; });
+  }
   function renderCatalogue() {
     var t = T(), list = rows(), keys = Object.keys(S.filters);
     $('types').setAttribute('aria-label', t.types);
@@ -251,6 +264,9 @@
       return '<span class="tab-wrap' + (sel ? ' is-on' : '') + '"><button type="button" class="tab-btn" data-view="' + v + '" aria-pressed="' + sel + '" aria-selected="' + sel + '">' + esc(t.views[v]) + '</button></span>';
     }).join('');
     on($('views'), '[data-view]', function (b) { S.view = b.dataset.view; S.type = 'all'; closePop(); renderCatalogue(); $('views').querySelector('[data-view="' + S.view + '"]').focus(); });
+    $('group').setAttribute('aria-label', t.groupBy);
+    $('group').innerHTML = '<span class="seg-lbl">' + t.groupBy + '</span>' + ['type', 'topic'].map(function (g) { return '<button type="button" class="seg-btn" data-grp="' + g + '" aria-pressed="' + (S.group[S.view] === g) + '">' + t.group[g] + '</button>'; }).join('');
+    on($('group'), '[data-grp]', function (b) { var g = b.dataset.grp; S.group[S.view] = S.group[S.view] === g ? '' : g; renderCatalogue(); $('group').querySelector('[data-grp="' + g + '"]').focus(); });
     $('disp').setAttribute('aria-label', t.dispL);
     $('disp').innerHTML = ['list', 'grid'].map(function (d) { return '<button type="button" class="seg-btn" data-disp="' + d + '" aria-pressed="' + (S.disp[S.view] === d) + '" aria-label="' + t.disp[d] + '" title="' + t.disp[d] + '">' + ICO[d] + '</button>'; }).join('');
     on($('disp'), '[data-disp]', function (b) { S.disp[S.view] = b.dataset.disp; save(); renderCatalogue(); $('disp').querySelector('[aria-pressed="true"]').focus(); });
@@ -261,7 +277,7 @@
     if ($('q').value !== S.q) $('q').value = S.q;
     $('chips').hidden = !keys.length;
     $('chips').innerHTML = keys.map(function (k) {
-      return '<span class="fchip"><span>' + esc(S.filters[k].map(function (v) { return optLabel(k, v); }).join(', ')) + '</span><button type="button" data-del="' + k + '" aria-label="' + t.remove + '">×</button></span>';
+      return '<span class="fchip"><span>' + S.filters[k].map(function (v) { return optLabel(k, v); }).join(', ') + '</span><button type="button" data-del="' + k + '" aria-label="' + t.remove + '">×</button></span>';
     }).join('') + '<button type="button" class="btn btn-sm btn-ghost" id="clr">' + t.clear + '</button>';
     on($('chips'), '[data-del]', function (b) { delete S.filters[b.dataset.del]; renderCatalogue(); });
     $('clr').onclick = function () { S.filters = {}; renderCatalogue(); };
@@ -272,27 +288,41 @@
     if (!list.length) {
       var nf = S.view === 'favs' && !Object.keys(S.favs).length;
       h = '<div class="state-box"><h2>' + (nf ? t.noFav : t.none) + '</h2><p>' + (nf ? t.noFavD : t.noneD) + '</p><button type="button" class="btn btn-primary" id="reset">' + t.browse + '</button></div>';
-    } else if (S.disp[S.view] === 'list') {
-      h = note + '<div class="tbl-scroll" tabindex="0" role="region" aria-label="' + esc(t.views[S.view]) + '"><table class="db-table"><thead><tr>' + (ranked ? '<th class="rk">#</th>' : '') + '<th>' + t.name + '</th><th>' + t.type + '</th><th class="wide">' + t.what + '</th>' + (ranked ? '<th class="num">' + (S.view === 'trend' ? t.gain : t.stars) + '</th>' : '') + '<th class="fv" aria-label="' + t.views.favs.slice(2) + '"></th></tr></thead><tbody>' +
-        list.map(function (i) { return '<tr data-open="' + i.id + '">' + (ranked ? '<td class="rk"><span class="rank">' + rk[i.id] + '</span></td>' : '') + '<td><button type="button" class="open-btn row-title-txt">' + esc(L(i).name) + '</button></td><td><span class="ty t-' + i.type + '">' + artOf(i.type) + esc(L(concept(i.type)).one) + '</span></td><td class="wide">' + esc(L(i).desc) + '</td>' + (ranked ? '<td class="num">' + metric(i).slice(0, -2) + '</td>' : '') + '<td class="fv">' + star(i) + '</td></tr>'; }).join('') + '</tbody></table></div>';
-    } else if (S.type === 'all' && S.view === 'all' && !S.q && !keys.length) {
-      h = '<div class="gal-wrap">' + TYPES.map(function (k) {
-        return '<section class="grp"><div class="grp-hd"><h2>' + esc(many(k)) + '</h2></div>' + cards(list.filter(function (i) { return i.type === k; })) + '</section>';
-      }).join('') + '</div>';
     } else {
-      h = note + '<div class="gal-wrap">' + (S.type !== 'all' ? '<section class="grp"><div class="grp-hd"><h2>' + esc(many(S.type)) + '</h2><button type="button" class="txt-btn" data-concept="' + S.type + '">' + t.whatIs + '</button></div>' : '<section class="grp">') + cards(list, S.type === 'all' || ranked) + '</section></div>';
+      var isList = S.disp[S.view] === 'list', by = S.group[S.view], sets = groups(list, by);
+      /* Chaque groupe s'ouvre et se ferme. Un groupe fermé garde son titre et son nombre d'outils. */
+      var shut = function (g) { return !!g.name && !!S.shut[by + ':' + g.key]; };
+      var tog = function (g) { return '<button type="button" class="grp-tog" data-tog="' + by + ':' + g.key + '" aria-expanded="' + !shut(g) + '"><span class="chev" aria-hidden="true">▾</span>' + (g.topic ? icon(topic(g.topic)) : '') + esc(g.name) + ' <span class="mono">' + g.list.length + '</span></button>'; };
+      if (by) note += '<div class="grp-all"><button type="button" class="txt-btn" data-all="open">' + t.openAll + '</button><button type="button" class="txt-btn" data-all="shut">' + t.shutAll + '</button></div>';
+      if (isList) {
+        var cols = ranked ? 6 : 4;
+        h = note + '<div class="tbl-scroll" tabindex="0" role="region" aria-label="' + esc(t.views[S.view]) + '"><table class="db-table"><thead><tr>' + (ranked ? '<th class="rk">#</th>' : '') + '<th>' + t.name + '</th><th>' + t.type + '</th><th class="wide">' + t.what + '</th>' + (ranked ? '<th class="num">' + (S.view === 'trend' ? t.gain : t.stars) + '</th>' : '') + '<th class="fv" aria-label="' + t.views.favs.slice(2) + '"></th></tr></thead>' + sets.map(function (g) {
+          return '<tbody>' + (g.name ? '<tr class="grp-row"><th colspan="' + cols + '" scope="rowgroup">' + tog(g) + '</th></tr>' : '') +
+            (shut(g) ? [] : g.list).map(function (i) { return '<tr data-open="' + i.id + '">' + (ranked ? '<td class="rk"><span class="rank">' + rk[i.id] + '</span></td>' : '') + '<td><button type="button" class="open-btn row-title-txt">' + esc(L(i).name) + '</button></td><td><span class="ty t-' + i.type + '">' + artOf(i.type) + esc(L(concept(i.type)).one) + '</span></td><td class="wide">' + esc(L(i).desc) + '</td>' + (ranked ? '<td class="num">' + metric(i).slice(0, -2) + '</td>' : '') + '<td class="fv">' + star(i) + '</td></tr>'; }).join('') + '</tbody>';
+        }).join('') + '</table></div>';
+      } else {
+        h = note + '<div class="gal-wrap">' + sets.map(function (g) {
+          return '<section class="grp">' + (g.name ? '<div class="grp-hd"><h2>' + tog(g) + '</h2>' + (S.type !== 'all' && by === 'type' ? '<button type="button" class="txt-btn" data-concept="' + S.type + '">' + t.whatIs + '</button>' : '') + (g.topic ? '<button type="button" class="txt-btn" data-topic="' + g.topic + '">' + t.topics.duties + ' ›</button>' : '') + '</div>' : '') + (shut(g) ? '' : cards(g.list, by !== 'type' || ranked)) + '</section>';
+        }).join('') + '</div>';
+      }
     }
     $('region').innerHTML = h;
     $('live').textContent = list.length + t.found;
     if ($('reset')) $('reset').onclick = function () { goType('all'); };
+    on($('region'), '[data-tog]', function (b) { var k = b.dataset.tog; S.shut[k] = !S.shut[k]; renderCatalogue(); $('region').querySelector('[data-tog="' + k + '"]').focus({ preventScroll: true }); });
+    on($('region'), '[data-all]', function (b) { var a = b.dataset.all; S.shut = {}; if (a === 'shut') sets.forEach(function (g) { S.shut[by + ':' + g.key] = true; }); renderCatalogue(); $('region').querySelector('[data-all="' + a + '"]').focus({ preventScroll: true }); });
+    on($('region'), '[data-topic]', function (b) { goTopic(b.dataset.topic); });
     on($('region'), '[data-concept]', function (b) { goConcept(b.dataset.concept); });
     on($('region'), '[data-open]', function (n) { openPeek(n.dataset.open); });
     on($('region'), '[data-fav]', function (b, e) {
-      e.stopPropagation(); toggleFav(b.dataset.fav);
-      var again = $('region').querySelector('[data-fav="' + b.dataset.fav + '"]'); if (again) again.focus();
+      e.stopPropagation();
+      /* Un outil peut être dans plusieurs groupes : on garde le focus sur l'étoile touchée */
+      var same = function () { return Array.from($('region').querySelectorAll('[data-fav="' + b.dataset.fav + '"]')); }, at = same().indexOf(b);
+      toggleFav(b.dataset.fav);
+      var again = same()[at]; if (again) again.focus({ preventScroll: true });
     });
   }
-  function toggleFav(id) { if (S.favs[id]) delete S.favs[id]; else S.favs[id] = true; save(); renderCatalogue(); }
+  function toggleFav(id) { if (S.favs[id]) delete S.favs[id]; else S.favs[id] = true; save(); renderCatalogue(); renderTopics(); }
 
   /* ---- 3. Artifacts ---- */
   function renderArtifacts() {
@@ -300,6 +330,63 @@
       return '<article class="card t-artifact" data-open="' + a.id + '"><img class="gal-img" src="' + ROOT + a.img + '" alt="" width="560" height="315" /><h3><button type="button" class="open-btn">' + esc(L(a).name) + '</button></h3><p>' + esc(L(a).desc) + '</p></article>';
     }).join('') + '</div>';
     on($('p-artifacts'), '[data-open]', function (n) { openPeek(n.dataset.open); });
+  }
+
+  /* ---- 4. Sujets : responsabilités, puis une page notée par responsabilité ---- */
+  var topic = function (id) { return TOPICS.find(function (j) { return j.id === id; }); };
+  function goTopic(id, duty) { closePeek(); S.topic = id; S.duty = duty || null; go('sujets'); }
+  /* Note d'un composant : importance de la tâche dans le métier × part que le composant en fait (1 à 5) */
+  var score = function (d, p) { return Math.round(d.needs[p.need].score * (5 + p.fit) / 10); };
+  function ranked(d) { return d.parts.slice().sort(function (a, b) { return score(d, b) - score(d, a) || b.fit - a.fit; }); }
+  var weight = function (d) { return Math.max.apply(null, d.needs.map(function (n) { return n.score; })); };
+  var partType = function (p) { return p.kind === 'agent' ? 'subagent' : p.kind === 'process' ? 'skill' : item(p.tool).type; };
+  var bar = function (n) { return '<span class="bar" aria-hidden="true"><i style="width:' + n + '%"></i></span>'; };
+  function source(j) { var t = T().topics; return '<p class="topic-src">' + esc(t.src(j.job[S.lang])) + ' <a href="https://www.onetonline.org/link/summary/' + j.job.code + '" target="_blank" rel="noopener">' + t.srcL + '</a><br>' + esc(t.lic) + '</p>'; }
+  /* L'icône dit de quel sujet il s'agit. Les briques restent réservées aux types d'outils.
+     Icônes : Phosphor Icons (github.com/phosphor-icons/core), licence MIT, © 2023 Phosphor Icons. */
+  function icon(j) { return '<span class="ticon" style="--h:' + j.icon.hue + '" aria-hidden="true"><svg viewBox="0 0 256 256" fill="currentColor">' + j.icon.svg + '</svg></span>'; }
+  function renderTopics() {
+    var t = T().topics, j = topic(S.topic), el = $('p-sujets'), h;
+    if (!j) {
+      h = '<div class="topic-hd"><h1>' + t.h + '</h1><p>' + t.lead + '</p></div><div class="topic-grid">' + TOPICS.map(function (x) { return '<button type="button" class="topic-btn" data-topic="' + x.id + '">' + icon(x) + '<span>' + esc(L(x).name) + '</span></button>'; }).join('') + '</div>';
+    } else if (S.duty) {
+      var d = j.duties.find(function (x) { return x.id === S.duty; });
+      h = '<button type="button" class="txt-btn topic-back" id="topicBack">‹ ' + esc(L(j).name) + '</button><div class="topic-top">' + icon(j) + '<div class="topic-hd"><h1>' + esc(L(d)) + '</h1></div></div>' +
+        '<section><h2 class="topic-h2">' + t.needs + '</h2><ul class="needs">' + d.needs.slice().sort(function (a, b) { return b.score - a.score; }).map(function (n) { return '<li><span>' + esc(L(n)) + '</span>' + bar(n.score) + '<b>' + n.score + '</b></li>'; }).join('') + '</ul></section>' +
+        '<section><h2 class="topic-h2">' + t.rank + '</h2><p class="topic-note">' + t.rankD + '</p><ol class="picks frame">' + ranked(d).map(function (p, k) {
+          var i = item(p.tool), ty = partType(p), sc = score(d, p);
+          return '<li class="t-' + ty + '"><span class="topic-n" aria-hidden="true">' + (k + 1) + '</span><span class="rank-b">' +
+            (p.url ? '<a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.name) + ' ↗</a>' : '<button type="button" class="open-btn" data-open="' + p.tool + '">' + esc(L(i).name) + '</button>') +
+            '<span class="rank-m"><span class="kind">' + esc(p.kind ? t.kind[p.kind] : L(concept(i.type)).one) + '</span>' + esc(L(d.needs[p.need])) + '</span></span><span class="rank-s">' + bar(sc) + '<b>' + sc + '</b></span><button type="button" class="btn btn-sm" data-open="' + p.tool + '" aria-label="' + esc(t.get + ' : ' + (p.name || L(i).name)) + '">' + t.get + '</button></li>';
+        }).join('') + '</ol></section>' + source(j);
+    } else {
+      var base = item(j.base), best = {};
+      j.duties.forEach(function (d) { d.parts.forEach(function (p) { best[p.tool] = Math.max(best[p.tool] || 0, score(d, p)); }); });
+      var more = ITEMS.filter(function (i) { return i.topics.indexOf(j.id) >= 0 && i.id !== j.base; }).sort(function (a, b) { return (best[b.id] || 0) - (best[a.id] || 0) || !!a.trendOnly - !!b.trendOnly || (b.pin || 0) - (a.pin || 0) || (b.stars || 0) - (a.stars || 0); });
+      var isSkill = function (i) { return i.type === 'skill' || i.type === 'plugin'; };
+      var group = function (key, list) {
+        var shown = list.slice(0, 6);
+        return list.length ? '<section class="topic-col"><h2 class="topic-h2">' + t[key] + '</h2>' + '<ul class="topic-list" data-group="' + key + '">' + shown.map(function (i) {
+          return '<li class="t-' + i.type + '" data-open="' + i.id + '">' + artOf(i.type, i.id) + '<span><button type="button" class="open-btn">' + esc(L(i).name) + '</button><span class="topic-d">' + esc(L(i).desc) + '</span></span>' + star(i) + '</li>';
+        }).join('') + '</ul>' + (key === 'tools' ? '<p class="topic-note">' + esc(t.ads + j.job.software.map(function (x) { return x[S.lang] + ' ' + x.share + (S.lang === 'fr' ? ' %' : '%'); }).join(', ')) + '.</p>' : '') + '</section>' : '';
+      };
+      h = '<button type="button" class="txt-btn topic-back" id="topicBack">' + t.back + '</button><div class="topic-top">' + icon(j) + '<div class="topic-hd"><h1>' + esc(t.of + L(j).phrase) + '</h1><p>' + esc(L(j).lead) + '</p>' +
+        '</div></div>' +
+        '<section><h2 class="topic-h2">' + t.duties + '</h2><p class="topic-note">' + t.dutiesD + '</p><ol class="topic-steps">' + j.duties.map(function (d, k) {
+          var w = weight(d);
+          return '<li class="t-' + partType(ranked(d)[0]) + '" data-duty="' + d.id + '"><span class="topic-n" aria-hidden="true">' + (k + 1) + '</span><h3>' + esc(L(d)) + '</h3><p>' + esc(L(d.needs.find(function (n) { return n.score === w; }))) + '</p><span class="topic-imp">' + t.imp + ' ' + bar(w) + '<b>' + w + '</b></span><button type="button" class="txt-btn open-btn2">' + t.see(d.parts.length) + ' ›</button></li>';
+        }).join('') + '</ol></section><div class="topic-cols">' + group('skills', more.filter(isSkill)) + group('tools', more.filter(function (i) { return !isSkill(i); })) + '</div>' +
+        '<button type="button" class="txt-btn topic-all" id="topicAll">' + t.more(ITEMS.filter(function (i) { return !i.trendOnly && i.topics.indexOf(j.id) >= 0; }).length) + ' ›</button>' +
+        source(j) +
+        (L(j).page && ALT ? '<a class="txt-btn topic-share" href="' + ROOT + L(j).page + '">' + t.page + '</a>' : '');
+    }
+    el.innerHTML = h;
+    on(el, '[data-duty]', function (b) { goTopic(S.topic, b.dataset.duty); $('topicBack').focus({ preventScroll: true }); });
+    on(el, '[data-topic]', function (b) { goTopic(b.dataset.topic); $('topicBack').focus({ preventScroll: true }); });
+    on(el, '[data-open]', function (n) { openPeek(n.dataset.open); });
+    on(el, '[data-fav]', function (b, e) { e.stopPropagation(); toggleFav(b.dataset.fav); var again = el.querySelector('[data-fav="' + b.dataset.fav + '"]'); if (again) again.focus(); });
+    if ($('topicBack')) $('topicBack').onclick = function () { var was = S.topic, wd = S.duty; goTopic(wd ? was : null); el.querySelector(wd ? '[data-duty="' + wd + '"] button' : '[data-topic="' + was + '"]').focus({ preventScroll: !wd }); };
+    if ($('topicAll')) $('topicAll').onclick = function () { S.filters = { topic: [S.topic] }; S.type = 'all'; S.view = 'all'; S.q = ''; S.shut = {}; go('catalogue'); };
   }
 
   /* ---- Filtre flottant ---- */
@@ -311,7 +398,7 @@
   $('btnFilter').onclick = function () {
     if (!$('pop').hidden) { closePop(true); return; }
     var t = T(), pop = $('pop');
-    var defs = { llm: ['Claude', 'ChatGPT', 'Gemini', 'Codex', 'Local'], src: ['gh', 'web'], mine: ['me'] };
+    var defs = { topic: TOPICS.map(function (x) { return x.id; }), llm: ['Claude', 'ChatGPT', 'Gemini', 'Codex', 'Local'], src: ['gh', 'web'], mine: ['me'] };
     var draw = function (keep) {
       pop.innerHTML = Object.keys(defs).map(function (k) {
         return '<div class="pop-title">' + t.fields[k] + '</div>' + defs[k].map(function (v) {
@@ -323,6 +410,7 @@
         var k = b.dataset.k, v = b.dataset.v, cur = S.filters[k] || [], at = cur.indexOf(v);
         cur = at >= 0 ? cur.filter(function (x) { return x !== v; }) : cur.concat(v);
         if (cur.length) S.filters[k] = cur; else delete S.filters[k];
+        S.shut = {};
         draw(k + '|' + v); renderCatalogue();
       });
       if (keep) { var p = keep.split('|'); pop.querySelector('[data-k="' + p[0] + '"][data-v="' + p[1] + '"]').focus(); }
@@ -337,7 +425,7 @@
   };
   document.addEventListener('pointerdown', function (e) { if (!$('pop').hidden && !$('pop').contains(e.target) && !$('btnFilter').contains(e.target)) closePop(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { if (!$('pop').hidden) closePop(true); else closePeek(); } });
-  $('q').oninput = function () { S.q = this.value; renderCatalogue(); };
+  $('q').oninput = function () { S.q = this.value; S.shut = {}; renderCatalogue(); };
 
   /* ---- Fiche latérale ---- */
   function codeBar(txt) { return '<div class="code-bar"><code class="mono">' + esc(txt) + '</code><button type="button" class="btn btn-sm" id="pkCopy">' + T().copy + '</button></div>'; }
@@ -359,12 +447,13 @@
         '<div><h3 class="step-lbl">' + one + '</h3>' + (i.cmd ? codeBar(i.cmd) : '<p>' + t.getIt + '</p>') + '</div>' +
         '<div><h3 class="step-lbl">' + t.setup + '</h3><p>' + esc(d.setup) + '</p></div>')) +
         (proof ? '<div><h3 class="step-lbl">' + t.result + '</h3><button type="button" class="link-row" data-goto="' + proof.id + '"><span>' + esc(L(proof).name) + '</span><span aria-hidden="true">›</span></button></div>' : '') +
-        '<dl class="facts"><dt>' + t.cat + '</dt><dd><button type="button" class="txt-btn" data-concept="' + i.type + '">' + esc(L(concept(i.type)).one) + '</button></dd>' + (i.inc ? '<dt>' + t.inc + '</dt><dd>' + esc(i.inc) + '</dd>' : '') + (i.llms.length ? '<dt>' + t.works + '</dt><dd>' + i.llms.map(function (v) { return optLabel('llm', v); }).join(', ') + '</dd>' : '') + (d.lic ? '<dt>' + t.price + '</dt><dd>' + esc(d.lic) + '</dd>' : '') + (i.stars ? '<dt>' + t.stars + '</dt><dd>' + kstars(i.stars) + '</dd>' : '') + (i.gain ? '<dt>' + t.gain + '</dt><dd>' + esc(gain(i.gain) + ', ' + TREND[S.lang]) + '</dd>' : '') + '</dl>';
+        '<dl class="facts"><dt>' + t.cat + '</dt><dd><button type="button" class="txt-btn" data-concept="' + i.type + '">' + esc(L(concept(i.type)).one) + '</button></dd><dt>' + t.topics.prop + '</dt><dd class="topic-links">' + (i.topics.length === TOPICS.length ? [] : i.topics).map(function (x) { return '<button type="button" class="txt-btn" data-topic="' + x + '">' + esc(L(topic(x)).name) + '</button>'; }).join('') + (i.topics.length === TOPICS.length ? t.topics.every : '') + '</dd>' + (i.inc ? '<dt>' + t.inc + '</dt><dd>' + esc(i.inc) + '</dd>' : '') + (i.llms.length ? '<dt>' + t.works + '</dt><dd>' + i.llms.map(function (v) { return optLabel('llm', v); }).join(', ') + '</dd>' : '') + (d.lic ? '<dt>' + t.price + '</dt><dd>' + esc(d.lic) + '</dd>' : '') + (i.stars ? '<dt>' + t.stars + '</dt><dd>' + kstars(i.stars) + '</dd>' : '') + (i.gain ? '<dt>' + t.gain + '</dt><dd>' + esc(gain(i.gain) + ', ' + TREND[S.lang]) + '</dd>' : '') + '</dl>';
     }
     $('peekBody').innerHTML = h;
     $('peekClose').setAttribute('aria-label', t.close);
     if ($('pkCopy')) $('pkCopy').onclick = function () { copy($('pkCopy'), art ? d.prompt : i.cmd); };
     on($('peekBody'), '[data-goto]', function (b) { S.peek = b.dataset.goto; renderPeek(); $('peekBody').scrollTop = 0; $('peekClose').focus(); });
+    on($('peekBody'), '[data-topic]', function (b) { goTopic(b.dataset.topic); });
     on($('peekBody'), '[data-concept]', function (b) { goConcept(b.dataset.concept); });
   }
   function setInert(v) { document.querySelector('header.topbar').inert = v; document.querySelector('main').inert = v; }
@@ -385,13 +474,13 @@
     $('themeBtn').setAttribute('aria-label', t.theme); $('themeBtn').title = t.theme;
     document.querySelectorAll('[data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === S.lang)); });
     $('nav').innerHTML = Object.keys(t.nav).map(function (k) { return '<button type="button" class="sec-tab" data-tab="' + k + '" aria-selected="' + (S.tab === k) + '"' + (S.tab === k ? ' aria-current="page"' : '') + '>' + t.nav[k] + '</button>'; }).join('');
-    on($('nav'), '[data-tab]', function (b) { go(b.dataset.tab); $('nav').querySelector('[data-tab="' + S.tab + '"]').focus(); });
+    on($('nav'), '[data-tab]', function (b) { if (b.dataset.tab === 'sujets') S.topic = S.duty = null; go(b.dataset.tab); $('nav').querySelector('[data-tab="' + S.tab + '"]').focus(); });
     Object.keys(t.nav).forEach(function (k) { $('p-' + k).hidden = k !== S.tab; });
-    renderComprendre(); renderCatalogue(); renderArtifacts();
+    renderComprendre(); renderTopics(); renderCatalogue(); renderArtifacts();
   }
   document.querySelectorAll('[data-lang]').forEach(function (b) { b.onclick = function () { if (ALT && b.dataset.lang !== S.lang) { location.href = ALT + location.hash; return; } S.lang = b.dataset.lang; save(); closePop(); render(); }; });
   $('themeBtn').onclick = function () { S.theme = S.theme === 'light' ? 'dark' : 'light'; save(); render(); };
-  function fromHash() { var h = location.hash.slice(1); h = { skills: 'catalogue', github: 'catalogue', saved: 'catalogue' }[h] || h; go(TX.fr.nav[h] ? h : 'comprendre'); }
+  function fromHash() { var h = location.hash.slice(1), one = h.replace(/^sujets-?/, ''); if (/^sujets/.test(h)) { one = one.split('/'); var j = topic(one[0]); S.topic = j ? j.id : null; S.duty = j && j.duties.some(function (d) { return d.id === one[1]; }) ? one[1] : null; h = 'sujets'; } h = { skills: 'catalogue', github: 'catalogue', saved: 'catalogue' }[h] || h; go(TX.fr.nav[h] ? h : 'comprendre'); }
   window.addEventListener('hashchange', fromHash);
   fromHash();
 })();
