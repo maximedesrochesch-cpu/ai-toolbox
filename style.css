@@ -820,7 +820,9 @@ table.comp-table { width: 100%; min-width: 680px; border-collapse: collapse; fon
 .peek-txt { margin: 0; font-size: var(--mc-text-sm); }
 .peek-lbl { margin-bottom: var(--mc-space-2); }
 .peek-steps { margin: 0; padding-left: 18px; font-size: var(--mc-text-sm); display: flex; flex-direction: column; gap: var(--mc-space-1); }
-.peek-cta { margin-top: auto; padding-top: var(--mc-space-3); display: flex; justify-content: flex-end; }
+.peek-hd { display: flex; flex-direction: column; gap: var(--mc-space-3); }
+.peek-cta { display: flex; }
+.facts .txt-btn { padding: 0; }
 .code-bar code { font-size: var(--mc-text-xs); color: var(--mc-ink); white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; }
 .code-bar .btn { flex-shrink: 0; }
 .link-row {
@@ -962,8 +964,9 @@ body {
   & .hero-a p { margin-top: var(--mc-space-3); font-size: var(--mc-text-md); }
   & .wall { width: 100%; overflow: visible; }
   & .wb { cursor: pointer; outline: none; }
-  & .wb > g { transition: transform var(--lift); }
-  & .wb:hover > g, & .wb:focus-visible > g { transform: translateY(-9px); }
+  & .wb > .bx { transition: transform var(--lift); }
+  & .wb:hover > .bx, & .wb:focus-visible > .bx { transform: translateY(-9px); }
+  & .wb > .hit { opacity: 0; }
   & .wb:focus-visible .fl { stroke: var(--mc-ink); stroke-width: 2; }
   & .type-btn { display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px 6px 9px; border-radius: 12px; border-width: 1.5px; box-shadow: 0 3px 0 var(--mc-line); transition: transform 120ms ease, box-shadow 120ms ease; }
   & .type-btn:active, & .type-btn[aria-pressed="true"] { transform: translateY(3px); box-shadow: 0 0 0 var(--mc-line); }
@@ -1035,3 +1038,48 @@ body {
   body .cx-body { grid-template-columns: minmax(0, 1fr); padding: 0 var(--mc-space-4) var(--mc-space-4); } body .cx-scene { grid-column: 1; grid-row: auto; } body .cx-scene .scene { max-height: 150px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+
+/* Accueil : le besoin d'abord, puis la brique */
+.brand { margin: 0; font-size: var(--mc-text-xl); font-weight: var(--mc-w-display); letter-spacing: -.02em; color: var(--mc-ink); text-decoration: none; }
+.hero h1 { margin: 0; color: var(--mc-ink); text-wrap: balance; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.06; letter-spacing: -.03em; }
+.steps { margin: var(--mc-space-4) 0 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: var(--mc-space-2); color: var(--mc-ink); font-size: var(--mc-text-md); }
+.steps li { counter-increment: s; display: flex; gap: var(--mc-space-3); align-items: center; }
+.steps li::before { content: counter(s); flex: none; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 8px; background: var(--mc-electric-wash); color: var(--mc-electric); font-weight: var(--mc-w-heading); font-size: var(--mc-text-sm); }
+.hero-cta { margin-top: var(--mc-space-4); display: flex; flex-wrap: wrap; align-items: center; gap: var(--mc-space-4); }
+.hero-cta .btn { padding: 11px 18px; font-size: var(--mc-text-base); }
+.hero-cta .txt-btn { padding: 11px 0; font-size: var(--mc-text-base); }
+#needs { scroll-margin-top: 120px; }
+a.txt-btn { display: inline-block; margin-left: var(--mc-space-3); text-decoration: none; }
+.cx-what b { color: var(--mc-ink); font-weight: var(--mc-w-heading); margin-right: 4px; }
+@media (min-width: 761px) { body .cx summary { grid-template-columns: 84px minmax(0, 5fr) minmax(0, 7fr) 16px; } }
+.guides { max-width: 1220px; margin: 0 auto; padding: 0 var(--mc-space-4) var(--mc-space-12); }
+.guides h2 { margin: 0 0 var(--mc-space-2); font-size: var(--mc-text-sm); color: var(--mc-body); }
+.guides nav { display: flex; flex-wrap: wrap; gap: 0 var(--mc-space-4); }
+.guides a { color: var(--mc-body); font-size: var(--mc-text-sm); padding: 6px 0; }
+
+/* Guides : une page par brique */
+.doc-top { flex-direction: row; justify-content: space-between; align-items: center; }
+.doc-top nav { display: flex; gap: var(--mc-space-4); font-size: var(--mc-text-sm); }
+.doc a, .doc-top nav a { color: var(--mc-electric); }
+.doc { max-width: 960px; gap: var(--mc-space-8); }
+.doc-hero { display: flex; align-items: center; justify-content: space-between; gap: var(--mc-space-6); }
+.doc-hero h1 { margin: 0; font-size: clamp(30px, 4.4vw, 46px); line-height: 1.08; letter-spacing: -.03em; text-wrap: balance; }
+.doc .lead { margin: var(--mc-space-3) 0 0; font-size: var(--mc-text-xl); line-height: 1.4; color: var(--mc-body); max-width: 60ch; }
+.doc-art { flex: 0 0 300px; } .doc-art .scene { display: block; width: 100%; }
+.doc-card { padding: var(--mc-space-6); }
+.doc-card .facts { padding: 0; border: 0; grid-template-columns: 150px minmax(0, 1fr); gap: var(--mc-space-3); font-size: var(--mc-text-md); }
+.doc h2 { margin: 0 0 var(--mc-space-3); font-size: var(--mc-text-2xl); color: var(--mc-ink); }
+.doc h3 { margin: var(--mc-space-4) 0 var(--mc-space-1); font-size: var(--mc-text-lg); color: var(--mc-ink); }
+.doc p { margin: 0 0 var(--mc-space-2); font-size: var(--mc-text-md); }
+.doc-tools { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); gap: var(--mc-space-4); }
+.doc-tools li { background: var(--mc-surface); border: 1.5px solid var(--mc-line); border-radius: var(--mc-r-lg); padding: var(--mc-space-4); display: flex; flex-direction: column; gap: var(--mc-space-2); min-width: 0; }
+.doc-tools h3, .doc-tools p { margin: 0; }
+.doc-tools a { margin-top: auto; padding: 6px 0; }
+.doc pre { margin: 0; padding: var(--mc-space-3); background: var(--mc-surface-2); border-radius: var(--mc-r); font: var(--mc-text-xs)/1.5 var(--mc-mono); color: var(--mc-ink); white-space: pre-wrap; overflow-wrap: anywhere; }
+.doc-tbl .db-table { font-size: var(--mc-text-base); }
+@media (max-width: 760px) {
+  .doc-hero { flex-direction: column; align-items: stretch; }
+  .doc-art { flex: none; width: 240px; }
+  .doc-card { padding: var(--mc-space-4); } .doc-card .facts { grid-template-columns: 1fr; gap: 2px; } .doc-card dd { margin-bottom: var(--mc-space-3); }
+  .doc-tbl .art { display: none; }
+}

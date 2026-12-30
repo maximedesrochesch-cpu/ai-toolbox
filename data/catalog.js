@@ -58,7 +58,7 @@ window.TOOLBOX = {
     "name": "i-have-adhd"
    },
    "pin": 2,
-   "stars": 67655
+   "stars": 68154
   },
   {
    "id": "matt-skills",
@@ -87,8 +87,9 @@ window.TOOLBOX = {
     "name": "Matt Pocock's Skills"
    },
    "inc": "grill-me · tdd · handoff · research · teach · prototype · code-review",
-   "stars": 356757,
-   "trend": 4,
+   "stars": 360679,
+   "trend": 13,
+   "gain": 5273,
    "top": true
   },
   {
@@ -115,8 +116,9 @@ window.TOOLBOX = {
     "name": "Anthropic Skills"
    },
    "inc": "docx · pdf · pptx · xlsx · frontend-design",
-   "stars": 211661,
-   "trend": 34,
+   "stars": 213495,
+   "trend": 32,
+   "gain": 2596,
    "top": true
   },
   {
@@ -142,7 +144,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Taste"
    },
-   "stars": 613
+   "stars": 620
   },
   {
    "id": "karpathy",
@@ -167,7 +169,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Karpathy Skills"
    },
-   "stars": 242990,
+   "stars": 243918,
    "top": true
   },
   {
@@ -195,8 +197,9 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "UI UX Pro Max"
    },
-   "stars": 169518,
-   "trend": 32,
+   "stars": 175738,
+   "trend": 3,
+   "gain": 8507,
    "top": true
   },
   {
@@ -224,8 +227,9 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Graphify"
    },
-   "stars": 164602,
-   "trend": 16,
+   "stars": 166461,
+   "trend": 35,
+   "gain": 2477,
    "top": true
   },
   {
@@ -253,7 +257,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Find Skills"
    },
-   "stars": 44938
+   "stars": 45687
   },
   {
    "id": "devtools",
@@ -280,7 +284,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Chrome DevTools"
    },
-   "stars": 64534
+   "stars": 64961
   },
   {
    "id": "figma",
@@ -306,7 +310,7 @@ window.TOOLBOX = {
     "lic": "See website",
     "name": "Figma"
    },
-   "stars": 2657
+   "stars": 2679
   },
   {
    "id": "firebase",
@@ -332,7 +336,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Firebase"
    },
-   "stars": 559
+   "stars": 571
   },
   {
    "id": "commit-commands",
@@ -357,7 +361,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Commit Commands"
    },
-   "stars": 50544
+   "stars": 50916
   },
   {
    "id": "ponytail",
@@ -384,8 +388,9 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Ponytail"
    },
-   "stars": 219196,
-   "trend": 22,
+   "stars": 221831,
+   "trend": 23,
+   "gain": 3528,
    "top": true
   },
   {
@@ -413,7 +418,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Agency Agents"
    },
-   "stars": 177809,
+   "stars": 178955,
    "top": true
   },
   {
@@ -440,7 +445,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "wshobson Agents"
    },
-   "stars": 44085
+   "stars": 44258
   },
   {
    "id": "bmad",
@@ -468,7 +473,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "BMAD-METHOD"
    },
-   "stars": 57296
+   "stars": 57511
   },
   {
    "id": "superpowers",
@@ -495,8 +500,9 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Superpowers"
    },
-   "stars": 343212,
-   "trend": 20,
+   "stars": 345562,
+   "trend": 26,
+   "gain": 3224,
    "top": true
   },
   {
@@ -525,7 +531,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Spec Kit"
    },
-   "stars": 156770,
+   "stars": 157553,
    "top": true
   },
   {
@@ -551,7 +557,7 @@ window.TOOLBOX = {
     "lic": "See repo",
     "name": "Hooks Mastery"
    },
-   "stars": 4021
+   "stars": 4022
   },
   {
    "id": "n8n",
@@ -580,7 +586,7 @@ window.TOOLBOX = {
     "lic": "Fair-code, free self-hosted",
     "name": "n8n"
    },
-   "stars": 215371,
+   "stars": 215966,
    "top": true
   },
   {
@@ -608,7 +614,7 @@ window.TOOLBOX = {
     "lic": "MIT, community edition",
     "name": "Activepieces"
    },
-   "stars": 26278
+   "stars": 26378
   },
   {
    "id": "firecrawl",
@@ -635,8 +641,9 @@ window.TOOLBOX = {
     "lic": "AGPL-3.0",
     "name": "Firecrawl"
    },
-   "stars": 223676,
-   "trend": 40,
+   "stars": 225502,
+   "trend": 36,
+   "gain": 2403,
    "top": true
   },
   {
@@ -666,7 +673,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Context7"
    },
-   "stars": 66906
+   "stars": 67132
   },
   {
    "id": "playwright",
@@ -694,7 +701,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Playwright"
    },
-   "stars": 41417
+   "stars": 41653
   },
   {
    "id": "mcp-servers",
@@ -721,7 +728,7 @@ window.TOOLBOX = {
     "lic": "MIT / Apache-2.0",
     "name": "Official MCP Servers"
    },
-   "stars": 93145
+   "stars": 93290
   },
   {
    "id": "basic-memory",
@@ -747,7 +754,7 @@ window.TOOLBOX = {
     "lic": "AGPL-3.0",
     "name": "Basic Memory"
    },
-   "stars": 5078
+   "stars": 5147
   },
   {
    "id": "rea",
@@ -773,8 +780,9 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "REA"
    },
-   "stars": 509681,
-   "trend": 8,
+   "stars": 515543,
+   "trend": 6,
+   "gain": 7711,
    "top": true
   },
   {
@@ -908,7 +916,7 @@ window.TOOLBOX = {
     "lic": "Paid Claude account or API",
     "name": "Claude Code"
    },
-   "stars": 160316,
+   "stars": 160912,
    "top": true
   },
   {
@@ -938,8 +946,9 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "OpenCode"
    },
-   "stars": 235921,
-   "trend": 45,
+   "stars": 237616,
+   "trend": 41,
+   "gain": 2262,
    "top": true
   },
   {
@@ -965,7 +974,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Ollama"
    },
-   "stars": 191282,
+   "stars": 191865,
    "top": true
   },
   {
@@ -995,7 +1004,7 @@ window.TOOLBOX = {
     "lic": "Own license, free",
     "name": "Open WebUI"
    },
-   "stars": 161946,
+   "stars": 162463,
    "top": true
   },
   {
@@ -1025,7 +1034,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "AnythingLLM"
    },
-   "stars": 69572
+   "stars": 69778
   },
   {
    "id": "orca",
@@ -1051,8 +1060,9 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Orca"
    },
-   "stars": 210246,
-   "trend": 2,
+   "stars": 222851,
+   "trend": 1,
+   "gain": 18071,
    "top": true
   },
   {
@@ -1080,7 +1090,7 @@ window.TOOLBOX = {
     "lic": "AGPL-3.0",
     "name": "Claude Squad"
    },
-   "stars": 9015
+   "stars": 9032
   },
   {
    "id": "cc-switch",
@@ -1107,7 +1117,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "CC Switch"
    },
-   "stars": 163766,
+   "stars": 165010,
    "top": true
   },
   {
@@ -1137,7 +1147,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "prompts.chat"
    },
-   "stars": 180890,
+   "stars": 181791,
    "top": true
   },
   {
@@ -1167,7 +1177,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "MarkItDown"
    },
-   "stars": 204200,
+   "stars": 205361,
    "top": true
   },
   {
@@ -1193,7 +1203,7 @@ window.TOOLBOX = {
     "lic": "GPL-3.0",
     "name": "ComfyUI"
    },
-   "stars": 152853,
+   "stars": 153804,
    "top": true
   },
   {
@@ -1219,7 +1229,7 @@ window.TOOLBOX = {
     "lic": "AGPL-3.0",
     "name": "Stable Diffusion WebUI"
    },
-   "stars": 165497,
+   "stars": 165534,
    "top": true
   },
   {
@@ -1249,7 +1259,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "MoneyPrinterTurbo"
    },
-   "stars": 150670,
+   "stars": 151320,
    "top": true
   },
   {
@@ -1278,7 +1288,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "OpenClaw"
    },
-   "stars": 396730,
+   "stars": 397044,
    "top": true
   },
   {
@@ -1308,7 +1318,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Hermes Agent"
    },
-   "stars": 275908,
+   "stars": 277458,
    "top": true
   },
   {
@@ -1335,8 +1345,9 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "ECC"
    },
-   "stars": 327762,
-   "trend": 18,
+   "stars": 331697,
+   "trend": 15,
+   "gain": 4885,
    "top": true
   },
   {
@@ -1360,8 +1371,9 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "DeepSeek Harness"
    },
-   "stars": 299758,
-   "trend": 19,
+   "stars": 302308,
+   "trend": 24,
+   "gain": 3490,
    "top": true
   },
   {
@@ -1391,7 +1403,7 @@ window.TOOLBOX = {
     "lic": "Mixed license, free self-hosted",
     "name": "AutoGPT"
    },
-   "stars": 188712,
+   "stars": 188821,
    "top": true
   },
   {
@@ -1421,7 +1433,7 @@ window.TOOLBOX = {
     "lic": "Own license, free self-hosted",
     "name": "Dify"
    },
-   "stars": 163658,
+   "stars": 163945,
    "top": true
   },
   {
@@ -1451,7 +1463,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Langflow"
    },
-   "stars": 157468,
+   "stars": 157582,
    "top": true
   },
   {
@@ -1482,8 +1494,9 @@ window.TOOLBOX = {
     "name": "Freefall"
    },
    "pin": 1,
-   "stars": 42463,
-   "trend": 1
+   "stars": 46990,
+   "trend": 9,
+   "gain": 6873
   },
   {
    "id": "gstack",
@@ -1509,7 +1522,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "gstack"
    },
-   "stars": 145636,
+   "stars": 146401,
    "top": true
   },
   {
@@ -1537,7 +1550,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Addy Osmani's Skills"
    },
-   "stars": 126593,
+   "stars": 127413,
    "top": true
   },
   {
@@ -1564,8 +1577,9 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Taste Frontend"
    },
-   "stars": 133183,
-   "trend": 24,
+   "stars": 135008,
+   "trend": 33,
+   "gain": 2573,
    "top": true
   },
   {
@@ -1593,8 +1607,9 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Impeccable"
    },
-   "stars": 130488,
-   "trend": 23,
+   "stars": 132943,
+   "trend": 27,
+   "gain": 3218,
    "top": true
   },
   {
@@ -1622,8 +1637,9 @@ window.TOOLBOX = {
     "name": "Agent Reach"
    },
    "ask": true,
-   "stars": 123383,
-   "trend": 46,
+   "stars": 130162,
+   "trend": 8,
+   "gain": 7190,
    "top": true
   },
   {
@@ -1651,8 +1667,9 @@ window.TOOLBOX = {
     "name": "Archify"
    },
    "ask": true,
-   "stars": 113861,
-   "trend": 41,
+   "stars": 115390,
+   "trend": 50,
+   "gain": 2002,
    "top": true
   },
   {
@@ -1679,7 +1696,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Claude-Mem"
    },
-   "stars": 124020,
+   "stars": 124551,
    "top": true
   },
   {
@@ -1707,7 +1724,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Caveman"
    },
-   "stars": 128574,
+   "stars": 129445,
    "top": true
   },
   {
@@ -1737,7 +1754,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "TradingAgents"
    },
-   "stars": 127243,
+   "stars": 127853,
    "top": true
   },
   {
@@ -1764,7 +1781,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Codex"
    },
-   "stars": 139897,
+   "stars": 140585,
    "top": true
   },
   {
@@ -1790,7 +1807,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "Gemini CLI"
    },
-   "stars": 110227
+   "stars": 110389
   },
   {
    "id": "pi",
@@ -1818,7 +1835,9 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Pi"
    },
-   "stars": 129265,
+   "stars": 130506,
+   "trend": 49,
+   "gain": 2016,
    "top": true
   },
   {
@@ -1844,7 +1863,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "llama.cpp"
    },
-   "stars": 140512,
+   "stars": 141208,
    "top": true
   },
   {
@@ -1870,7 +1889,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Whisper"
    },
-   "stars": 115457,
+   "stars": 116853,
    "top": true
   },
   {
@@ -1896,8 +1915,9 @@ window.TOOLBOX = {
     "lic": "AGPL-3.0",
     "name": "VoiceStudio"
    },
-   "stars": 135085,
-   "trend": 11,
+   "stars": 137771,
+   "trend": 20,
+   "gain": 3629,
    "top": true
   },
   {
@@ -1924,7 +1944,7 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "OpenDesign"
    },
-   "stars": 113401,
+   "stars": 114022,
    "top": true
   },
   {
@@ -1953,7 +1973,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Browser Use"
    },
-   "stars": 124265,
+   "stars": 124654,
    "top": true
   },
   {
@@ -1981,8 +2001,9 @@ window.TOOLBOX = {
     "lic": "Apache-2.0",
     "name": "HyperFrames"
    },
-   "stars": 113297,
-   "trend": 10,
+   "stars": 116320,
+   "trend": 17,
+   "gain": 4179,
    "top": true
   },
   {
@@ -2008,7 +2029,7 @@ window.TOOLBOX = {
     "lic": "BSD-3-Clause",
     "name": "Scrapling"
    },
-   "stars": 110470,
+   "stars": 111001,
    "top": true
   },
   {
@@ -2036,7 +2057,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Paperclip"
    },
-   "stars": 124116,
+   "stars": 125254,
    "top": true
   },
   {
@@ -2064,7 +2085,7 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Obsidian Skills"
    },
-   "stars": 59823
+   "stars": 60246
   },
   {
    "id": "t-dsh-go",
@@ -2090,136 +2111,10 @@ window.TOOLBOX = {
     "lic": "AGPL-3.0",
     "name": "dsh-Go"
    },
-   "stars": 74927,
+   "stars": 84693,
    "trendOnly": true,
-   "trend": 3
-  },
-  {
-   "id": "t-cinetic",
-   "type": "skill",
-   "repo": "Leonxlnx/cinetic",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/Leonxlnx/cinetic",
-   "fr": {
-    "desc": "Aide ton agent à créer des vidéos de lancement avec du code.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Cinetic"
-   },
-   "en": {
-    "desc": "Helps your agent make launch films with code.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Cinetic"
-   },
-   "stars": 12173,
-   "trendOnly": true,
-   "trend": 5
-  },
-  {
-   "id": "t-sculta",
-   "type": "mcp",
-   "repo": "wrong-nebula/sculta",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/wrong-nebula/sculta",
-   "fr": {
-    "desc": "Donne à l'IA un petit moteur pour modéliser en 3D.",
-    "when": "",
-    "setup": "",
-    "lic": "GPL-3.0",
-    "name": "Sculta"
-   },
-   "en": {
-    "desc": "Gives the AI a small engine for 3D modeling.",
-    "when": "",
-    "setup": "",
-    "lic": "GPL-3.0",
-    "name": "Sculta"
-   },
-   "stars": 37381,
-   "trendOnly": true,
-   "trend": 6
-  },
-  {
-   "id": "t-popost",
-   "type": "app",
-   "repo": "PopostAI/popost",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/PopostAI/popost",
-   "fr": {
-    "desc": "Refait des vidéos et des publications virales avec des agents.",
-    "when": "",
-    "setup": "",
-    "lic": "Voir le dépôt",
-    "name": "Popost"
-   },
-   "en": {
-    "desc": "Remakes viral videos and posts with agents.",
-    "when": "",
-    "setup": "",
-    "lic": "See repo",
-    "name": "Popost"
-   },
-   "stars": 10440,
-   "trendOnly": true,
-   "trend": 7
-  },
-  {
-   "id": "t-noca",
-   "type": "app",
-   "repo": "NVIDIA/NOCA",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/NVIDIA/NOCA",
-   "fr": {
-    "desc": "Un agent qui utilise l'écran, le navigateur et le terminal.",
-    "when": "",
-    "setup": "",
-    "lic": "Apache-2.0",
-    "name": "NVIDIA NOCA"
-   },
-   "en": {
-    "desc": "An agent that uses the desktop, browser and terminal.",
-    "when": "",
-    "setup": "",
-    "lic": "Apache-2.0",
-    "name": "NVIDIA NOCA"
-   },
-   "stars": 11956,
-   "trendOnly": true,
-   "trend": 9
-  },
-  {
-   "id": "t-deskdive",
-   "type": "app",
-   "repo": "lymvista/DeskDive",
-   "llms": [
-    "Gemini"
-   ],
-   "cmd": "",
-   "url": "https://github.com/lymvista/DeskDive",
-   "fr": {
-    "desc": "Contrôle ton ordinateur à la voix, sur Mac, Windows et Linux.",
-    "when": "",
-    "setup": "",
-    "lic": "Apache-2.0",
-    "name": "DeskDive"
-   },
-   "en": {
-    "desc": "Controls your computer by voice on Mac, Windows and Linux.",
-    "when": "",
-    "setup": "",
-    "lic": "Apache-2.0",
-    "name": "DeskDive"
-   },
-   "stars": 6064,
-   "trendOnly": true,
-   "trend": 12
+   "trend": 2,
+   "gain": 14364
   },
   {
    "id": "t-t3code",
@@ -2245,91 +2140,221 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "T3 Code"
    },
-   "stars": 110595,
+   "stars": 116992,
    "trendOnly": true,
-   "trend": 13,
+   "trend": 4,
+   "gain": 8238,
    "top": true
   },
   {
-   "id": "t-opensky",
+   "id": "t-alma",
    "type": "app",
-   "repo": "saadkamal/opensky",
+   "repo": "yetone/alma",
    "llms": [
-    "ChatGPT"
+    "Claude",
+    "Codex"
    ],
    "cmd": "",
-   "url": "https://github.com/saadkamal/opensky",
+   "url": "https://github.com/yetone/alma",
    "fr": {
-    "desc": "Contrôle ton ordinateur à la voix ou par écrit.",
+    "desc": "Réunit tes agents de code dans une app, sur ordinateur et téléphone.",
+    "name": "Alma"
+   },
+   "en": {
+    "desc": "Brings your coding agents into one app, on computer and phone.",
+    "name": "Alma"
+   },
+   "stars": 8028,
+   "trendOnly": true,
+   "trend": 5,
+   "gain": 8028
+  },
+  {
+   "id": "t-reverse-api-engineer",
+   "type": "app",
+   "repo": "kalil0321/reverse-api-engineer",
+   "llms": [
+    "Claude",
+    "Codex"
+   ],
+   "cmd": "",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "fr": {
+    "desc": "Observe un site sans API et écrit le code pour s'y connecter.",
+    "name": "Reverse API Engineer"
+   },
+   "en": {
+    "desc": "Watches a site that has no API and writes the code to connect to it.",
+    "name": "Reverse API Engineer"
+   },
+   "stars": 15357,
+   "trendOnly": true,
+   "trend": 7,
+   "gain": 7676
+  },
+  {
+   "id": "t-noca",
+   "type": "app",
+   "repo": "NVIDIA/NOCA",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "fr": {
+    "desc": "Un agent qui utilise l'écran, le navigateur et le terminal.",
+    "when": "",
+    "setup": "",
+    "lic": "Apache-2.0",
+    "name": "NVIDIA NOCA"
+   },
+   "en": {
+    "desc": "An agent that uses the desktop, browser and terminal.",
+    "when": "",
+    "setup": "",
+    "lic": "Apache-2.0",
+    "name": "NVIDIA NOCA"
+   },
+   "stars": 14487,
+   "trendOnly": true,
+   "trend": 10,
+   "gain": 5972
+  },
+  {
+   "id": "t-sculta",
+   "type": "mcp",
+   "repo": "wrong-nebula/sculta",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "fr": {
+    "desc": "Donne à l'IA un petit moteur pour modéliser en 3D.",
+    "when": "",
+    "setup": "",
+    "lic": "GPL-3.0",
+    "name": "Sculta"
+   },
+   "en": {
+    "desc": "Gives the AI a small engine for 3D modeling.",
+    "when": "",
+    "setup": "",
+    "lic": "GPL-3.0",
+    "name": "Sculta"
+   },
+   "stars": 41859,
+   "trendOnly": true,
+   "trend": 11,
+   "gain": 5815
+  },
+  {
+   "id": "t-cinetic",
+   "type": "skill",
+   "repo": "Leonxlnx/cinetic",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "fr": {
+    "desc": "Aide ton agent à créer des vidéos de lancement avec du code.",
     "when": "",
     "setup": "",
     "lic": "MIT",
-    "name": "OpenSky"
+    "name": "Cinetic"
    },
    "en": {
-    "desc": "Controls your desktop by voice or text.",
+    "desc": "Helps your agent make launch films with code.",
     "when": "",
     "setup": "",
     "lic": "MIT",
-    "name": "OpenSky"
+    "name": "Cinetic"
    },
-   "stars": 8071,
+   "stars": 15745,
    "trendOnly": true,
-   "trend": 14
+   "trend": 12,
+   "gain": 5385
   },
   {
-   "id": "t-ace-music-v1-flash",
-   "type": "app",
-   "repo": "ACE-Music/ACE-Music-V1-Flash",
-   "llms": [
-    "Local"
-   ],
+   "id": "t-omega",
+   "type": "system",
+   "repo": "future-agi/omega",
+   "llms": [],
    "cmd": "",
-   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://github.com/future-agi/omega",
    "fr": {
-    "desc": "Crée des chansons complètes sur ton ordinateur à partir d'un texte.",
-    "when": "",
-    "setup": "",
-    "lic": "Apache-2.0",
-    "name": "ACE Music Flash"
+    "desc": "Une base pour créer des équipes d'agents qui travaillent longtemps.",
+    "name": "Omega"
    },
    "en": {
-    "desc": "Makes whole songs on your computer from text.",
-    "when": "",
-    "setup": "",
-    "lic": "Apache-2.0",
-    "name": "ACE Music Flash"
+    "desc": "A base for building agent teams that run for a long time.",
+    "name": "Omega"
    },
-   "stars": 8001,
+   "stars": 7774,
    "trendOnly": true,
-   "trend": 15
+   "trend": 14,
+   "gain": 4950
   },
   {
-   "id": "t-magnitude",
+   "id": "t-popost",
    "type": "app",
-   "repo": "magnitudedev/magnitude",
-   "llms": [
-    "Local"
-   ],
+   "repo": "PopostAI/popost",
+   "llms": [],
    "cmd": "",
-   "url": "https://github.com/magnitudedev/magnitude",
+   "url": "https://github.com/PopostAI/popost",
    "fr": {
-    "desc": "Fait tourner de gros modèles sur un ordinateur ordinaire.",
+    "desc": "Refait des vidéos et des publications virales avec des agents.",
     "when": "",
     "setup": "",
-    "lic": "Apache-2.0",
-    "name": "Magnitude"
+    "lic": "Voir le dépôt",
+    "name": "Popost"
    },
    "en": {
-    "desc": "Runs large models on an everyday computer.",
+    "desc": "Remakes viral videos and posts with agents.",
     "when": "",
     "setup": "",
-    "lic": "Apache-2.0",
-    "name": "Magnitude"
+    "lic": "See repo",
+    "name": "Popost"
    },
-   "stars": 24918,
+   "stars": 13225,
    "trendOnly": true,
-   "trend": 17
+   "trend": 16,
+   "gain": 4402
+  },
+  {
+   "id": "t-future-agi",
+   "type": "system",
+   "repo": "future-agi/future-agi",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/future-agi/future-agi",
+   "fr": {
+    "desc": "Teste, surveille et améliore tes agents IA au même endroit.",
+    "name": "Future AGI"
+   },
+   "en": {
+    "desc": "Tests, monitors and improves your AI agents in one place.",
+    "name": "Future AGI"
+   },
+   "stars": 7875,
+   "trendOnly": true,
+   "trend": 18,
+   "gain": 4045
+  },
+  {
+   "id": "t-obscura",
+   "type": "app",
+   "repo": "h4ckf0r0day/obscura",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/h4ckf0r0day/obscura",
+   "fr": {
+    "desc": "Un navigateur léger et sans fenêtre, fait pour les agents IA.",
+    "name": "Obscura"
+   },
+   "en": {
+    "desc": "A light browser with no window, made for AI agents.",
+    "name": "Obscura"
+   },
+   "stars": 46314,
+   "trendOnly": true,
+   "trend": 19,
+   "gain": 3723
   },
   {
    "id": "t-strata",
@@ -2354,59 +2379,215 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Strata"
    },
-   "stars": 68728,
+   "stars": 71459,
    "trendOnly": true,
-   "trend": 21
+   "trend": 21,
+   "gain": 3591
   },
   {
-   "id": "t-context-mode",
-   "type": "plugin",
-   "repo": "mksglu/context-mode",
+   "id": "t-openui",
+   "type": "system",
+   "repo": "thesysdev/openui",
    "llms": [],
    "cmd": "",
-   "url": "https://github.com/mksglu/context-mode",
+   "url": "https://github.com/thesysdev/openui",
    "fr": {
-    "desc": "Garde les longs résultats hors de la mémoire de ton agent.",
+    "desc": "Permet à l'IA de répondre avec une vraie interface, pas seulement du texte.",
+    "name": "OpenUI"
+   },
+   "en": {
+    "desc": "Lets the AI answer with a real interface, not only text.",
+    "name": "OpenUI"
+   },
+   "stars": 28431,
+   "trendOnly": true,
+   "trend": 22,
+   "gain": 3567
+  },
+  {
+   "id": "t-mineru",
+   "type": "app",
+   "repo": "opendatalab/MinerU",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/opendatalab/MinerU",
+   "fr": {
+    "desc": "Transforme PDF et documents Office en texte que l'IA lit bien.",
+    "name": "MinerU"
+   },
+   "en": {
+    "desc": "Turns PDFs and Office files into text the AI reads well.",
+    "name": "MinerU"
+   },
+   "stars": 89024,
+   "trendOnly": true,
+   "trend": 25,
+   "gain": 3463
+  },
+  {
+   "id": "t-openultron",
+   "type": "app",
+   "repo": "codeWithNitish01/OpenUltron",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/codeWithNitish01/OpenUltron",
+   "fr": {
+    "desc": "Un assistant vocal pour Windows et Android.",
+    "when": "",
+    "setup": "",
+    "lic": "Apache-2.0",
+    "name": "OpenUltron"
+   },
+   "en": {
+    "desc": "A voice assistant for Windows and Android.",
+    "when": "",
+    "setup": "",
+    "lic": "Apache-2.0",
+    "name": "OpenUltron"
+   },
+   "stars": 6157,
+   "trendOnly": true,
+   "trend": 28,
+   "gain": 3081
+  },
+  {
+   "id": "t-100x",
+   "type": "skill",
+   "repo": "DeadInternetStudios/100x-engineer-skill",
+   "llms": [
+    "Claude",
+    "Codex"
+   ],
+   "cmd": "",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "fr": {
+    "desc": "Force ton agent de code à prouver que son travail fonctionne.",
+    "name": "100x"
+   },
+   "en": {
+    "desc": "Makes your coding agent prove that its work runs.",
+    "name": "100x"
+   },
+   "stars": 12107,
+   "trendOnly": true,
+   "trend": 29,
+   "gain": 3068
+  },
+  {
+   "id": "t-cursor-plugins",
+   "type": "plugin",
+   "repo": "cursor/plugins",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/cursor/plugins",
+   "fr": {
+    "desc": "Les plugins officiels de l'éditeur Cursor.",
+    "name": "Cursor Plugins"
+   },
+   "en": {
+    "desc": "The official plugins for the Cursor editor.",
+    "name": "Cursor Plugins"
+   },
+   "stars": 30220,
+   "trendOnly": true,
+   "trend": 30,
+   "gain": 3062
+  },
+  {
+   "id": "t-skyfall",
+   "type": "app",
+   "repo": "PycKamil/skyfall",
+   "llms": [
+    "Local"
+   ],
+   "cmd": "",
+   "url": "https://github.com/PycKamil/skyfall",
+   "fr": {
+    "desc": "Dis à ton Mac quoi faire : l'IA locale lit l'écran et propose l'action.",
+    "name": "Skyfall"
+   },
+   "en": {
+    "desc": "Tell your Mac what to do: local AI reads the screen and suggests the action.",
+    "name": "Skyfall"
+   },
+   "stars": 3332,
+   "trendOnly": true,
+   "trend": 31,
+   "gain": 2997
+  },
+  {
+   "id": "t-vibe-trading",
+   "type": "system",
+   "repo": "HKUDS/Vibe-Trading",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "fr": {
+    "desc": "Un agent personnel pour étudier les marchés. Ce n'est pas un conseil financier.",
+    "when": "",
+    "setup": "",
+    "lic": "MIT",
+    "name": "Vibe-Trading"
+   },
+   "en": {
+    "desc": "A personal agent to study markets. Not financial advice.",
+    "when": "",
+    "setup": "",
+    "lic": "MIT",
+    "name": "Vibe-Trading"
+   },
+   "stars": 44843,
+   "trendOnly": true,
+   "trend": 34,
+   "gain": 2478
+  },
+  {
+   "id": "t-open-code-review",
+   "type": "app",
+   "repo": "alibaba/open-code-review",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/alibaba/open-code-review",
+   "fr": {
+    "desc": "Relit ton code avec l'IA et commente ligne par ligne.",
+    "name": "Open Code Review"
+   },
+   "en": {
+    "desc": "Reviews your code with AI and comments line by line.",
+    "name": "Open Code Review"
+   },
+   "stars": 62336,
+   "trendOnly": true,
+   "trend": 37,
+   "gain": 2376
+  },
+  {
+   "id": "t-lemo-opuscar",
+   "type": "skill",
+   "repo": "lemomo-ai/lemo-opuscar",
+   "llms": [
+    "Claude"
+   ],
+   "cmd": "",
+   "url": "https://github.com/lemomo-ai/lemo-opuscar",
+   "fr": {
+    "desc": "99 styles de film prêts à utiliser dans Claude Code.",
     "when": "",
     "setup": "",
     "lic": "Voir le dépôt",
-    "name": "Context Mode"
+    "name": "Lemo Opuscar"
    },
    "en": {
-    "desc": "Keeps long outputs out of your agent's memory.",
+    "desc": "99 film styles ready to use in Claude Code.",
     "when": "",
     "setup": "",
     "lic": "See repo",
-    "name": "Context Mode"
+    "name": "Lemo Opuscar"
    },
-   "stars": 44287,
+   "stars": 34439,
    "trendOnly": true,
-   "trend": 27
-  },
-  {
-   "id": "t-humanizer",
-   "type": "skill",
-   "repo": "blader/humanizer",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/blader/humanizer",
-   "fr": {
-    "desc": "Retire d'un texte les tournures typiques de l'IA.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Humanizer"
-   },
-   "en": {
-    "desc": "Removes typical AI phrasing from text.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Humanizer"
-   },
-   "stars": 84126,
-   "trendOnly": true,
-   "trend": 25
+   "trend": 38,
+   "gain": 2360
   },
   {
    "id": "t-explainer-video",
@@ -2429,63 +2610,189 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Explainer Video"
    },
-   "stars": 6101,
+   "stars": 7737,
    "trendOnly": true,
-   "trend": 28
+   "trend": 39,
+   "gain": 2355
   },
   {
-   "id": "t-agentic-awesome-skills",
+   "id": "t-opensky",
+   "type": "app",
+   "repo": "saadkamal/opensky",
+   "llms": [
+    "ChatGPT"
+   ],
+   "cmd": "",
+   "url": "https://github.com/saadkamal/opensky",
+   "fr": {
+    "desc": "Contrôle ton ordinateur à la voix ou par écrit.",
+    "when": "",
+    "setup": "",
+    "lic": "MIT",
+    "name": "OpenSky"
+   },
+   "en": {
+    "desc": "Controls your desktop by voice or text.",
+    "when": "",
+    "setup": "",
+    "lic": "MIT",
+    "name": "OpenSky"
+   },
+   "stars": 9712,
+   "trendOnly": true,
+   "trend": 40,
+   "gain": 2292
+  },
+  {
+   "id": "t-stickman-video-director",
    "type": "skill",
-   "repo": "sickn33/agentic-awesome-skills",
+   "repo": "doorlessai/stickman-video-director",
    "llms": [
     "Claude",
-    "Gemini",
     "Codex"
    ],
    "cmd": "",
-   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "url": "https://github.com/doorlessai/stickman-video-director",
    "fr": {
-    "desc": "Une grande bibliothèque de skills à installer.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Agentic Awesome Skills"
+    "desc": "Transforme un texte en vidéo animée de bonshommes allumettes.",
+    "name": "Stickman Video Director"
    },
    "en": {
-    "desc": "A large library of skills to install.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Agentic Awesome Skills"
+    "desc": "Turns a script into an animated stickman video.",
+    "name": "Stickman Video Director"
    },
-   "stars": 54860,
+   "stars": 15449,
    "trendOnly": true,
-   "trend": 26
+   "trend": 42,
+   "gain": 2244
   },
   {
-   "id": "t-bob",
-   "type": "app",
-   "repo": "Bndrwe/bob",
-   "llms": [],
+   "id": "t-unslop",
+   "type": "skill",
+   "repo": "heydamir/unslop",
+   "llms": [
+    "Claude"
+   ],
    "cmd": "",
-   "url": "https://github.com/Bndrwe/bob",
+   "url": "https://github.com/heydamir/unslop",
    "fr": {
-    "desc": "Un petit moteur 3D conçu pour les agents.",
+    "desc": "Redonne du style à une interface trop générique.",
     "when": "",
     "setup": "",
-    "lic": "MIT",
-    "name": "Bob"
+    "lic": "CC-BY-4.0",
+    "name": "Unslop"
    },
    "en": {
-    "desc": "A small 3D engine made for agents.",
+    "desc": "Gives style back to an interface that looks generic.",
+    "when": "",
+    "setup": "",
+    "lic": "CC-BY-4.0",
+    "name": "Unslop"
+   },
+   "stars": 35204,
+   "trendOnly": true,
+   "trend": 43,
+   "gain": 2230
+  },
+  {
+   "id": "t-craft-anything",
+   "type": "skill",
+   "repo": "storytold/craft-anything",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/storytold/craft-anything",
+   "fr": {
+    "desc": "Explique comment un logiciel marche, puis aide à créer le tien.",
+    "when": "",
+    "setup": "",
+    "lic": "Apache-2.0",
+    "name": "Craft Anything"
+   },
+   "en": {
+    "desc": "Explains how software works, then helps you craft your own.",
+    "when": "",
+    "setup": "",
+    "lic": "Apache-2.0",
+    "name": "Craft Anything"
+   },
+   "stars": 57169,
+   "trendOnly": true,
+   "trend": 44,
+   "gain": 2189
+  },
+  {
+   "id": "t-humanizer",
+   "type": "skill",
+   "repo": "blader/humanizer",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/blader/humanizer",
+   "fr": {
+    "desc": "Retire d'un texte les tournures typiques de l'IA.",
     "when": "",
     "setup": "",
     "lic": "MIT",
-    "name": "Bob"
+    "name": "Humanizer"
    },
-   "stars": 3768,
+   "en": {
+    "desc": "Removes typical AI phrasing from text.",
+    "when": "",
+    "setup": "",
+    "lic": "MIT",
+    "name": "Humanizer"
+   },
+   "stars": 85726,
    "trendOnly": true,
-   "trend": 29
+   "trend": 45,
+   "gain": 2157
+  },
+  {
+   "id": "t-anarlog",
+   "type": "app",
+   "repo": "fastrepl/anarlog",
+   "llms": [
+    "Local"
+   ],
+   "cmd": "",
+   "url": "https://github.com/fastrepl/anarlog",
+   "fr": {
+    "desc": "Prend des notes de réunion, sans robot dans l'appel.",
+    "when": "",
+    "setup": "",
+    "lic": "MIT",
+    "name": "Anarlog"
+   },
+   "en": {
+    "desc": "Takes meeting notes, with no bot in the call.",
+    "when": "",
+    "setup": "",
+    "lic": "MIT",
+    "name": "Anarlog"
+   },
+   "stars": 15335,
+   "trendOnly": true,
+   "trend": 46,
+   "gain": 2130
+  },
+  {
+   "id": "t-zword",
+   "type": "app",
+   "repo": "sai2fast/zword",
+   "llms": [],
+   "cmd": "",
+   "url": "https://github.com/sai2fast/zword",
+   "fr": {
+    "desc": "Aide l'IA à comprendre un programme sans son code source.",
+    "name": "zword"
+   },
+   "en": {
+    "desc": "Helps the AI understand a program without its source code.",
+    "name": "zword"
+   },
+   "stars": 7238,
+   "trendOnly": true,
+   "trend": 47,
+   "gain": 2061
   },
   {
    "id": "t-magpie",
@@ -2511,372 +2818,10 @@ window.TOOLBOX = {
     "lic": "MIT",
     "name": "Magpie"
    },
-   "stars": 51921,
+   "stars": 53354,
    "trendOnly": true,
-   "trend": 30
-  },
-  {
-   "id": "t-plugins",
-   "type": "plugin",
-   "repo": "openai/plugins",
-   "llms": [
-    "Codex"
-   ],
-   "cmd": "",
-   "url": "https://github.com/openai/plugins",
-   "fr": {
-    "desc": "Les plugins publiés par OpenAI.",
-    "when": "",
-    "setup": "",
-    "lic": "Voir le dépôt",
-    "name": "Plugins d'OpenAI"
-   },
-   "en": {
-    "desc": "Plugins published by OpenAI.",
-    "when": "",
-    "setup": "",
-    "lic": "See repo",
-    "name": "OpenAI Plugins"
-   },
-   "stars": 13037,
-   "trendOnly": true,
-   "trend": 31
-  },
-  {
-   "id": "t-icm-architect",
-   "type": "skill",
-   "repo": "RinDig/icm-architect",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/RinDig/icm-architect",
-   "fr": {
-    "desc": "Transforme un processus en dossiers que l'IA sait suivre.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "ICM Architect"
-   },
-   "en": {
-    "desc": "Turns a process into folders the AI can follow.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "ICM Architect"
-   },
-   "stars": 15252,
-   "trendOnly": true,
-   "trend": 33
-  },
-  {
-   "id": "t-siri-llm",
-   "type": "app",
-   "repo": "SirilLM/siri-llm",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/SirilLM/siri-llm",
-   "fr": {
-    "desc": "Remplace les réponses de Siri par celles de ton modèle.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Siri LLM"
-   },
-   "en": {
-    "desc": "Replaces Siri's answers with your own model's.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Siri LLM"
-   },
-   "stars": 2753,
-   "trendOnly": true,
-   "trend": 37
-  },
-  {
-   "id": "t-anarlog",
-   "type": "app",
-   "repo": "fastrepl/anarlog",
-   "llms": [
-    "Local"
-   ],
-   "cmd": "",
-   "url": "https://github.com/fastrepl/anarlog",
-   "fr": {
-    "desc": "Prend des notes de réunion, sans robot dans l'appel.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Anarlog"
-   },
-   "en": {
-    "desc": "Takes meeting notes, with no bot in the call.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Anarlog"
-   },
-   "stars": 14003,
-   "trendOnly": true,
-   "trend": 35
-  },
-  {
-   "id": "t-openultron",
-   "type": "app",
-   "repo": "codeWithNitish01/OpenUltron",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/codeWithNitish01/OpenUltron",
-   "fr": {
-    "desc": "Un assistant vocal pour Windows et Android.",
-    "when": "",
-    "setup": "",
-    "lic": "Apache-2.0",
-    "name": "OpenUltron"
-   },
-   "en": {
-    "desc": "A voice assistant for Windows and Android.",
-    "when": "",
-    "setup": "",
-    "lic": "Apache-2.0",
-    "name": "OpenUltron"
-   },
-   "stars": 3733,
-   "trendOnly": true,
-   "trend": 36
-  },
-  {
-   "id": "t-skills",
-   "type": "skill",
-   "repo": "MengTo/Skills",
-   "llms": [
-    "Claude",
-    "Codex"
-   ],
-   "cmd": "",
-   "url": "https://github.com/MengTo/Skills",
-   "fr": {
-    "desc": "Des skills pour les designers qui créent avec l'IA.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Skills de Meng To"
-   },
-   "en": {
-    "desc": "Skills for designers who build with AI.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Meng To's Skills"
-   },
-   "stars": 13861,
-   "trendOnly": true,
-   "trend": 39
-  },
-  {
-   "id": "t-agent-skills",
-   "type": "skill",
-   "repo": "janestreet/agent_skills",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/janestreet/agent_skills",
-   "fr": {
-    "desc": "Les skills d'agents publiés par Jane Street.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Skills de Jane Street"
-   },
-   "en": {
-    "desc": "Agent skills published by Jane Street.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Jane Street's Skills"
-   },
-   "stars": 21579,
-   "trendOnly": true,
-   "trend": 38
-  },
-  {
-   "id": "t-blender-anything",
-   "type": "skill",
-   "repo": "TiElixir/blender-anything",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/TiElixir/blender-anything",
-   "fr": {
-    "desc": "Filme un lieu, puis retrouve-le en 3D dans Blender.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Blender Anything"
-   },
-   "en": {
-    "desc": "Film a place, then get it in 3D in Blender.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Blender Anything"
-   },
-   "stars": 2152,
-   "trendOnly": true,
-   "trend": 43
-  },
-  {
-   "id": "t-freehand",
-   "type": "system",
-   "repo": "microsoft/FreeHand",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/microsoft/FreeHand",
-   "fr": {
-    "desc": "Un environnement d'agent avec le moins de règles possible.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "FreeHand"
-   },
-   "en": {
-    "desc": "An agent harness with as few rules as possible.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "FreeHand"
-   },
-   "stars": 14511,
-   "trendOnly": true,
-   "trend": 42
-  },
-  {
-   "id": "t-unslop",
-   "type": "skill",
-   "repo": "heydamir/unslop",
-   "llms": [
-    "Claude"
-   ],
-   "cmd": "",
-   "url": "https://github.com/heydamir/unslop",
-   "fr": {
-    "desc": "Redonne du style à une interface trop générique.",
-    "when": "",
-    "setup": "",
-    "lic": "CC-BY-4.0",
-    "name": "Unslop"
-   },
-   "en": {
-    "desc": "Gives style back to an interface that looks generic.",
-    "when": "",
-    "setup": "",
-    "lic": "CC-BY-4.0",
-    "name": "Unslop"
-   },
-   "stars": 33491,
-   "trendOnly": true,
-   "trend": 44
-  },
-  {
-   "id": "t-craft-anything",
-   "type": "skill",
-   "repo": "storytold/craft-anything",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/storytold/craft-anything",
-   "fr": {
-    "desc": "Explique comment un logiciel marche, puis aide à créer le tien.",
-    "when": "",
-    "setup": "",
-    "lic": "Apache-2.0",
-    "name": "Craft Anything"
-   },
-   "en": {
-    "desc": "Explains how software works, then helps you craft your own.",
-    "when": "",
-    "setup": "",
-    "lic": "Apache-2.0",
-    "name": "Craft Anything"
-   },
-   "stars": 55583,
-   "trendOnly": true,
-   "trend": 47
-  },
-  {
-   "id": "t-vibe-trading",
-   "type": "system",
-   "repo": "HKUDS/Vibe-Trading",
-   "llms": [],
-   "cmd": "",
-   "url": "https://github.com/HKUDS/Vibe-Trading",
-   "fr": {
-    "desc": "Un agent personnel pour étudier les marchés. Ce n'est pas un conseil financier.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Vibe-Trading"
-   },
-   "en": {
-    "desc": "A personal agent to study markets. Not financial advice.",
-    "when": "",
-    "setup": "",
-    "lic": "MIT",
-    "name": "Vibe-Trading"
-   },
-   "stars": 43334,
-   "trendOnly": true,
-   "trend": 48
-  },
-  {
-   "id": "t-lemo-opuscar",
-   "type": "skill",
-   "repo": "lemomo-ai/lemo-opuscar",
-   "llms": [
-    "Claude"
-   ],
-   "cmd": "",
-   "url": "https://github.com/lemomo-ai/lemo-opuscar",
-   "fr": {
-    "desc": "99 styles de film prêts à utiliser dans Claude Code.",
-    "when": "",
-    "setup": "",
-    "lic": "Voir le dépôt",
-    "name": "Lemo Opuscar"
-   },
-   "en": {
-    "desc": "99 film styles ready to use in Claude Code.",
-    "when": "",
-    "setup": "",
-    "lic": "See repo",
-    "name": "Lemo Opuscar"
-   },
-   "stars": 32886,
-   "trendOnly": true,
-   "trend": 49
-  },
-  {
-   "id": "t-openjarvis",
-   "type": "app",
-   "repo": "open-jarvis/OpenJarvis",
-   "llms": [
-    "Local"
-   ],
-   "cmd": "",
-   "url": "https://github.com/open-jarvis/OpenJarvis",
-   "fr": {
-    "desc": "Une IA personnelle qui tourne sur tes appareils.",
-    "when": "",
-    "setup": "",
-    "lic": "Apache-2.0",
-    "name": "OpenJarvis"
-   },
-   "en": {
-    "desc": "A personal AI that runs on your devices.",
-    "when": "",
-    "setup": "",
-    "lic": "Apache-2.0",
-    "name": "OpenJarvis"
-   },
-   "stars": 23714,
-   "trendOnly": true,
-   "trend": 50
+   "trend": 48,
+   "gain": 2028
   }
  ],
  "concepts": [
@@ -2893,7 +2838,9 @@ window.TOOLBOX = {
     "who": "L'IA, avec ta recette",
     "memory": "La conversation",
     "repeat": "Les instructions",
-    "scale": "Une tâche"
+    "scale": "Une tâche",
+    "need": "Réutiliser ma méthode",
+    "page": "skill-claude/"
    },
    "en": {
     "one": "Skill",
@@ -2905,7 +2852,9 @@ window.TOOLBOX = {
     "who": "The AI, with your recipe",
     "memory": "The conversation",
     "repeat": "The instructions",
-    "scale": "One task"
+    "scale": "One task",
+    "need": "Reuse my method",
+    "page": "en/what-is-a-claude-skill/"
    }
   },
   {
@@ -2921,7 +2870,9 @@ window.TOOLBOX = {
     "who": "Toi, en l'activant",
     "memory": "Celle de ses briques",
     "repeat": "Tout le paquet",
-    "scale": "Un domaine"
+    "scale": "Un domaine",
+    "need": "Équiper l'IA pour un domaine",
+    "page": "plugin-claude/"
    },
    "en": {
     "one": "Plugin",
@@ -2933,7 +2884,9 @@ window.TOOLBOX = {
     "who": "You, by enabling it",
     "memory": "That of its blocks",
     "repeat": "The whole bundle",
-    "scale": "One domain"
+    "scale": "One domain",
+    "need": "Equip the AI for a field",
+    "page": "en/claude-plugins/"
    }
   },
   {
@@ -2949,7 +2902,9 @@ window.TOOLBOX = {
     "who": "L'IA principale",
     "memory": "À part ; seul un résumé revient",
     "repeat": "Le rôle",
-    "scale": "Quelques tâches"
+    "scale": "Quelques tâches",
+    "need": "Déléguer une recherche longue",
+    "page": "subagent-claude/"
    },
    "en": {
     "one": "Subagent",
@@ -2961,7 +2916,9 @@ window.TOOLBOX = {
     "who": "The main AI",
     "memory": "Separate; only a summary returns",
     "repeat": "The role",
-    "scale": "A few tasks"
+    "scale": "A few tasks",
+    "need": "Hand off a long search",
+    "page": "en/claude-subagents/"
    }
   },
   {
@@ -2977,7 +2934,9 @@ window.TOOLBOX = {
     "who": "L'agent chef",
     "memory": "Une liste de tâches partagée",
     "repeat": "Les rôles de l'équipe",
-    "scale": "Un gros projet"
+    "scale": "Un gros projet",
+    "need": "Mener un gros projet à plusieurs",
+    "page": "agent-team-claude/"
    },
    "en": {
     "one": "Agent Team",
@@ -2989,7 +2948,9 @@ window.TOOLBOX = {
     "who": "The lead agent",
     "memory": "A shared task list",
     "repeat": "The team roles",
-    "scale": "A big project"
+    "scale": "A big project",
+    "need": "Run a big project with a team",
+    "page": "en/claude-agent-teams/"
    }
   },
   {
@@ -3005,7 +2966,9 @@ window.TOOLBOX = {
     "who": "Le script",
     "memory": "Les variables du script",
     "repeat": "Toute la suite d'étapes",
-    "scale": "Jusqu'à des centaines d'agents"
+    "scale": "Jusqu'à des centaines d'agents",
+    "need": "Traiter beaucoup d'éléments pareils",
+    "page": "workflow-ia/"
    },
    "en": {
     "one": "Workflow",
@@ -3017,7 +2980,9 @@ window.TOOLBOX = {
     "who": "The script",
     "memory": "Script variables",
     "repeat": "The whole sequence",
-    "scale": "Up to hundreds of agents"
+    "scale": "Up to hundreds of agents",
+    "need": "Process many similar items",
+    "page": "en/claude-workflows/"
    }
   },
   {
@@ -3033,7 +2998,9 @@ window.TOOLBOX = {
     "who": "Le système",
     "memory": "Hors de la conversation",
     "repeat": "La règle",
-    "scale": "Chaque geste"
+    "scale": "Chaque geste",
+    "need": "Bloquer une erreur à chaque fois",
+    "page": "claude-code-hooks/"
    },
    "en": {
     "one": "Hook",
@@ -3045,7 +3012,9 @@ window.TOOLBOX = {
     "who": "The system",
     "memory": "Outside the conversation",
     "repeat": "The rule",
-    "scale": "Every action"
+    "scale": "Every action",
+    "need": "Block a mistake every time",
+    "page": "en/claude-code-hooks/"
    }
   },
   {
@@ -3061,7 +3030,9 @@ window.TOOLBOX = {
     "who": "L'horloge ou un événement",
     "memory": "Un rapport enregistré",
     "repeat": "La consigne et l'horaire",
-    "scale": "Chaque jour ou semaine"
+    "scale": "Chaque jour ou semaine",
+    "need": "Lancer une tâche toute seule",
+    "page": "automatisation-ia/"
    },
    "en": {
     "one": "Automation",
@@ -3073,7 +3044,9 @@ window.TOOLBOX = {
     "who": "The clock or an event",
     "memory": "A saved report",
     "repeat": "The prompt and schedule",
-    "scale": "Every day or week"
+    "scale": "Every day or week",
+    "need": "Run a task on its own",
+    "page": "en/ai-automation/"
    }
   },
   {
@@ -3089,7 +3062,9 @@ window.TOOLBOX = {
     "who": "L'IA, au besoin",
     "memory": "La réponse de l'app",
     "repeat": "La connexion",
-    "scale": "Pendant ton travail"
+    "scale": "Pendant ton travail",
+    "need": "Brancher l'IA à mes apps",
+    "page": "mcp-ia/"
    },
    "en": {
     "one": "MCP",
@@ -3101,7 +3076,9 @@ window.TOOLBOX = {
     "who": "The AI, on demand",
     "memory": "The app's answer",
     "repeat": "The connection",
-    "scale": "While you work"
+    "scale": "While you work",
+    "need": "Connect the AI to my apps",
+    "page": "en/what-is-an-mcp-server/"
    }
   },
   {
@@ -3113,7 +3090,9 @@ window.TOOLBOX = {
     "what": "Un programme que tu ouvres et utilises toi-même.",
     "when": "Tu veux un outil prêt, avec ou sans IA.",
     "avoid": "Tu veux que plusieurs briques travaillent ensemble : prends un Système.",
-    "ex": "Notion range tes projets. Apify récupère des données du web."
+    "ex": "Notion range tes projets. Apify récupère des données du web.",
+    "need": "Utiliser un outil déjà prêt",
+    "page": "applications-ia/"
    },
    "en": {
     "one": "App",
@@ -3121,7 +3100,9 @@ window.TOOLBOX = {
     "what": "A program you open and use yourself.",
     "when": "You want a ready tool, with or without AI.",
     "avoid": "You want several blocks working together: use a System.",
-    "ex": "Notion holds your projects. Apify collects web data."
+    "ex": "Notion holds your projects. Apify collects web data.",
+    "need": "Use a ready-made tool",
+    "page": "en/ai-apps/"
    }
   },
   {
@@ -3133,7 +3114,9 @@ window.TOOLBOX = {
     "what": "Plusieurs briques déjà assemblées qui travaillent ensemble.",
     "when": "Tu veux confier un processus complet à l'IA.",
     "avoid": "Tu débutes : essaie d'abord une seule brique.",
-    "ex": "Hermes réunit un agent, sa mémoire et ses recettes."
+    "ex": "Hermes réunit un agent, sa mémoire et ses recettes.",
+    "need": "Confier un processus complet",
+    "page": "agents-ia/"
    },
    "en": {
     "one": "System",
@@ -3141,7 +3124,9 @@ window.TOOLBOX = {
     "what": "Several blocks already assembled to work together.",
     "when": "You want to hand a full process to the AI.",
     "avoid": "You are starting out: try one block first.",
-    "ex": "Hermes combines an agent, its memory and its recipes."
+    "ex": "Hermes combines an agent, its memory and its recipes.",
+    "need": "Hand over a full process",
+    "page": "en/ai-agent-systems/"
    }
   },
   {
@@ -3153,7 +3138,9 @@ window.TOOLBOX = {
     "what": "Le résultat que l'IA fabrique pour toi.",
     "when": "Tu veux garder, montrer ou réutiliser une réponse.",
     "avoid": "Une réponse courte dans le chat suffit.",
-    "ex": "Une page web, un plan visuel ou un tableau."
+    "ex": "Une page web, un plan visuel ou un tableau.",
+    "need": "Garder ou montrer un résultat",
+    "page": "artifact-claude/"
    },
    "en": {
     "one": "Artifact",
@@ -3161,7 +3148,9 @@ window.TOOLBOX = {
     "what": "The result the AI makes for you.",
     "when": "You want to keep, show or reuse an answer.",
     "avoid": "A short chat answer is enough.",
-    "ex": "A web page, a visual plan or a table."
+    "ex": "A web page, a visual plan or a table.",
+    "need": "Keep or show a result",
+    "page": "en/claude-artifacts/"
    }
   }
  ],
@@ -3200,11 +3189,11 @@ window.TOOLBOX = {
   }
  ],
  "period": {
-  "fr": "du 15 au 22 décembre 2026",
-  "en": "December 15 to 22, 2026"
+  "fr": "du 22 au 29 décembre 2026",
+  "en": "December 22 to 29, 2026"
  },
  "starsDate": {
-  "fr": "24 décembre 2026",
-  "en": "December 24, 2026"
+  "fr": "29 décembre 2026",
+  "en": "December 29, 2026"
  }
 };

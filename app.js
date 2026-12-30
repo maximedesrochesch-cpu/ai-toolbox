@@ -9,22 +9,24 @@
   var CONCEPTS = DATA.concepts;
   var ARTIFACTS = DATA.artifacts;
   var TREND = DATA.period;
+  /* Chaque langue a sa propre adresse, pour que Google montre la bonne. Sans adresse voisine, on change la langue sur place. */
+  var ROOT = document.documentElement.dataset.root || '', ALT = document.documentElement.dataset.alt || '';
 
   var TX = {
     fr: {
-      subtitle: "Comprends chaque brique IA, puis trouve l'outil qu'il te faut.",
+      subtitle: "Construis avec l'IA, une brique à la fois.",
       nav: { comprendre: "Comprendre", catalogue: "Catalogue", artifacts: "Artifacts" },
-      hero: ["Construis avec l'IA, une brique à la fois.", "Clique sur une brique pour voir à quoi elle sert."], list: "Définitions", compare: "Comparer", bricks: "Les 8 briques", around: "Ce qui les entoure",
+      hero: ["Quel outil IA te faut-il ?", "Skill, MCP, hook, agent : ces mots se ressemblent. Pars de ton besoin."], steps: ["Choisis ce que tu veux faire", "Vois la brique qui le fait", "Copie la commande d'un outil"], start: "Choisir mon besoin", browseAll: "Voir tous les outils", page: "Lire le guide", list: "Par besoin", compare: "Comparer", bricks: "Que veux-tu faire ?", around: "Ce qui les entoure",
       when: "Choisis-le si", avoid: "Évite-le si", ex: "Exemple", see: "Voir : ", crit: "Critère",
       rows: [["who", "Qui décide"], ["memory", "Où va la mémoire"], ["repeat", "Ce qui se réutilise"], ["scale", "Pour quelle taille"]],
       all: "Tous les types", whatIs: "C'est quoi ?",
       views: { all: "Tout", trend: "Trending", top: "Top 50", favs: "★ Favoris" }, disp: { list: "Afficher en liste", grid: "Afficher en grille" }, dispL: "Affichage",
       filter: "Filtrer", search: "Chercher un outil", clear: "Tout effacer", remove: "Retirer le filtre", back: "‹ Retour",
       fields: { llm: "Compatible avec", src: "Source", mine: "Origine" }, src: { gh: "Sur GitHub", web: "Hors GitHub" }, mine: "Créé par moi",
-      name: "Nom", type: "Type", what: "À quoi ça sert", stars: "Étoiles",
+      name: "Nom", type: "Type", what: "À quoi ça sert", stars: "Étoiles", gain: "Gain",
       topNote: "Les 50 repos utiles en IA les plus étoilés, au " + DATA.starsDate.fr + ". Les listes, les cours et le code général sont exclus.",
-      trendNote: function (n, d) { return "Classement provisoire : les " + n + " outils IA qui montent le plus sur GitHub, " + d + ". Calculé sur un échantillon public d'environ 1 % des étoiles : deux rangs proches peuvent s'inverser. Les listes, les cours, le piratage et le contenu adulte sont exclus."; }, soon: "Bientôt disponible.", spotted: "Repéré dans Trending. Il n'est pas encore dans le catalogue : suis les instructions sur GitHub.", ask: "1. Envoie ce message à ton IA", install: "1. Installe", address: "1. Ajoute cette adresse", download: "1. Télécharge", getIt: "Va sur le site ou le dépôt pour l'obtenir.", setup: "2. Configure", connect: "1. Relie-le à Claude Code",
-      works: "Fonctionne avec", price: "Licence ou prix", inc: "Contient", result: "Exemple créé avec",
+      trendNote: function (n, d) { return "Les " + n + " outils IA qui ont gagné le plus d'étoiles sur GitHub, " + d + ". Les listes, les cours, le piratage et le contenu adulte sont exclus."; }, soon: "Bientôt disponible.", spotted: "Repéré dans Trending. Il n'est pas encore dans le catalogue : suis les instructions sur GitHub.", ask: "1. Envoie ce message à ton IA", install: "1. Installe", address: "1. Ajoute cette adresse", download: "1. Télécharge", getIt: "Va sur le site ou le dépôt pour l'obtenir.", setup: "2. Configure", connect: "1. Relie-le à Claude Code",
+      cat: "Catégorie", works: "Fonctionne avec", price: "Licence ou prix", inc: "Contient", result: "Exemple créé avec",
       gh: "Ouvrir sur GitHub ↗", web: "Ouvrir le site ↗", work: "Ouvrir l'artifact ↗", prompt: "Le prompt utilisé", made: "Fait avec",
       copy: "Copier", copied: "Copié ✓", copyFail: "Copie bloquée",
       none: "Aucun outil trouvé", noneD: "Essaie un autre mot ou retire un filtre.",
@@ -32,19 +34,19 @@
       favAdd: "Ajouter aux favoris", favDel: "Retirer des favoris", close: "Fermer", theme: "Changer le thème clair ou sombre", types: "Type d'outil", found: " outils", local: "Modèle local"
     },
     en: {
-      subtitle: "Understand each AI building block, then find the tool you need.",
+      subtitle: "Build with AI, one brick at a time.",
       nav: { comprendre: "Understand", catalogue: "Catalogue", artifacts: "Artifacts" },
-      hero: ["Build with AI, one brick at a time.", "Click a brick to see what it does."], list: "Definitions", compare: "Compare", bricks: "The 8 building blocks", around: "What surrounds them",
+      hero: ["Which AI tool do you need?", "Skill, MCP, hook, agent: the words sound alike. Start from what you need."], steps: ["Pick what you want to do", "See the block that does it", "Copy a tool's command"], start: "Pick what I need", browseAll: "See all tools", page: "Read the guide", list: "By need", compare: "Compare", bricks: "What do you want to do?", around: "What surrounds them",
       when: "Pick it if", avoid: "Skip it if", ex: "Example", see: "See: ", crit: "Criterion",
       rows: [["who", "Who decides"], ["memory", "Where memory goes"], ["repeat", "What is reusable"], ["scale", "For what size"]],
       all: "All types", whatIs: "What is it?",
       views: { all: "All", trend: "Trending", top: "Top 50", favs: "★ Saved" }, disp: { list: "Show as list", grid: "Show as grid" }, dispL: "Display",
       filter: "Filter", search: "Search a tool", clear: "Clear all", remove: "Remove filter", back: "‹ Back",
       fields: { llm: "Works with", src: "Source", mine: "Origin" }, src: { gh: "On GitHub", web: "Not on GitHub" }, mine: "Created by me",
-      name: "Name", type: "Type", what: "What it does", stars: "Stars",
+      name: "Name", type: "Type", what: "What it does", stars: "Stars", gain: "Gain",
       topNote: "The 50 most starred repos useful for AI, as of " + DATA.starsDate.en + ". Lists, courses and general code are excluded.",
-      trendNote: function (n, d) { return "Provisional ranking: the " + n + " fastest-rising AI tools on GitHub, " + d + ". Based on a public sample of about 1% of stars: close ranks may swap. Lists, courses, hacking and adult content are excluded."; }, soon: "Coming soon.", spotted: "Spotted in Trending. Not in the catalogue yet: follow the instructions on GitHub.", ask: "1. Send this message to your AI", install: "1. Install", address: "1. Add this address", download: "1. Download", getIt: "Get it from the website or repo.", setup: "2. Set up", connect: "1. Connect it to Claude Code",
-      works: "Works with", price: "License or price", inc: "Includes", result: "Example made with it",
+      trendNote: function (n, d) { return "The " + n + " AI tools that gained the most stars on GitHub, " + d + ". Lists, courses, hacking and adult content are excluded."; }, soon: "Coming soon.", spotted: "Spotted in Trending. Not in the catalogue yet: follow the instructions on GitHub.", ask: "1. Send this message to your AI", install: "1. Install", address: "1. Add this address", download: "1. Download", getIt: "Get it from the website or repo.", setup: "2. Set up", connect: "1. Connect it to Claude Code",
+      cat: "Category", works: "Works with", price: "License or price", inc: "Includes", result: "Example made with it",
       gh: "Open on GitHub ↗", web: "Open website ↗", work: "Open the artifact ↗", prompt: "Prompt used", made: "Made with",
       copy: "Copy", copied: "Copied ✓", copyFail: "Copy blocked",
       none: "No tool found", noneD: "Try another word or remove a filter.",
@@ -129,13 +131,16 @@
   function hero() {
     var el = $('hero-comprendre'), h = T().hero;
     el.classList.toggle('drop-in', !hero.done && S.tab === 'comprendre'); if (S.tab === 'comprendre') hero.done = true; /* les briques tombent une seule fois */
-  el.innerHTML = '<div class="hero-tx"><h2>' + h[0] + '</h2><p>' + h[1] + '</p></div>' + svgOf(WALL.map(function (w) { return [w[1], 0, w[2] * 1.45, 3.9, 2, 1.4, w[0], { label: L(concept(w[0])).one }]; }), 'wall', function (g, b, i) { return '<g class="wb" tabindex="0" role="button" aria-label="' + esc(b[7].label) + '" data-concept="' + b[6] + '" style="--i:' + i + '">' + g + '</g>'; });
+  el.innerHTML = '<div class="hero-tx"><h1>' + h[0] + '</h1><p>' + h[1] + '</p><ol class="steps">' + T().steps.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ol><div class="hero-cta"><button type="button" class="btn btn-primary" id="heroStart">' + T().start + '</button><button type="button" class="txt-btn" id="heroAll">' + T().browseAll + '</button></div></div>' + svgOf(WALL.map(function (w) { return [w[1], 0, w[2] * 1.45, 3.9, 2, 1.4, w[0], { label: L(concept(w[0])).one }]; }), 'wall', function (g, b, i) { return '<g class="wb" tabindex="0" role="button" aria-label="' + esc(b[7].label) + '" data-concept="' + b[6] + '" style="--i:' + i + '">' + g.replace('class="bx ', 'aria-hidden="true" class="hit ') + g + '</g>'; });
+  $('heroStart').onclick = function () { S.mode = 'list'; renderComprendre(); var f = document.querySelector('.cx summary'); $('needs').scrollIntoView({ block: 'start' }); f.focus({ preventScroll: true }); };
+  $('heroAll').onclick = function () { goType('all'); };
   on(el, '[data-concept]', function (n) { goConcept(n.dataset.concept); });
   el.querySelectorAll('.wb').forEach(function (n) { n.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goConcept(n.dataset.concept); } }; });
   }
 
   var TYPES = ['skill', 'plugin', 'subagent', 'team', 'workflow', 'hook', 'automation', 'mcp', 'app', 'system'];
   var S = { lang: 'fr', theme: 'light', tab: 'comprendre', mode: 'list', open: null, type: 'all', view: 'all', disp: { all: 'grid', trend: 'list', top: 'list', favs: 'grid' }, q: '', filters: {}, favs: {}, peek: null, from: null, anc: null };
+  if (TX[document.documentElement.lang]) S.lang = document.documentElement.lang;
   var T = function () { return TX[S.lang]; };
   var L = function (x) { return x[S.lang]; };
   var concept = function (id) { return CONCEPTS.find(function (c) { return c.id === id; }); };
@@ -143,6 +148,7 @@
   var inView = function (i) { return S.view === 'top' ? i.top : S.view === 'trend' ? !!i.trend : S.view === 'favs' ? !!S.favs[i.id] : !i.trendOnly; };
   var count = function (id) { return ITEMS.filter(function (i) { return i.type === id && !i.trendOnly; }).length; };
   var item = function (id) { return ITEMS.find(function (i) { return i.id === id; }) || ARTIFACTS.find(function (a) { return a.id === id; }); };
+  var gain = function (n) { return '+' + n.toLocaleString(S.lang === 'fr' ? 'fr-CA' : 'en-CA'); };
   var kstars = function (n) { return n >= 1000 ? Math.round(n / 1000) + ' k' : String(n); };
 
   /* Favoris, langue et thème restent dans ce navigateur (aucun serveur) */
@@ -151,7 +157,7 @@
   try {
     var m = JSON.parse(localStorage.getItem(KEY) || '{}');
     ITEMS.forEach(function (i) { if (m.favs && m.favs[i.id]) S.favs[i.id] = true; });
-    if (TX[m.lang]) S.lang = m.lang;
+    if (!ALT && TX[m.lang]) S.lang = m.lang;
     Object.keys(S.disp).forEach(function (v) { if (m.disp && /^(list|grid)$/.test(m.disp[v])) S.disp[v] = m.disp[v]; });
     if (m.theme === 'dark') S.theme = 'dark';
   } catch (e) { /* données illisibles : valeurs par défaut */ }
@@ -177,14 +183,14 @@
   function renderComprendre() {
     var t = T();
     var seg = '<div class="seg" role="group"><button type="button" class="seg-btn" data-mode="list" aria-pressed="' + (S.mode === 'list') + '">' + t.list + '</button><button type="button" class="seg-btn" data-mode="compare" aria-pressed="' + (S.mode === 'compare') + '">' + t.compare + '</button></div>';
-    var h = '<div class="hero hero-a" id="hero-comprendre"></div><div>' + seg + '</div><div class="frame">';
+    var h = '<div class="hero hero-a" id="hero-comprendre"></div><div id="needs">' + seg + '</div><div class="frame">';
     if (S.mode === 'list') {
       [1, 0].forEach(function (b) {
         h += '<h2 class="cx-sep">' + (b ? t.bricks : t.around) + '</h2>' + CONCEPTS.filter(function (c) { return c.brick === b; }).map(function (c) {
           var d = L(c), art = c.id === 'artifact';
-          return '<details class="cx t-' + c.id + '" name="cx" id="cx-' + c.id + '"' + (S.open === c.id ? ' open' : '') + '><summary>' + artOf(c.id) + '<span class="cx-name">' + esc(d.one) + '</span><span class="cx-what">' + esc(d.what) + '</span><span class="chev" aria-hidden="true">▾</span></summary>' +
+          return '<details class="cx t-' + c.id + '" name="cx" id="cx-' + c.id + '"' + (S.open === c.id ? ' open' : '') + '><summary>' + artOf(c.id) + '<span class="cx-name">' + esc(d.need || d.one) + '</span><span class="cx-what"><b>' + esc(d.one) + '</b> ' + esc(d.what) + '</span><span class="chev" aria-hidden="true">▾</span></summary>' +
             '<div class="cx-body"><div class="cx-scene">' + scene(c.id) + '</div><dl><dt>' + t.when + '</dt><dd>' + esc(d.when) + '</dd><dt>' + t.avoid + '</dt><dd>' + esc(d.avoid) + '</dd><dt>' + t.ex + '</dt><dd>' + esc(d.ex) + '</dd></dl>' +
-            '<div><button type="button" class="btn btn-sm" data-see="' + c.id + '">' + esc(t.see + d.many) + ' (' + (art ? ARTIFACTS.length : count(c.id)) + ')</button></div></div></details>';
+            '<div><button type="button" class="btn btn-sm" data-see="' + c.id + '">' + esc(t.see + d.many) + ' (' + (art ? ARTIFACTS.length : count(c.id)) + ')</button>' + (d.page && ALT ? ' <a class="txt-btn" href="' + ROOT + d.page + '">' + t.page + '</a>' : '') + '</div></div></details>';
         }).join('');
       });
     } else {
@@ -215,7 +221,7 @@
     var fav = !!S.favs[i.id];
     return '<button type="button" class="fav-star' + (fav ? ' is-on' : '') + '" data-fav="' + i.id + '" aria-pressed="' + fav + '" aria-label="' + esc((fav ? T().favDel : T().favAdd) + ' : ' + L(i).name) + '">★</button>';
   }
-  function metric(i) { return S.view === 'trend' || S.view === 'top' ? kstars(i.stars) + ' ★' : ''; }
+  function metric(i) { return S.view === 'trend' ? gain(i.gain) + ' ★' : S.view === 'top' ? kstars(i.stars) + ' ★' : ''; }
   /* Le rang vient du classement complet, même quand un filtre cache des outils */
   function ranks() {
     var m = {};
@@ -267,7 +273,7 @@
       var nf = S.view === 'favs' && !Object.keys(S.favs).length;
       h = '<div class="state-box"><h2>' + (nf ? t.noFav : t.none) + '</h2><p>' + (nf ? t.noFavD : t.noneD) + '</p><button type="button" class="btn btn-primary" id="reset">' + t.browse + '</button></div>';
     } else if (S.disp[S.view] === 'list') {
-      h = note + '<div class="tbl-scroll" tabindex="0" role="region" aria-label="' + esc(t.views[S.view]) + '"><table class="db-table"><thead><tr>' + (ranked ? '<th class="rk">#</th>' : '') + '<th>' + t.name + '</th><th>' + t.type + '</th><th class="wide">' + t.what + '</th>' + (ranked ? '<th class="num">' + t.stars + '</th>' : '') + '<th class="fv" aria-label="' + t.views.favs.slice(2) + '"></th></tr></thead><tbody>' +
+      h = note + '<div class="tbl-scroll" tabindex="0" role="region" aria-label="' + esc(t.views[S.view]) + '"><table class="db-table"><thead><tr>' + (ranked ? '<th class="rk">#</th>' : '') + '<th>' + t.name + '</th><th>' + t.type + '</th><th class="wide">' + t.what + '</th>' + (ranked ? '<th class="num">' + (S.view === 'trend' ? t.gain : t.stars) + '</th>' : '') + '<th class="fv" aria-label="' + t.views.favs.slice(2) + '"></th></tr></thead><tbody>' +
         list.map(function (i) { return '<tr data-open="' + i.id + '">' + (ranked ? '<td class="rk"><span class="rank">' + rk[i.id] + '</span></td>' : '') + '<td><button type="button" class="open-btn row-title-txt">' + esc(L(i).name) + '</button></td><td><span class="ty t-' + i.type + '">' + artOf(i.type) + esc(L(concept(i.type)).one) + '</span></td><td class="wide">' + esc(L(i).desc) + '</td>' + (ranked ? '<td class="num">' + metric(i).slice(0, -2) + '</td>' : '') + '<td class="fv">' + star(i) + '</td></tr>'; }).join('') + '</tbody></table></div>';
     } else if (S.type === 'all' && S.view === 'all' && !S.q && !keys.length) {
       h = '<div class="gal-wrap">' + TYPES.map(function (k) {
@@ -291,7 +297,7 @@
   /* ---- 3. Artifacts ---- */
   function renderArtifacts() {
     $('p-artifacts').innerHTML = '<div class="gal-grid">' + ARTIFACTS.map(function (a) {
-      return '<article class="card t-artifact" data-open="' + a.id + '"><img class="gal-img" src="' + a.img + '" alt="" width="560" height="315" /><h3><button type="button" class="open-btn">' + esc(L(a).name) + '</button></h3><p>' + esc(L(a).desc) + '</p></article>';
+      return '<article class="card t-artifact" data-open="' + a.id + '"><img class="gal-img" src="' + ROOT + a.img + '" alt="" width="560" height="315" /><h3><button type="button" class="open-btn">' + esc(L(a).name) + '</button></h3><p>' + esc(L(a).desc) + '</p></article>';
     }).join('') + '</div>';
     on($('p-artifacts'), '[data-open]', function (n) { openPeek(n.dataset.open); });
   }
@@ -339,21 +345,21 @@
     var i = item(S.peek), t = T(), d = L(i), art = !!i.img, h;
     $('peekFav').hidden = art;
     if (art) {
-      h = '<img class="gal-img" src="' + i.img + '" alt="" width="560" height="315" /><h2 class="peek-title" id="pkTitle">' + esc(d.name) + '</h2>' +
+      h = '<img class="gal-img" src="' + ROOT + i.img + '" alt="" width="560" height="315" /><h2 class="peek-title" id="pkTitle">' + esc(d.name) + '</h2>' +
+        '<div class="peek-cta"><a class="btn btn-primary" target="_blank" rel="noopener" href="' + esc(ROOT + i.open) + '">' + t.work + '</a></div>' +
         '<div><h3 class="step-lbl">' + t.prompt + '</h3>' + codeBar(d.prompt) + '</div>' +
-        '<div><h3 class="step-lbl">' + t.made + '</h3><button type="button" class="link-row" data-goto="' + i.skill + '"><span>' + esc(L(item(i.skill)).name) + '</span><span aria-hidden="true">›</span></button></div>' +
-        '<div class="peek-cta"><a class="btn btn-primary" target="_blank" rel="noopener" href="' + esc(i.open) + '">' + t.work + '</a></div>';
+        '<div><h3 class="step-lbl">' + t.made + '</h3><button type="button" class="link-row" data-goto="' + i.skill + '"><span>' + esc(L(item(i.skill)).name) + '</span><span aria-hidden="true">›</span></button></div>';
     } else {
       var fav = !!S.favs[i.id], proof = ARTIFACTS.find(function (a) { return a.skill === i.id; });
       $('peekFav').classList.toggle('is-on', fav); $('peekFav').setAttribute('aria-pressed', fav); $('peekFav').setAttribute('aria-label', fav ? t.favDel : t.favAdd);
       var one = i.ask ? t.ask : !i.cmd ? t.download : /^https/.test(i.cmd) ? t.address : i.id === 'notion' ? t.connect : t.install;
-      h = '<div class="pk-art t-' + i.type + '">' + artOf(i.type, i.id).replace('class="art"', 'class="art" style="height:100%"') + '</div><div><h2 class="peek-title" id="pkTitle">' + esc(d.name) + '</h2><button type="button" class="txt-btn" data-concept="' + i.type + '">' + esc(L(concept(i.type)).one) + '</button></div>' +
+      h = '<div class="pk-art t-' + i.type + '">' + artOf(i.type, i.id).replace('class="art"', 'class="art" style="height:100%"') + '</div><div class="peek-hd"><h2 class="peek-title" id="pkTitle">' + esc(d.name) + '</h2>' +
+        (i.soon ? '' : '<div class="peek-cta"><a class="btn btn-primary" target="_blank" rel="noopener" href="' + esc(i.url) + '">' + (/github\.com/.test(i.url) ? t.gh : t.web) + '</a></div>') + '</div>' +
         (i.trendOnly ? '<p>' + esc(d.desc) + '</p><p class="note">' + t.spotted + '</p>' : '<p>' + esc(d.when) + '</p>' + (i.soon ? '<p class="note">' + t.soon + '</p>' :
         '<div><h3 class="step-lbl">' + one + '</h3>' + (i.cmd ? codeBar(i.cmd) : '<p>' + t.getIt + '</p>') + '</div>' +
         '<div><h3 class="step-lbl">' + t.setup + '</h3><p>' + esc(d.setup) + '</p></div>')) +
         (proof ? '<div><h3 class="step-lbl">' + t.result + '</h3><button type="button" class="link-row" data-goto="' + proof.id + '"><span>' + esc(L(proof).name) + '</span><span aria-hidden="true">›</span></button></div>' : '') +
-        '<dl class="facts">' + (i.inc ? '<dt>' + t.inc + '</dt><dd>' + esc(i.inc) + '</dd>' : '') + (i.llms.length ? '<dt>' + t.works + '</dt><dd>' + i.llms.map(function (v) { return optLabel('llm', v); }).join(', ') + '</dd>' : '') + (d.lic ? '<dt>' + t.price + '</dt><dd>' + esc(d.lic) + '</dd>' : '') + (i.stars ? '<dt>' + t.stars + '</dt><dd>' + kstars(i.stars) + '</dd>' : '') + '</dl>' +
-        (i.soon ? '' : '<div class="peek-cta"><a class="btn btn-primary" target="_blank" rel="noopener" href="' + esc(i.url) + '">' + (/github\.com/.test(i.url) ? t.gh : t.web) + '</a></div>');
+        '<dl class="facts"><dt>' + t.cat + '</dt><dd><button type="button" class="txt-btn" data-concept="' + i.type + '">' + esc(L(concept(i.type)).one) + '</button></dd>' + (i.inc ? '<dt>' + t.inc + '</dt><dd>' + esc(i.inc) + '</dd>' : '') + (i.llms.length ? '<dt>' + t.works + '</dt><dd>' + i.llms.map(function (v) { return optLabel('llm', v); }).join(', ') + '</dd>' : '') + (d.lic ? '<dt>' + t.price + '</dt><dd>' + esc(d.lic) + '</dd>' : '') + (i.stars ? '<dt>' + t.stars + '</dt><dd>' + kstars(i.stars) + '</dd>' : '') + (i.gain ? '<dt>' + t.gain + '</dt><dd>' + esc(gain(i.gain) + ', ' + TREND[S.lang]) + '</dd>' : '') + '</dl>';
     }
     $('peekBody').innerHTML = h;
     $('peekClose').setAttribute('aria-label', t.close);
@@ -383,7 +389,7 @@
     Object.keys(t.nav).forEach(function (k) { $('p-' + k).hidden = k !== S.tab; });
     renderComprendre(); renderCatalogue(); renderArtifacts();
   }
-  document.querySelectorAll('[data-lang]').forEach(function (b) { b.onclick = function () { S.lang = b.dataset.lang; save(); closePop(); render(); }; });
+  document.querySelectorAll('[data-lang]').forEach(function (b) { b.onclick = function () { if (ALT && b.dataset.lang !== S.lang) { location.href = ALT + location.hash; return; } S.lang = b.dataset.lang; save(); closePop(); render(); }; });
   $('themeBtn').onclick = function () { S.theme = S.theme === 'light' ? 'dark' : 'light'; save(); render(); };
   function fromHash() { var h = location.hash.slice(1); h = { skills: 'catalogue', github: 'catalogue', saved: 'catalogue' }[h] || h; go(TX.fr.nav[h] ? h : 'comprendre'); }
   window.addEventListener('hashchange', fromHash);

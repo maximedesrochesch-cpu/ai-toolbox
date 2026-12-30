@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude plugins vs skills: what a plugin adds</title>
+  <meta name="description" content="A bundle that installs several blocks at once. Pick it if : you want to equip the AI for a whole domain. Figma adds the connection and the recipes in one command.">
+  <link rel="canonical" href="https://maximedesrochesch-cpu.github.io/ai-toolbox/en/claude-plugins/">
+  <link rel="alternate" hreflang="fr" href="https://maximedesrochesch-cpu.github.io/ai-toolbox/plugin-claude/">
+  <link rel="alternate" hreflang="en" href="https://maximedesrochesch-cpu.github.io/ai-toolbox/en/claude-plugins/">
+  <link rel="alternate" hreflang="x-default" href="https://maximedesrochesch-cpu.github.io/ai-toolbox/en/claude-plugins/">
+  <meta property="og:title" content="Claude plugins vs skills: what a plugin adds">
+  <meta property="og:description" content="A bundle that installs several blocks at once. Pick it if : you want to equip the AI for a whole domain. Figma adds the connection and the recipes in one command.">
+  <meta property="og:url" content="https://maximedesrochesch-cpu.github.io/ai-toolbox/en/claude-plugins/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AI Toolbox">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AI Toolbox", "item": "https://maximedesrochesch-cpu.github.io/ai-toolbox/en/"}, {"@type": "ListItem", "position": 2, "name": "What is a Claude plugin?", "item": "https://maximedesrochesch-cpu.github.io/ai-toolbox/en/claude-plugins/"}]}</script>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script>try { if (JSON.parse(localStorage.getItem('ai-toolbox-v2') || '{}').theme === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) { /* stockage bloqué */ }</script>
+</head>
+<body>
+  <header class="topbar"><div class="topbar-inner doc-top"><a class="brand" href="../../en/">AI Toolbox</a><nav><a href="../../en/#catalogue">Full catalogue</a><a href="../../plugin-claude/" hreflang="fr" lang="fr">Français</a></nav></div></header>
+  <main class="page doc">
+    <div class="doc-hero"><div><h1>What is a Claude plugin?</h1><p class="lead">A bundle that installs several blocks at once.</p></div><div class="doc-art t-plugin"><svg class="scene" viewBox="0 0 240 140" aria-hidden="true"><g class="drop d1"><circle cx="92" cy="56" r="13" class="fa"/></g><g class="drop d2"><path class="pg" d="M108 40h26v26h-26z"/></g><g class="drop d3"><path class="fa" d="M150 68l14-26 14 26z"/></g><path class="pg" d="M66 72h108v52H66z"/><path d="M66 72L50 56M174 72l16-16M104 92h32"/></svg></div></div>
+    <section class="frame doc-card"><dl class="facts"><dt>Pick it if</dt><dd>You want to equip the AI for a whole domain.</dd><dt>Skip it if</dt><dd>One recipe is enough: use a Skill.</dd><dt>Example</dt><dd>Figma adds the connection and the recipes in one command.</dd><dt>How to use it</dt><dd>Paste the install command into Claude Code. All the plugin&#x27;s blocks arrive together.</dd></dl></section><section><h2>Tools to try</h2><ul class="doc-tools"><li><h3>Ponytail</h3><p>Pushes the AI to write as little code as possible. When the AI builds more than you asked.</p><pre><code>/plugin marketplace add DietrichGebert/ponytail
+/plugin install ponytail@ponytail</code></pre><a href="https://github.com/DietrichGebert/ponytail" rel="noopener">See the tool ↗</a></li><li><h3>Caveman</h3><p>Shortens what the AI reads and writes to spend less. When you hit your usage limit too fast.</p><pre><code>npx @caveman-ai/cli@latest</code></pre><a href="https://github.com/JuliusBrussee/caveman" rel="noopener">See the tool ↗</a></li><li><h3>Claude-Mem</h3><p>Remembers your sessions and reminds the AI. When you re-explain the same project every day.</p><pre><code>npx claude-mem install</code></pre><a href="https://github.com/thedotmack/claude-mem" rel="noopener">See the tool ↗</a></li><li><h3>Chrome DevTools</h3><p>Lets the AI open your site in Chrome and spot errors. When the AI should check instead of guess.</p><pre><code>/plugin marketplace add ChromeDevTools/chrome-devtools-mcp
+/plugin install chrome-devtools-mcp@chrome-devtools-plugins</code></pre><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" rel="noopener">See the tool ↗</a></li><li><h3>Commit Commands</h3><p>Saves and publishes your Git work with ready-made commands. When Git slows you down.</p><pre><code>/plugin install commit-commands@claude-plugins-official</code></pre><a href="https://github.com/anthropics/claude-plugins-official" rel="noopener">See the tool ↗</a></li><li><h3>Figma</h3><p>Connects your Figma designs to your agent. When you want to go from design to code.</p><pre><code>claude plugin install figma@claude-plugins-official</code></pre><a href="https://github.com/figma/mcp-server-guide" rel="noopener">See the tool ↗</a></li><li><h3>Firebase</h3><p>Helps the AI handle sign-in, database and hosting. When your app needs accounts or data.</p><pre><code>claude plugin marketplace add firebase/agent-skills
+claude plugin install firebase@firebase</code></pre><a href="https://github.com/firebase/agent-skills" rel="noopener">See the tool ↗</a></li></ul></section><section><h2>Common questions</h2><h3>What is the difference between a plugin and a skill?</h3><p>A skill is a single recipe. A plugin is a bundle that can hold skills, hooks, subagents and MCP servers.</p><p><a href="../../en/claude-skills-vs-agents-vs-plugins/">Compare the 8 blocks</a></p></section>
+  </main>
+  <footer class="guides"><h2>Guides</h2><nav><a href="../../en/what-is-a-claude-skill/">Skills</a><a href="../../en/claude-plugins/">Plugins</a><a href="../../en/claude-subagents/">Subagents</a><a href="../../en/claude-agent-teams/">Agent Teams</a><a href="../../en/claude-workflows/">Workflows</a><a href="../../en/claude-code-hooks/">Hooks</a><a href="../../en/ai-automation/">Automations</a><a href="../../en/what-is-an-mcp-server/">MCP</a><a href="../../en/ai-apps/">Apps</a><a href="../../en/ai-agent-systems/">Systems</a><a href="../../en/claude-artifacts/">Artifacts</a><a href="../../en/claude-skills-vs-agents-vs-plugins/">Compare the 8 blocks</a></nav></footer>
+</body>
+</html>

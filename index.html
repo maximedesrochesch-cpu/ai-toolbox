@@ -1,13 +1,21 @@
 <!DOCTYPE html>
-<html lang="fr" data-theme="light">
+<html lang="fr" data-theme="light" data-root="" data-alt="en/">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Toolbox</title>
-  <meta property="og:title" content="AI Toolbox">
-  <meta property="og:description" content="Construis avec l'IA, une brique à la fois. Build with AI, one brick at a time.">
+  <title>Outils IA pour Claude : skills, MCP, plugins expliqués</title>
+  <meta name="description" content="Skill, MCP, hook, agent, plugin : choisis ton besoin, comprends la brique à utiliser et trouve un outil à installer. Guide gratuit, sans compte.">
+  <link rel="canonical" href="https://maximedesrochesch-cpu.github.io/ai-toolbox/">
+  <link rel="alternate" hreflang="fr" href="https://maximedesrochesch-cpu.github.io/ai-toolbox/">
+  <link rel="alternate" hreflang="en" href="https://maximedesrochesch-cpu.github.io/ai-toolbox/en/">
+  <link rel="alternate" hreflang="x-default" href="https://maximedesrochesch-cpu.github.io/ai-toolbox/en/">
+  <meta property="og:title" content="Outils IA pour Claude : skills, MCP, plugins expliqués">
+  <meta property="og:description" content="Skill, MCP, hook, agent, plugin : choisis ton besoin, comprends la brique à utiliser et trouve un outil à installer. Guide gratuit, sans compte.">
+  <meta property="og:url" content="https://maximedesrochesch-cpu.github.io/ai-toolbox/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AI Toolbox">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI Toolbox", "url": "https://maximedesrochesch-cpu.github.io/ai-toolbox/", "inLanguage": ["fr", "en"]}</script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <meta name="description" content="Comprendre les briques de l'IA et trouver le bon outil. Understand AI building blocks and find the right tool.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,8 +27,8 @@
     <div class="topbar-inner">
       <div class="page-header">
         <div class="title-col">
-          <h1>AI Toolbox</h1>
-          <p class="page-desc" id="subtitle"></p>
+          <p class="brand">AI Toolbox</p>
+          <p class="page-desc" id="subtitle">Construis avec l&#x27;IA, une brique à la fois.</p>
         </div>
         <div class="head-actions">
           <div class="seg" role="group" aria-label="Langue / Language">
@@ -35,7 +43,7 @@
   </header>
 
   <main class="page">
-    <section class="panel" id="p-comprendre" hidden></section>
+    <section class="panel" id="p-comprendre"><h1>Quel outil IA te faut-il ?</h1><p>Skill, MCP, hook, agent, plugin : choisis ton besoin, comprends la brique à utiliser et trouve un outil à installer. Guide gratuit, sans compte.</p><h2>Que veux-tu faire ?</h2><ul><li><a href="skill-claude/"><strong>Réutiliser ma méthode</strong> Skill : Une recette que l&#x27;IA suit.</a></li><li><a href="plugin-claude/"><strong>Équiper l&#x27;IA pour un domaine</strong> Plugin : Un paquet qui installe plusieurs briques d&#x27;un coup.</a></li><li><a href="subagent-claude/"><strong>Déléguer une recherche longue</strong> Subagent : Un assistant à qui l&#x27;IA délègue une petite tâche.</a></li><li><a href="agent-team-claude/"><strong>Mener un gros projet à plusieurs</strong> Agent Team : Plusieurs agents qui se partagent un gros projet.</a></li><li><a href="workflow-ia/"><strong>Traiter beaucoup d&#x27;éléments pareils</strong> Workflow : Une suite d&#x27;étapes dans un ordre fixe.</a></li><li><a href="claude-code-hooks/"><strong>Bloquer une erreur à chaque fois</strong> Hook : Un contrôle automatique que l&#x27;IA ne peut pas sauter.</a></li><li><a href="automatisation-ia/"><strong>Lancer une tâche toute seule</strong> Automation : Une tâche qui démarre toute seule.</a></li><li><a href="mcp-ia/"><strong>Brancher l&#x27;IA à mes apps</strong> MCP : Une prise qui branche l&#x27;IA à une app.</a></li><li><a href="applications-ia/"><strong>Utiliser un outil déjà prêt</strong> App : Un programme que tu ouvres et utilises toi-même.</a></li><li><a href="agents-ia/"><strong>Confier un processus complet</strong> Système : Plusieurs briques déjà assemblées qui travaillent ensemble.</a></li><li><a href="artifact-claude/"><strong>Garder ou montrer un résultat</strong> Artifact : Le résultat que l&#x27;IA fabrique pour toi.</a></li></ul></section>
 
     <section class="panel" id="p-catalogue" hidden>
       <div class="types" id="types" role="group"></div>
@@ -55,6 +63,7 @@
 
     <section class="panel" id="p-artifacts" hidden></section>
   </main>
+  <footer class="guides"><h2>Guides</h2><nav><a href="skill-claude/">Skills</a><a href="plugin-claude/">Plugins</a><a href="subagent-claude/">Subagents</a><a href="agent-team-claude/">Agent Teams</a><a href="workflow-ia/">Workflows</a><a href="claude-code-hooks/">Hooks</a><a href="automatisation-ia/">Automations</a><a href="mcp-ia/">MCP</a><a href="applications-ia/">Apps</a><a href="agents-ia/">Systèmes</a><a href="artifact-claude/">Artifacts</a><a href="difference-skill-mcp-agent-plugin/">Comparer les 8 briques</a></nav></footer>
 
   <div class="peek-bg" id="peekBg" hidden></div>
   <aside class="peek" id="peek" role="dialog" aria-modal="true" aria-labelledby="pkTitle" hidden>
@@ -67,7 +76,6 @@
   <div class="pop" id="pop" role="dialog" hidden></div>
   <div class="sr-only" id="live" aria-live="polite"></div>
 
-  <noscript>Ce site a besoin de JavaScript. / This site needs JavaScript.</noscript>
   <script src="data/catalog.js"></script>
   <script src="app.js"></script>
 </body>
