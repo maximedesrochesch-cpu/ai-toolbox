@@ -1148,3 +1148,9 @@ a.topic-share { align-self: flex-start; margin-left: 0; }
 @media (max-width: 640px) { .topic-list { grid-auto-rows: 104px; } .topic-d { -webkit-line-clamp: 3; } }
 .doc-hero .ticon { width: 112px; height: 112px; border-radius: 28px; }
 @media (max-width: 640px) { main .grp-hd h2 { font-size: var(--mc-text-md); } .grp-hd { align-items: center; } .grp-hd > .txt-btn { flex: none; white-space: nowrap; } }
+
+/* Lien vers la personne qui a créé le site */
+.page-desc { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--mc-space-3); }
+.by { display: inline-flex; align-items: center; gap: 5px; padding: 6px 0; color: var(--mc-body); font-weight: 600; white-space: nowrap; text-decoration: none; }
+.by:hover, .by:focus-visible { color: var(--mc-ink); text-decoration: underline; }
+.guides .by { margin-top: var(--mc-space-3); }
